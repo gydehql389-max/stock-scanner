@@ -1,0 +1,11 @@
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = false
+
+[theme]
+primaryColor = "#e5484d"

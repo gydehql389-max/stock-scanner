@@ -1,0 +1,76 @@
+name: 매일 급등 후보 스캔
+
+on:
+  schedule:
+    - cron: "40 7 * * 1-5"    # 한국시간 평일 16:40 → 국내 스캔
+    - cron: "40 21 * * 1-5"   # 한국시간 화~토 06:40 → 미국 스캔 (미국 장 마감 후)
+  workflow_dispatch:           # Actions 탭에서 수동 실행
+    inputs:
+      market:
+        description: "kr(국내) 또는 us(미국)"
+        required: true
+        default: "kr"
+        type: choice
+        options: [kr, us]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 패키지 설치
+        run: pip install -r requirements.txt
+
+      - name: 시장 결정
+        id: mk
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "market=${{ inputs.market }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "40 7 * * 1-5" ]; then
+            echo "market=kr" >> "$GITHUB_OUTPUT"
+          else
+            echo "market=us" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 시세 캐시 불러오기
+        uses: actions/cache/restore@v4
+        with:
+          path: cache
+          key: prices-${{ steps.mk.outputs.market }}-${{ github.run_id }}
+          restore-keys: prices-${{ steps.mk.outputs.market }}-
+
+      - name: 스캔 실행
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scanner.py --market ${{ steps.mk.outputs.market }}
+
+      - name: 시세 캐시 저장
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: cache
+          key: prices-${{ steps.mk.outputs.market }}-${{ github.run_id }}
+
+      - name: 결과 저장
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          git add results/
+          git diff --cached --quiet && exit 0
+          git commit -m "스캔 결과 ${{ steps.mk.outputs.market }} $(TZ=Asia/Seoul date +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

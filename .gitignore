@@ -1,0 +1,6 @@
+__pycache__/
+.streamlit/secrets.toml
+my_portfolio.json
+my_watchlist.json
+.installed
+cache/
