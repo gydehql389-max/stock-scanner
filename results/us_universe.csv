@@ -1,10 +1,6 @@
 ticker,code,name,market,exch
 A,,"Agilent Technologies, Inc.",US,NYS
 AA,,Alcoa Corporation,US,NYS
-AAC,,Ares Acquisition Corporation III Class A,US,NYS
-AACI,,Armada Acquisition Corp. III - Class A O,US,NAS
-AACO,,Abony Acquisition Corp. I - Class A Ordi,US,NAS
-AACP,,Apogee Acquisition Corp - Class A,US,NAS
 AADX,,"Applied Aerospace & Defense, Inc.",US,NYS
 AAL,,"American Airlines Group, Inc.",US,NAS
 AAMI,,Acadian Asset Management Inc.,US,NYS
@@ -14,7 +10,6 @@ AAP,,Advance Auto Parts Inc.,US,NYS
 AAPG,,Ascentage Pharma Group International - A,US,NAS
 AAPL,,Apple Inc.,US,NAS
 AARD,,"Aardvark Therapeutics, Inc.",US,NAS
-AAT,,"American Assets Trust, Inc.",US,NYS
 AAUC,,Allied Gold Corporation Common Shares,US,NYS
 ABAT,,American Battery Technology Company,US,NAS
 ABBV,,AbbVie Inc.,US,NYS
@@ -26,7 +21,6 @@ ABLV,,Able View Global Inc. - Class B,US,NAS
 ABM,,ABM Industries Incorporated,US,NYS
 ABNB,,"Airbnb, Inc.",US,NAS
 ABOS,,"Acumen Pharmaceuticals, Inc.",US,NAS
-ABR,,Arbor Realty Trust,US,NYS
 ABSI,,Absci Corporation,US,NAS
 ABT,,Abbott Laboratories,US,NYS
 ABTC,,American Bitcoin Corp.,US,NAS
@@ -34,7 +28,6 @@ ABTS,,Abits Group Inc -,US,NAS
 ABUS,,Arbutus Biopharma Corporation,US,NAS
 ABVC,,"ABVC BioPharma, Inc.",US,NAS
 ABX,,"Abacus Global Management, Inc. Class A",US,NYS
-ACAA,,Averin Capital Acquisition Corp. - Class,US,NAS
 ACAD,,ACADIA Pharmaceuticals Inc.,US,NAS
 ACB,,Aurora Cannabis Inc. - Common Shares,US,NAS
 ACCL,,Acco Group Holdings Limited - Class A,US,NAS
@@ -45,7 +38,6 @@ ACDC,,ProFrac Holding Corp.,US,NAS
 ACEL,,"Accel Entertainment, Inc. ",US,NYS
 ACET,,"Adicet Bio, Inc.",US,NAS
 ACFN,,"Acorn Energy, Inc.",US,NAS
-ACGC,,ACP Holdings Acquisition Corp. - Class A,US,NAS
 ACGL,,Arch Capital Group Ltd.,US,NAS
 ACHC,,"Acadia Healthcare Company, Inc.",US,NAS
 ACHR,,Archer Aviation Inc. Class A,US,NYS
@@ -61,19 +53,15 @@ ACNB,,ACNB Corporation,US,NAS
 ACNT,,Ascent Industries Co.,US,NAS
 ACOG,,Alpha Cognition Inc.,US,NAS
 ACON,,"Aclarion, Inc.",US,NAS
-ACP,,abrdn Income Credit Strategies Fund Comm,US,NYS
 ACR,,ACRES Commercial Realty Corp.,US,NYS
 ACRE,,Ares Commercial Real Estate Corporation,US,NYS
 ACRS,,"Aclaris Therapeutics, Inc.",US,NAS
 ACRV,,"Acrivon Therapeutics, Inc.",US,NAS
 ACT,,"Enact Holdings, Inc.",US,NAS
 ACTG,,Acacia Research Corporation,US,NAS
-ACV,,Virtus Diversified Income & Convertible ,US,NYS
 ACXP,,"Acurx Pharmaceuticals, Inc.",US,NAS
 AD,,"Array Digital Infrastructure, Inc. Commo",US,NYS
-ADAC,,American Drive Acquisition Company - Cla,US,NAS
 ADAG,,"Adagene Inc. - ADS, each representing 1.",US,NAS
-ADAM,,"Adamas Trust, Inc.",US,NAS
 ADBE,,Adobe Inc.,US,NAS
 ADC,,Agree Realty Corporation,US,NYS
 ADCT,,ADC Therapeutics SA Common Shares,US,NYS
@@ -94,12 +82,9 @@ ADUR,,Aduro Clean Technologies Inc.,US,NAS
 ADUS,,Addus HomeCare Corporation,US,NAS
 ADV,,Advantage Solutions Inc.,US,NAS
 ADVB,,Advanced Biomed Inc.,US,NAS
-ADX,,Adams Diversified Equity Fund Inc.,US,NYS
-AEAQ,,Activate Energy Acquisition Corp. - Clas,US,NAS
 AEBI,,Aebi Schmidt Holding AG,US,NAS
 AEC,,Anfield Energy Inc. - Common Shares,US,NAS
 AEE,,Ameren Corporation,US,NYS
-AEF,,"abrdn Emerging Markets ex-China Fund, In",US,AMS
 AEG,,Aegon Ltd. New York Registry Shares,US,NYS
 AEHL,,Antelope Enterprise Holdings Limited - C,US,NAS
 AEHR,,Aehr Test Systems,US,NAS
@@ -113,12 +98,9 @@ AEP,,"American Electric Power Company, Inc.",US,NAS
 AER,,AerCap Holdings N.V.,US,NYS
 AERT,,"Aeries Technology, Inc. - Class A Ordina",US,NAS
 AESI,,Atlas Energy Solutions Inc.,US,NYS
-AESP,,Aeon Acquisition I Corp. - Class A,US,NAS
 AETR,,Aetherion Technologies Inc. - Common Sha,US,NAS
 AEVA,,"Aeva Technologies, Inc.",US,NAS
-AEXA,,American Exceptionalism Acquisition Corp,US,NYS
 AEYE,,"AudioEye, Inc.",US,NAS
-AFB,,AllianceBernstein National Municipal Inc,US,NYS
 AFCG,,Advanced Flower Capital Inc.,US,NAS
 AFG,,"American Financial Group, Inc.",US,NYS
 AFL,,AFLAC Incorporated,US,NYS
@@ -129,7 +111,6 @@ AG,,First Majestic Silver Corp.,US,NYS
 AGBK,,AGI Inc Class A Common Shares,US,NYS
 AGCC,,Agencia Comercial Spirits Ltd - Class A ,US,NAS
 AGCO,,AGCO Corporation,US,NYS
-AGD,,abrdn Global Dynamic Dividend Fund Commo,US,NYS
 AGEN,,Agenus Inc.,US,NAS
 AGI,,Alamos Gold Inc. Class A Common Shares,US,NYS
 AGIG,,Abundia Global Impact Group Inc. Common ,US,AMS
@@ -150,8 +131,6 @@ AGYS,,"Agilysys, Inc.",US,NAS
 AHCO,,AdaptHealth Corp.,US,NAS
 AHMA,,Ambitions Enterprise Management Co. L.L.,US,NAS
 AHR,,"American Healthcare REIT, Inc.",US,NYS
-AHRT,,"AH Realty Trust, Inc.",US,NYS
-AHT,,Ashford Hospitality Trust Inc,US,NYS
 AI,,"C3.ai, Inc. Class A",US,NYS
 AIAI,,AIAI Holdings Corporation - Class A comm,US,NAS
 AIB,,AIB Data Centers Inc.,US,AMS
@@ -161,7 +140,6 @@ AIFF,,"Firefly Neuroscience, Inc.",US,NAS
 AIFU,,AIFU Inc. - Class A Ordinary Share,US,NAS
 AIG,,"American International Group, Inc. New",US,NYS
 AII,,"American Integrity Insurance Group, Inc.",US,NYS
-AIIA,,AI Infrastructure Acquisition Corp. Clas,US,NYS
 AIIO,,Robo.ai Inc. - Class B,US,NAS
 AIIR,,Air Global PLC - Ordinary shares,US,NAS
 AIM,,AIM ImmunoTech Inc.,US,AMS
@@ -187,14 +165,12 @@ AKA,,a.k.a. Brands Holding Corp.,US,NYS
 AKAM,,"Akamai Technologies, Inc.",US,NAS
 AKO-A,,Embotelladora Andina S.A.,US,NYS
 AKO-B,,Embotelladora Andina S.A.,US,NYS
-AKR,,Acadia Realty Trust,US,NYS
 AKTS,,"Aktis Oncology, Inc. - Common stock",US,NAS
 ALAB,,"Astera Labs, Inc.",US,NAS
 ALB,,Albemarle Corporation,US,NYS
 ALC,,Alcon Inc.,US,NYS
 ALCO,,"Alico, Inc.",US,NAS
 ALEC,,"Alector, Inc.",US,NAS
-ALF,,Centurion Acquisition Corp. - Class A,US,NAS
 ALG,,"Alamo Group, Inc.",US,NYS
 ALGM,,"Allegro MicroSystems, Inc.",US,NAS
 ALGN,,"Align Technology, Inc.",US,NAS
@@ -202,7 +178,6 @@ ALGS,,"Aligos Therapeutics, Inc. - Common stock",US,NAS
 ALGT,,Allegiant Travel Company,US,NAS
 ALH,,Alliance Laundry Holdings Inc.,US,NYS
 ALHC,,"Alignment Healthcare, Inc.",US,NAS
-ALIS,,Calisa Acquisition Corp - Ordinary share,US,NAS
 ALIT,,"Alight, Inc. Class A",US,NYS
 ALK,,"Alaska Air Group, Inc.",US,NYS
 ALKS,,Alkermes plc -,US,NAS
@@ -222,7 +197,6 @@ ALNY,,"Alnylam Pharmaceuticals, Inc.",US,NAS
 ALOY,,REalloys Inc.,US,NAS
 ALP,,Alpha Compute Corp  -,US,NAS
 ALPS,,ALPS Group Inc - Ordinary Share,US,NAS
-ALPX,,Alpex Acquisition Corporation - Class A,US,NAS
 ALRM,,"Alarm.com Holdings, Inc.",US,NAS
 ALRS,,Alerus Financial Corporation,US,NAS
 ALSN,,"Allison Transmission Holdings, Inc.",US,NYS
@@ -230,15 +204,12 @@ ALT,,"Altimmune, Inc.",US,NAS
 ALTG,,Alta Equipment Group Inc. Class A,US,NYS
 ALTI,,"AlTi Global, Inc.",US,NAS
 ALTO,,"Alto Ingredients, Inc.",US,NAS
-ALUB,,Alussa Energy Acquisition Corp. II Class,US,NYS
 ALV,,"Autoliv, Inc.",US,NYS
 ALVO,,Alvotech -,US,NAS
 ALX,,"Alexander's, Inc.",US,NYS
 ALXO,,ALX Oncology Holdings Inc.,US,NAS
 AM,,Antero Midstream Corporation,US,NYS
-AMAC,,AMR Resources Acquisition Corp - Class A,US,NAS
 AMAL,,Amalgamated Financial Corp.,US,NAS
-AMAN,,Amanat Acquisition Corp - Class A,US,NAS
 AMAT,,"Applied Materials, Inc.",US,NAS
 AMBA,,"Ambarella, Inc. -",US,NAS
 AMBO,,Ambow Education Holding Ltd. American De,US,AMS
@@ -300,7 +271,6 @@ ANT,,"Anthropic, PBC",US,NAS
 ANTA,,Antalpha Platform Holding Company - Clas,US,NAS
 ANTX,,"AN2 Therapeutics, Inc.",US,NAS
 ANVS,,"Annovis Bio, Inc.",US,NYS
-AOD,,abrdn Total Dynamic Dividend Fund Common,US,NYS
 AOMR,,"Angel Oak Mortgage REIT, Inc.",US,NYS
 AON,,Aon plc Class A,US,NYS
 AORT,,"Artivion, Inc.",US,NYS
@@ -309,7 +279,6 @@ AOSL,,Alpha and Omega Semiconductor Limited - ,US,NAS
 AOUT,,"American Outdoor Brands, Inc.",US,NAS
 AP,,Ampco-Pittsburgh Corporation,US,NYS
 APA,,APA Corporation,US,NAS
-APAC,,StoneBridge Acquisition II Corporation -,US,NAS
 APAM,,Artisan Partners Asset Management Inc. C,US,NYS
 APC,,ARKO Petroleum Corp.,US,NAS
 APD,,"Air Products and Chemicals, Inc.",US,NYS
@@ -320,7 +289,6 @@ API,,"Agora, Inc. - ADS",US,NAS
 APLD,,Applied Digital Corporation,US,NAS
 APLE,,"Apple Hospitality REIT, Inc. Common Shar",US,NYS
 APLM,,Apollomics Inc. - Class A,US,NAS
-APMC,,AmperCap Acquisition Company -,US,NAS
 APMD,,"Apnimed, Inc.",US,NAS
 APO,,"Apollo Global Management, Inc. (New)",US,NYS
 APOG,,"Apogee Enterprises, Inc.",US,NAS
@@ -345,12 +313,8 @@ ARAI,,Arrive AI Inc.,US,NAS
 ARAY,,Accuray Incorporated,US,NAS
 ARBB,,ARB IOT Group Limited -,US,NAS
 ARCB,,ArcBest Corporation,US,NAS
-ARCC,,Ares Capital Corporation - Closed End Fu,US,NAS
-ARCI,,Archimedes Tech SPAC Partners III Co. - ,US,NAS
-ARCL,,ARC Group Acquisition I Corp - Class A,US,NAS
 ARCO,,Arcos Dorados Holdings Inc. Class A Shar,US,NYS
 ARCT,,Arcturus Therapeutics Holdings Inc.,US,NAS
-ARDC,,"Ares Dynamic Credit Allocation Fund, Inc",US,NYS
 ARDT,,"Ardent Health, Inc.",US,NYS
 ARDX,,"Ardelyx, Inc.",US,NAS
 ARE,,"Alexandria Real Estate Equities, Inc.",US,NYS
@@ -370,7 +334,6 @@ ARQQ,,Arqit Quantum Inc. -,US,NAS
 ARQT,,"Arcutis Biotherapeutics, Inc. - Common s",US,NAS
 ARR,,"ARMOUR Residential REIT, Inc.",US,NYS
 ARRY,,"Array Technologies, Inc.",US,NAS
-ARTC,,Art Technology Acquisition Corp. - Class,US,NAS
 ARTL,,"Artelo Biosciences, Inc.",US,NAS
 ARTNA,,Artesian Resources Corporation - Class A,US,NAS
 ARTV,,"Artiva Biotherapeutics, Inc.",US,NAS
@@ -387,8 +350,6 @@ ASB,,Associated Banc-Corp,US,NYS
 ASBH,,"American Savings Bank, N.A.",US,NYS
 ASBP,,"Aspire-Lakewood Holdings, Inc.",US,NAS
 ASC,,Ardmore Shipping Corporation,US,NYS
-ASG,,"Liberty All-Star Growth Fund, Inc.",US,NYS
-ASGI,,abrdn Global Infrastructure Income Fund ,US,NYS
 ASH,,Ashland Inc.,US,NYS
 ASIC,,Ategrity Specialty Insurance Company Hol,US,NYS
 ASIX,,AdvanSix Inc.,US,NYS
@@ -421,7 +382,6 @@ ATGL,,Alpha Technology Group Limited - Class A,US,NAS
 ATI,,ATI Inc.,US,NYS
 ATLC,,Atlanticus Holdings Corporation,US,NAS
 ATLO,,Ames National Corporation,US,NAS
-ATLQ,,JAB Acquisition Corp I - Class A,US,NAS
 ATLX,,Atlas Lithium Corporation,US,NAS
 ATMP,,iPath Select MLP ETN,US,NYS
 ATMU,,Atmus Filtration Technologies Inc.,US,NYS
@@ -464,7 +424,6 @@ AVD,,American Vanguard Corporation,US,NYS
 AVEX,,AEVEX Corp. Class A,US,NYS
 AVGO,,Broadcom Inc.,US,NAS
 AVIR,,"Atea Pharmaceuticals, Inc. - common stoc",US,NAS
-AVK,,Advent Convertible and Income Fund,US,NYS
 AVLN,,Avalyn Pharma Inc. - common stock,US,NAS
 AVNT,,Avient Corporation,US,NYS
 AVNW,,"Aviat Networks, Inc.",US,NAS
@@ -478,10 +437,8 @@ AVX,,Avax One Technology Ltd. - Common Shares,US,NAS
 AVXL,,Anavex Life Sciences Corp.,US,NAS
 AVY,,Avery Dennison Corporation,US,NYS
 AVZO,,"Avenzo Therapeutics, Inc.",US,NAS
-AWF,,Alliancebernstein Global High Income Fun,US,NYS
 AWI,,Armstrong World Industries Inc,US,NYS
 AWK,,"American Water Works Company, Inc.",US,NYS
-AWP,,abrdn Global Premier Properties Fund Com,US,NYS
 AWR,,American States Water Company,US,NYS
 AWRE,,"Aware, Inc.",US,NAS
 AWX,,Avalon Holdings Corporation,US,AMS
@@ -489,7 +446,6 @@ AX,,"Axos Financial, Inc.",US,NYS
 AXG,,Solowin Holdings - Class A Ordinary Shar,US,NAS
 AXGN,,"Axogen, Inc.",US,NAS
 AXIL,,"AXIL Brands, Inc.",US,AMS
-AXIN,,Axiom Intelligence Acquisition Corp 1 - ,US,NAS
 AXNX,,Axonex AI Group Limited - Class A,US,NAS
 AXON,,"Axon Enterprise, Inc.",US,NAS
 AXP,,American Express Company,US,NYS
@@ -513,7 +469,6 @@ AZZ,,AZZ Inc.,US,NYS
 B,,Barrick Mining Corporation Common Shares,US,NYS
 BA,,Boeing Company (The),US,NYS
 BAC,,Bank of America Corporation,US,NYS
-BACC,,Blue Acquisition Corp. - Class A,US,NAS
 BAFN,,BayFirst Financial Corp.,US,NAS
 BAH,,Booz Allen Hamilton Holding Corporation,US,NYS
 BAK,,Braskem SA ADR,US,NYS
@@ -525,9 +480,7 @@ BAND,,Bandwidth Inc.,US,NAS
 BANF,,BancFirst Corporation,US,NAS
 BANL,,CBL International Limited - Class B,US,NAS
 BANR,,Banner Corporation,US,NAS
-BANX,,ArrowMark Financial Corp. - Closed End F,US,NAS
 BAP,,Credicorp Ltd.,US,NYS
-BAR,,GraniteShares Gold Trust Shares of Benef,US,AMS
 BARK,,"BARK, Inc. Class A",US,NYS
 BATL,,Battalion Oil Corporation,US,AMS
 BATRA,,"Atlanta Braves Holdings, Inc. - Series A",US,NAS
@@ -540,7 +493,6 @@ BBCI,,Bradbury Capital Inc. -,US,NAS
 BBCP,,"Concrete Pumping Holdings, Inc.",US,NAS
 BBDC,,"Barings BDC, Inc.",US,NYS
 BBIO,,"BridgeBio Pharma, Inc.",US,NAS
-BBN,,BlackRock Taxable Municipal Bond Trust C,US,NYS
 BBNX,,"Beta Bionics, Inc.",US,NAS
 BBOT,,"BridgeBio Oncology Therapeutics, Inc.",US,NAS
 BBSI,,"Barrett Business Services, Inc.",US,NAS
@@ -553,16 +505,13 @@ BBWI,,"Bath & Body Works, Inc.",US,NYS
 BBY,,"Best Buy Co., Inc.",US,NYS
 BC,,Brunswick Corporation,US,NYS
 BCAL,,California BanCorp,US,NAS
-BCAT,,BlackRock Capital Allocation Term Trust ,US,NYS
 BCAX,,Bicara Therapeutics Inc.,US,NAS
 BCBP,,"BCB Bancorp, Inc. (NJ)",US,NAS
 BCC,,"Boise Cascade, L.L.C.",US,NYS
-BCCQ,,Bleichroeder Acquisition Corp. III - Cla,US,NAS
 BCE,,"BCE, Inc.",US,NYS
 BCG,,"Binah Capital Group, Inc.",US,NAS
 BCH,,Banco De Chile ADS,US,NYS
 BCHT,,Birchtech Corp.,US,AMS
-BCIC,,BCP Investment Corporation - Closed End ,US,NAS
 BCML,,BayCom Corp,US,NAS
 BCO,,Brinks Company (The),US,NYS
 BCPC,,Balchem Corporation,US,NAS
@@ -571,20 +520,16 @@ BCS,,Barclays PLC,US,NYS
 BCSF,,"Bain Capital Specialty Finance, Inc.",US,NYS
 BCSS,,Bain Capital GSS Investment Corp. Class ,US,NYS
 BCTX,,BriaCell Therapeutics Corp. - Common Sha,US,NAS
-BCV,,"Bancroft Fund, Ltd.",US,AMS
 BCX,,BlackRock Resources Common Shares of Ben,US,NYS
 BDAI,,"Biddance AI Systems, Inc. - Class A Ordi",US,NAS
 BDC,,Belden Inc,US,NYS
 BDCI,,BTC Development Corp. - Class A,US,NAS
 BDCZ,,ETRACS MarketVector Business Development,US,AMS
-BDJ,,Blackrock Enhanced Equity Dividend Trust,US,NYS
 BDL,,"Flanigan's Enterprises, Inc.",US,AMS
-BDN,,Brandywine Realty Trust,US,NYS
 BDSX,,"Biodesix, Inc.",US,NAS
 BDTX,,"Black Diamond Therapeutics, Inc.",US,NAS
 BDX,,"Becton, Dickinson and Company",US,NYS
 BE,,Bloom Energy Corporation Class A,US,NYS
-BEAG,,Bold Eagle Acquisition Corp. - Class A,US,NAS
 BEAM,,Beam Therapeutics Inc.,US,NAS
 BEBE,,TGE Value Creative Solutions Corp Class ,US,NYS
 BEEM,,Beam Global,US,NAS
@@ -603,37 +548,25 @@ BFLY,,"Butterfly Network, Inc. Class A",US,NYS
 BFS,,"Saul Centers, Inc.",US,NYS
 BFST,,"Business First Bancshares, Inc.",US,NAS
 BG,,Bunge Limited Common Shares,US,NYS
-BGB,,Blackstone Strategic Credit 2027 Term Fu,US,NYS
 BGC,,"BGC Group, Inc.",US,NAS
 BGDE,,"Big Digital Energy, Inc.",US,NAS
-BGH,,Barings Global Short Duration High Yield,US,NYS
 BGIN,,Bgin Blockchain Limited - Class A,US,NAS
 BGLC,,BioNexus Gene Lab Corp - Common stock,US,NAS
 BGM,,BGM Group Ltd. - Class A,US,NAS
-BGR,,BlackRock Energy and Resources Trust,US,NYS
 BGS,,"B&G Foods, Inc.",US,NYS
 BGSF,,"BGSF, Inc.",US,NYS
 BGSI,,Boyd Group Services Inc. Common Shares,US,NYS
-BGT,,BlackRock Floating Rate Income Trust,US,NYS
-BGX,,Blackstone Long Short Credit Income Fund,US,NYS
-BGY,,Blackrock Enhanced International Dividen,US,NYS
 BH,,Biglari Holdings Inc. Class B,US,NYS
 BH-A,,Biglari Holdings Inc. Class A,US,NYS
-BHAV,,BHAV Acquisition Corp - Class A,US,NAS
 BHB,,"Bar Harbor Bankshares, Inc.",US,AMS
 BHC,,Bausch Health Companies Inc.,US,NYS
 BHE,,"Benchmark Electronics, Inc.",US,NYS
-BHK,,Blackrock Core Bond Trust,US,NYS
-BHM,,"Bluerock Homes Trust, Inc. Class A",US,AMS
 BHR,,Braemar Hotels & Resorts Inc.,US,NYS
 BHRB,,Burke & Herbert Financial Services Corp.,US,NAS
 BHST,,BioHarvest Sciences Inc.,US,NAS
-BHV,,BlackRock Virginia Municipal Bond Trust,US,NYS
 BHVN,,Biohaven Ltd. Common Shares ,US,NYS
 BIAF,,"bioAffinity Technologies, Inc.",US,NAS
-BID,,Tribeca Strategic Acquisition Corp. - Cl,US,NAS
 BIIB,,Biogen Inc.,US,NAS
-BIII,,Black Spade Acquisition III Co Class A,US,NYS
 BILL,,"BILL Holdings, Inc.",US,NYS
 BIO,,"Bio-Rad Laboratories, Inc. Class A",US,NYS
 BIO-B,,"Bio-Rad Laboratories, Inc. Class B",US,NYS
@@ -641,9 +574,7 @@ BIOA,,"BioAge Labs, Inc.",US,NAS
 BIP,,Brookfield Infrastructure Partners Inc. ,US,NYS
 BIRD,,"Smartbird, Inc.",US,NAS
 BIRK,,Birkenstock Holding plc,US,NYS
-BIT,,BlackRock Multi-Sector Income Trust Comm,US,NYS
 BIVI,,BioVie Inc. - Common stock,US,NAS
-BIXI,,Bitcoin Infrastructure Acquisition Corp ,US,NAS
 BIYA,,Baiya International Group Inc.  -,US,NAS
 BJ,,"BJ's Wholesale Club Holdings, Inc.",US,NYS
 BJDX,,"Bluejay Diagnostics, Inc.",US,NAS
@@ -654,7 +585,6 @@ BKKT,,"Bakkt, Inc. Class A",US,NYS
 BKNG,,Booking Holdings Inc.,US,NAS
 BKR,,Baker Hughes Company,US,NAS
 BKSY,,BlackSky Technology Inc. Class A,US,NYS
-BKT,,BlackRock Income Trust Inc. (The),US,NYS
 BKTI,,BK Technologies Corporation,US,AMS
 BKV,,BKV Corporation,US,NYS
 BKYI,,"BIO-key International, Inc.",US,NAS
@@ -669,25 +599,18 @@ BLKB,,"Blackbaud, Inc.",US,NAS
 BLLN,,"BillionToOne, Inc. - Class A common stoc",US,NAS
 BLMN,,"Bloomin' Brands, Inc.",US,NAS
 BLND,,"Blend Labs, Inc. Class A",US,NYS
-BLRK,,Bluerock Acquisition Corp. - Class A,US,NAS
 BLSH,,Bullish,US,NYS
 BLSM,,"BlossomHill Therapeutics, Inc.",US,NAS
-BLUW,,Blue Water Acquisition Corp. III - Class,US,NAS
-BLW,,Blackrock Limited Duration Income Trust,US,NYS
 BLX,,"Bladex, Inc. Class E",US,NYS
 BLZE,,"Backblaze, Inc.",US,NAS
-BLZR,,Trailblazer Acquisition Corp. - Class A,US,NAS
 BMA,,Banco Macro S.A.  ADR (representing Ten ,US,NYS
 BMBL,,Bumble Inc. - common stock,US,NAS
-BME,,Blackrock Health Sciences Trust,US,NYS
 BMEA,,"Biomea Fusion, Inc.",US,NAS
-BMEZ,,BlackRock Health Sciences Term Trust Com,US,NYS
 BMGL,,Basel Medical Group Ltd - ordinary share,US,NAS
 BMHL,,Bluemount Holdings Limited - Class B,US,NAS
 BMI,,"Badger Meter, Inc.",US,NYS
 BMM,,Blue Moon Metals Inc. - Common Shares,US,NAS
 BMMX,,Black Mammoth Metals Corporation - Commo,US,NAS
-BMN,,BlackRock 2037 Municipal Target Term Tru,US,NYS
 BMNR,,"BitMine Immersion Technologies, Inc.",US,NYS
 BMO,,Bank Of Montreal,US,NYS
 BMR,,Beamr Imaging Ltd. - Ordinary Share,US,NAS
@@ -709,7 +632,6 @@ BNY,,The Bank of New York Mellon Corporation,US,NYS
 BOBS,,"Bob's Discount Furniture, Inc.",US,NYS
 BOC,,Boston Omaha Corporation Class A,US,NYS
 BODI,,"The Beachbody Company, Inc.",US,NAS
-BOE,,Blackrock Enhanced Global Dividend Trust,US,NYS
 BOF,,BranchOut Food Inc.,US,NAS
 BOH,,Bank of Hawaii Corporation,US,NYS
 BOKF,,BOK Financial Corporation,US,NAS
@@ -724,9 +646,7 @@ BOT,,"RoboStrategy, Inc.",US,NAS
 BOTJ,,"Bank of the James Financial Group, Inc.",US,NAS
 BOX,,"Box, Inc. Class A",US,NYS
 BP,,BP p.l.c.,US,NYS
-BPAC,,Blueport Acquisition Ltd - Class A,US,NAS
 BPOP,,"Popular, Inc.",US,NAS
-BPRE,,Bluerock Private Real Estate Fund Common,US,NYS
 BPRN,,"Princeton Bancorp, Inc.",US,NAS
 BQ,,Boqii Holding Limited Class A,US,AMS
 BR,,"Broadridge Financial Solutions, Inc.",US,NYS
@@ -738,19 +658,16 @@ BRBS,,"Blue Ridge Bankshares, Inc.",US,AMS
 BRC,,Brady Corporation,US,NYS
 BRCB,,"Black Rock Coffee Bar, Inc.",US,NAS
 BRCC,,BRC Inc. Class A,US,NYS
-BREZ,,Breeze Acquisition Corp. II -,US,NAS
 BRIA,,BrilliA Inc Class A,US,AMS
 BRID,,Bridgford Foods Corporation,US,NAS
 BRK-A,,Berkshire Hathaway Inc.,US,NYS
 BRK-B,,Berkshire Hathaway Inc. New,US,NYS
-BRKH,,Burtech Acquisition Corp II - Class A,US,NAS
 BRKR,,Bruker Corporation,US,NAS
 BRLT,,"Brilliant Earth Group, Inc.",US,NAS
 BRN,,"Barnwell Industries, Inc.",US,AMS
 BRNX,,BrenX Ltd. -,US,NAS
 BRO,,"Brown & Brown, Inc.",US,NYS
 BROS,,Dutch Bros Inc. Class A,US,NYS
-BRRK,,Bluerock Acquisition Corp. II - Class A,US,NAS
 BRT,,BRT Apartments Corp. (MD),US,NYS
 BRTM,,B&R Technology Merger Corp. - Class A,US,NAS
 BRUN,,Boost Run Inc.,US,NAS
@@ -762,11 +679,8 @@ BSBK,,Bogota Financial Corp.,US,NAS
 BSEM,,"BioStem Technologies, Inc.",US,NAS
 BSET,,"Bassett Furniture Industries, Incorporat",US,NAS
 BSIN,,Big Sky Industrial Inc.,US,NAS
-BSL,,Blackstone Senior Floating Rate 2027 Ter,US,NYS
 BSP,,Bending Spoons S.p.A. -,US,NAS
 BSRR,,Sierra Bancorp,US,NAS
-BST,,BlackRock Science and Technology Trust C,US,NYS
-BSTZ,,BlackRock Science and Technology Term Tr,US,NYS
 BSVN,,Bank7 Corp. - Common stock,US,NAS
 BSX,,Boston Scientific Corporation,US,NYS
 BSY,,"Bentley Systems, Incorporated",US,NAS
@@ -781,10 +695,7 @@ BTI,,"British American Tobacco  Industries, p.",US,NYS
 BTMD,,Biote Corp. - Class A common stock,US,NAS
 BTOC,,Armlogi Holding Corp. - common stock,US,NAS
 BTQ,,BTQ Technologies Corp.,US,NAS
-BTT,,BlackRock Municipal 2030 Target Term Tru,US,NYS
 BTU,,Peabody Energy Corporation,US,NYS
-BTX,,BlackRock Technology and Private Equity ,US,NYS
-BTZ,,BlackRock Credit Allocation Income Trust,US,NYS
 BUD,,Anheuser-Busch Inbev SA Sponsored ADR (B,US,NYS
 BUDA,,"Buda Juice, Inc.",US,AMS
 BULL,,Webull Corporation - Class A,US,NAS
@@ -803,17 +714,13 @@ BWB,,"Bridgewater Bancshares, Inc.",US,NAS
 BWEN,,"Broadwind, Inc.",US,NAS
 BWFG,,"Bankwell Financial Group, Inc.",US,NAS
 BWIN,,"The Baldwin Insurance Group, Inc.",US,NAS
-BWIV,,Blue Water Acquisition Corp. IV Class A,US,NYS
 BWLP,,BW LPG Limited Common Shares,US,NYS
 BWMX,,"Betterware de Mexico, S.A.P.I. de C.V.",US,NYS
 BWXT,,"BWX Technologies, Inc.",US,NYS
 BX,,Blackstone Inc.,US,NYS
 BXBL,,"BOXABL, Inc.  - Common stock",US,NAS
 BXC,,Bluelinx Holdings Inc.,US,NYS
-BXDC,,Blackstone Digital Infrastructure Trust ,US,NYS
-BXMT,,"Blackstone Mortgage Trust, Inc.",US,NYS
 BXP,,"BXP, Inc.",US,NYS
-BXSL,,Blackstone Secured Lending Fund Common S,US,NYS
 BY,,"Byline Bancorp, Inc.",US,NYS
 BYAH,,"Park Ha Biological Technology Co., Ltd. ",US,NAS
 BYD,,Boyd Gaming Corporation,US,NYS
@@ -833,11 +740,9 @@ CACI,,"CACI International, Inc. Class A",US,NYS
 CADL,,"Candel Therapeutics, Inc.",US,NAS
 CAE,,CAE Inc - Common Shares,US,NAS
 CAES,,"Cantor Equity Partners VII, Inc. - Class",US,NAS
-CAF,,Morgan Stanley China A Share Fund Inc.,US,NYS
 CAG,,"ConAgra Brands, Inc.",US,NYS
 CAH,,"Cardinal Health, Inc.",US,NYS
 CAI,,"Caris Life Sciences, Inc.",US,NAS
-CAII,,Collective Acquisition Corp. II - Class ,US,NAS
 CAKE,,The Cheesecake Factory Incorporated,US,NAS
 CAL,,"Caleres, Inc.",US,NYS
 CALC,,"CalciMedica, Inc.",US,NAS
@@ -849,7 +754,6 @@ CAMT,,Camtek Ltd. -,US,NAS
 CANG,,Cango Inc. Class A,US,NYS
 CAPR,,"Capricor Therapeutics, Inc.",US,NAS
 CAPS,,Capstone Holding Corp.,US,NAS
-CAQ,,Cambridge Acquisition Corp. - Class A,US,NAS
 CAR,,"Avis Budget Group, Inc.",US,NAS
 CARE,,"Carter Bankshares, Inc.",US,NAS
 CARG,,"CarGurus, Inc.",US,NAS
@@ -863,7 +767,6 @@ CASS,,"Cass Information Systems, Inc",US,NAS
 CAST,,"FreeCast, Inc. - Class A common stock",US,NAS
 CASY,,"Caseys General Stores, Inc.",US,NAS
 CAT,,"Caterpillar, Inc.",US,NYS
-CATL,,Catalyst Acquisition Corp. - Class A Ord,US,NAS
 CATO,,Cato Corporation (The) Class A,US,NYS
 CATX,,"Perspective Therapeutics, Inc.",US,AMS
 CATY,,Cathay General Bancorp,US,NAS
@@ -888,21 +791,17 @@ CBT,,Cabot Corporation,US,NYS
 CBUS,,"Cibus, Inc.",US,NAS
 CC,,Chemours Company (The),US,NYS
 CCAP,,"Crescent Capital BDC, Inc.",US,NAS
-CCAQ,,Collective Acquisition Corp. - Class A o,US,NAS
 CCB,,Coastal Financial Corporation,US,NAS
 CCBG,,Capital City Bank Group,US,NAS
 CCC,,CCC Intelligent Solutions Holdings Inc.,US,NAS
 CCCC,,"C4 Therapeutics, Inc.",US,NAS
 CCCT,,Columbus Circle Capital Corp III - Class,US,NAS
-CCD,,Calamos Dynamic Convertible & Income Fun,US,NAS
 CCEC,,Capital Clean Energy Carriers Corp. - Co,US,NAS
 CCEL,,"Cryo-Cell International, Inc.",US,AMS
 CCEP,,Coca-Cola Europacific Partners plc -,US,NAS
 CCG,,Cheche Group Inc. - Class A,US,NAS
 CCHH,,CCH Holdings Ltd - Class A,US,NAS
 CCI,,Crown Castle Inc.,US,NYS
-CCIF,,Carlyle Credit Income Fund Shares of Ben,US,NYS
-CCII,,Cohen Circle Acquisition Corp. II - Clas,US,NAS
 CCJ,,Cameco Corporation,US,NYS
 CCK,,"Crown Holdings, Inc.",US,NYS
 CCL,,Carnival Corporation Ltd. Common Shares,US,NYS
@@ -930,7 +829,6 @@ CDXS,,"Codexis, Inc.",US,NAS
 CDZI,,"Cadiz, Inc.",US,NAS
 CE,,Celanese Corporation,US,NYS
 CECO,,CECO Environmental Corp.,US,NAS
-CEE,,"The Central and Eastern Europe Fund, Inc",US,NYS
 CEG,,Constellation Energy Corporation,US,NAS
 CELC,,Celcuity Inc.,US,NAS
 CELH,,"Celsius Holdings, Inc.",US,NAS
@@ -949,33 +847,27 @@ CERT,,"Certara, Inc.",US,NAS
 CET,,Central Securities Corporation,US,AMS
 CETX,,Cemtrex Inc.,US,NAS
 CETY,,"Clean Energy Technologies, Inc.",US,NAS
-CEV,,Eaton Vance California Municipal Income ,US,AMS
 CEVA,,"CEVA, Inc.",US,NAS
 CF,,"CF Industries Holdings, Inc.",US,NYS
 CFBK,,CF Bankshares Inc.,US,NAS
 CFFI,,C&F Financial Corporation,US,NAS
 CFFN,,"Capitol Federal Financial, Inc.",US,NAS
 CFG,,"Citizens Financial Group, Inc.",US,NYS
-CFND,,C1 Fund Inc.,US,NYS
 CFR,,"Cullen/Frost Bankers, Inc.",US,NAS
 CG,,The Carlyle Group Inc.,US,NAS
 CGAU,,Centerra Gold Inc. Common Shares,US,NYS
-CGBD,,"Carlyle Secured Lending, Inc. - Closed E",US,NAS
 CGCF,,Cartesian Growth Corporation IV - Class ,US,NAS
 CGEM,,"Cullinan Therapeutics, Inc.",US,NAS
 CGEN,,Compugen Ltd. -,US,NAS
 CGNT,,Cognyte Software Ltd. -,US,NAS
 CGNX,,Cognex Corporation,US,NAS
-CGO,,Calamos Global Total Return Fund - Close,US,NAS
 CGON,,"CG Oncology, Inc. - Common stock",US,NAS
 CGTL,,Creative Global Technology Holdings Limi,US,NAS
-CHAR,,Charlton Aria Acquisition Corporation - ,US,NAS
 CHCI,,"Comstock Holding Companies, Inc.",US,NAS
 CHCO,,City Holding Company,US,NAS
 CHD,,"Church & Dwight Company, Inc.",US,NYS
 CHDN,,"Churchill Downs, Incorporated",US,NAS
 CHE,,Chemed Corp,US,NYS
-CHEC,,Chenghe Acquisition III Co. - Class A,US,NAS
 CHEF,,"The Chefs' Warehouse, Inc.",US,NAS
 CHGA,,Change Agents Corporation,US,NAS
 CHGG,,"Chegg, Inc.",US,NYS
@@ -985,7 +877,6 @@ CHMG,,Chemung Financial Corp,US,NAS
 CHMI,,Cherry Hill Mortgage Investment Corporat,US,NYS
 CHNR,,"China Natural Resources, Inc. - Common S",US,NAS
 CHOW,,ChowChow Cloud International Holdings Li,US,AMS
-CHPG,,ChampionsGate Acquisition Corporation - ,US,NAS
 CHPT,,"ChargePoint Holdings, Inc.",US,NYS
 CHR,,"Cheer Holding, Inc.  - Class A Ordinary ",US,NAS
 CHRD,,Chord Energy Corporation,US,NAS
@@ -995,10 +886,8 @@ CHRW,,"C.H. Robinson Worldwide, Inc.",US,NAS
 CHSN,,Chanson International Holding - Class A,US,NAS
 CHT,,"Chunghwa Telecom Co., Ltd.",US,NYS
 CHTR,,"Charter Communications, Inc.",US,NAS
-CHW,,Calamos Global Dynamic Income Fund - Clo,US,NAS
 CHWM,,Chilwa Minerals Limited - American Depos,US,NAS
 CHWY,,"Chewy, Inc. Class A",US,NYS
-CHY,,Calamos Convertible and High Income Fund,US,NAS
 CHYM,,"Chime Financial, Inc.",US,NAS
 CI,,The Cigna Group,US,NYS
 CIA,,"Citizens, Inc. Class A",US,NYS
@@ -1006,9 +895,7 @@ CIEN,,Ciena Corporation,US,NYS
 CIFR,,Cipher Digital Inc.,US,NAS
 CIG-C,,Comp En De Mn Cemig ADS American Deposit,US,NYS
 CIGI,,Colliers International Group Inc.  - Sub,US,NAS
-CII,,"BlackRock Enhanced Large Cap Core Fund, ",US,NYS
 CIIT,,"Tianci International, Inc.",US,NAS
-CIK,,"UBS Asset Management Income Fund, Inc.",US,AMS
 CIM,,Chimera Investment Corporation,US,NYS
 CINF,,Cincinnati Financial Corporation,US,NAS
 CING,,Cingulate Inc.,US,NAS
@@ -1023,17 +910,14 @@ CL,,Colgate-Palmolive Company,US,NYS
 CLAR,,Clarus Corporation,US,NAS
 CLB,,Core Laboratories Inc.,US,NYS
 CLBK,,"Columbia Financial, Inc.",US,NAS
-CLBR,,Colombier Acquisition Corp. III Class A,US,NYS
 CLBT,,Cellebrite DI Ltd. -,US,NAS
 CLDI,,"Calidi Biotherapeutics, Inc.",US,AMS
-CLDT,,Chatham Lodging Trust (REIT) Common Shar,US,NYS
 CLDX,,"Celldex Therapeutics, Inc.",US,NAS
 CLF,,Cleveland-Cliffs Inc.,US,NYS
 CLFD,,"Clearfield, Inc.",US,NAS
 CLH,,"Clean Harbors, Inc.",US,NYS
 CLIK,,Click Holdings Limited - Ordinary Share,US,NAS
 CLIR,,ClearSign Technologies Corporation,US,NAS
-CLM,,"Cornerstone Strategic Investment Fund, I",US,AMS
 CLMB,,"Climb Global Solutions, Inc.",US,NAS
 CLMT,,"Calumet, Inc",US,NAS
 CLNE,,Clean Energy Fuels Corp.,US,NAS
@@ -1071,7 +955,6 @@ CMRC,,"Commerce.com, Inc. - Series 1",US,NAS
 CMRE,,Costamare Inc.,US,NYS
 CMS,,CMS Energy Corporation,US,NYS
 CMT,,Core Molding Technologies Inc,US,AMS
-CMTG,,"Claros Mortgage Trust, Inc.",US,NYS
 CMTL,,Comtech Telecommunications Corp.,US,NAS
 CNA,,CNA Financial Corporation,US,NYS
 CNC,,Centene Corporation,US,NYS
@@ -1115,7 +998,6 @@ COHU,,"Cohu, Inc.",US,NAS
 COIN,,"Coinbase Global, Inc.",US,NAS
 COKE,,"Coca-Cola Consolidated, Inc.",US,NAS
 COLB,,"Columbia Banking System, Inc.",US,NAS
-COLD,,"Americold Realty Trust, Inc.",US,NYS
 COLL,,"Collegium Pharmaceutical, Inc.",US,NAS
 COLM,,Columbia Sportswear Company,US,NAS
 COMP,,"Compass, Inc. Class A",US,NYS
@@ -1123,7 +1005,6 @@ CON,,"Concentra Group Holdings Parent, Inc.",US,NYS
 COO,,"The Cooper Companies, Inc.",US,NAS
 COOK,,"Traeger, Inc.",US,NYS
 COP,,ConocoPhillips,US,NYS
-COPL,,Copley Acquisition Corp,US,NYS
 COPR,,Idaho Copper Corporation,US,AMS
 COR,,"Cencora, Inc.",US,NYS
 CORT,,Corcept Therapeutics Incorporated,US,NAS
@@ -1151,13 +1032,8 @@ CPRT,,"Copart, Inc.",US,NAS
 CPS,,Cooper-Standard Holdings Inc.,US,NYS
 CPSH,,CPS Technologies Corp.,US,NAS
 CPSS,,"Consumer Portfolio Services, Inc.",US,NAS
-CPT,,Camden Property Trust,US,NYS
-CPZ,,Calamos Long/Short Equity & Dynamic Inco,US,NAS
 CR,,Crane Company,US,NYS
-CRAC,,Crown Reserve Acquisition Corp. I - Clas,US,NAS
 CRAI,,"CRA International,Inc.",US,NAS
-CRAN,,Crane Harbor Acquisition Corp. II - Clas,US,NAS
-CRAQ,,Cal Redwood Acquisition Corp. - Class A,US,NAS
 CRBG,,Corebridge Financial Inc.,US,NYS
 CRBP,,"Corbus Pharmaceuticals Holdings, Inc.",US,NAS
 CRC,,California Resources Corporation,US,NYS
@@ -1170,7 +1046,6 @@ CRDL,,Cardiol Therapeutics Inc. - Class A Comm,US,NAS
 CRDO,,Credo Technology Group Holding Ltd -,US,NAS
 CRE,,Cre8 Enterprise Limited - Class A,US,NAS
 CREX,,"Creative Realities, Inc.",US,NAS
-CRF,,"Cornerstone Total Return Fund, Inc. (The",US,AMS
 CRGY,,Crescent Energy Company Class A,US,NYS
 CRH,,CRH PLC,US,NYS
 CRI,,"Carter's, Inc.",US,NYS
@@ -1187,7 +1062,6 @@ CROX,,"Crocs, Inc.",US,NAS
 CRS,,Carpenter Technology Corporation,US,NYS
 CRSP,,CRISPR Therapeutics AG - Common Shares,US,NAS
 CRSR,,"Corsair Gaming, Inc.",US,NAS
-CRT,,Cross Timbers Royalty Trust,US,NYS
 CRTO,,Criteo S.A. -,US,NAS
 CRUS,,"Cirrus Logic, Inc.",US,NAS
 CRVL,,CorVel Corp.,US,NAS
@@ -1203,7 +1077,6 @@ CSHR,,CoinShares PLC -,US,NAS
 CSIQ,,Canadian Solar Inc. - Common Shares,US,NAS
 CSL,,Carlisle Companies Incorporated,US,NYS
 CSPI,,CSP Inc.,US,NAS
-CSQ,,Calamos Strategic Total Return Fund - Cl,US,NAS
 CSQR,,"Csquare, Inc.",US,NYS
 CSR,,D/B/A Centerspace,US,NYS
 CSTE,,Caesarstone Ltd. -,US,NAS
@@ -1213,7 +1086,6 @@ CSV,,"Carriage Services, Inc.",US,NYS
 CSW,,"CSW Industrials, Inc.",US,NYS
 CSWC,,Capital Southwest Corporation,US,NAS
 CSX,,CSX Corporation,US,NAS
-CTAA,,ClearThink 1 Acquisition Corp. - Class A,US,NAS
 CTAS,,Cintas Corporation,US,NAS
 CTEV,,Claritev Corporation Class A,US,NYS
 CTGO,,Contango Silver & Gold Inc.,US,AMS
@@ -1224,7 +1096,6 @@ CTNM,,"Contineum Therapeutics, Inc. - Common st",US,NAS
 CTNT,,Cheetah Net Supply Chain Service Inc.,US,NAS
 CTO,,"CTO Realty Growth, Inc.",US,NYS
 CTOS,,"Custom Truck One Source, Inc.",US,NYS
-CTRE,,"CareTrust REIT, Inc.",US,NYS
 CTRI,,"Centuri Holdings, Inc.",US,NYS
 CTRM,,Castor Maritime Inc. - Common Shares,US,NAS
 CTRN,,"Citi Trends, Inc.",US,NAS
@@ -1287,7 +1158,6 @@ CZNC,,Citizens & Northern Corp,US,NAS
 CZR,,"Caesars Entertainment, Inc.",US,NAS
 CZZL,,Cizzle Brands Corporation,US,NAS
 D,,"Dominion Energy, Inc.",US,NYS
-DAAQ,,Digital Asset Acquisition Corp. - Class ,US,NAS
 DAC,,Danaos Corporation,US,NYS
 DAIO,,Data I/O Corporation,US,NAS
 DAKT,,"Daktronics, Inc.",US,NAS
@@ -1298,11 +1168,9 @@ DASH,,"DoorDash, Inc.",US,NAS
 DAVE,,Dave Inc.,US,NAS
 DAVI,,Davion Healthcare Plc -,US,NAS
 DB,,Deutsche Bank AG,US,NYS
-DBCA,,D. Boral Acquisition I Corp. - Class A,US,NAS
 DBD,,Diebold Nixdorf Incorporated Common stoc,US,NYS
 DBGI,,"Digital Brands Group, Inc.",US,NAS
 DBI,,Designer Brands Inc. Class A,US,NYS
-DBL,,DoubleLine Opportunistic Credit Fund Com,US,NYS
 DBX,,"Dropbox, Inc.",US,NAS
 DC,,Dakota Gold Corp.,US,AMS
 DCBO,,Docebo Inc. - Common Shares,US,NAS
@@ -1320,7 +1188,6 @@ DDD,,3D Systems Corporation,US,NYS
 DDI,,"DoubleDown Interactive Co., Ltd. - Ameri",US,NAS
 DDOG,,"Datadog, Inc.",US,NAS
 DDS,,"Dillard's, Inc.",US,NAS
-DDT,,Dillard's Capital Trust I,US,NAS
 DE,,Deere & Company,US,NYS
 DEA,,"Easterly Government Properties, Inc.",US,NYS
 DEC,,Diversified Energy Company,US,NYS
@@ -1336,7 +1203,6 @@ DFIN,,"Donnelley Financial Solutions, Inc.",US,NYS
 DFNS,,T3 Defense Inc.,US,NAS
 DFTX,,"Definium Therapeutics, Inc.  - Common Sh",US,NAS
 DG,,Dollar General Corporation,US,NYS
-DGAC,,Disciplined Growth Acquisition Corporati,US,NYS
 DGICA,,"Donegal Group, Inc.",US,NAS
 DGICB,,"Donegal Group, Inc.",US,NAS
 DGII,,Digi International Inc.,US,NAS
@@ -1346,13 +1212,10 @@ DGX,,Quest Diagnostics Incorporated,US,NYS
 DGXX,,Digi Power X Inc. - Common Subordinate V,US,NAS
 DGZ,,"DB Gold Short ETN due February 15, 2038",US,AMS
 DH,,Definitive Healthcare Corp.,US,NAS
-DHC,,Diversified Healthcare Trust  - Common S,US,NAS
-DHF,,BNY Mellon High Yield Strategies Fund,US,NYS
 DHI,,"D.R. Horton, Inc.",US,NYS
 DHR,,Danaher Corporation,US,NYS
 DHT,,"DHT Holdings, Inc.",US,NYS
 DHX,,"DHI Group, Inc.",US,NYS
-DHY,,UBS Asset Management High Yield Credit F,US,AMS
 DIBS,,"1stdibs.com, Inc.",US,NAS
 DIN,,"Dine Brands Global, Inc.",US,NYS
 DINO,,HF Sinclair Corporation,US,NYS
@@ -1370,17 +1233,12 @@ DLB,,Dolby Laboratories,US,NYS
 DLHC,,DLH Holdings Corp.,US,NAS
 DLO,,DLocal Limited - Class A Common Shares,US,NAS
 DLPN,,"Dolphin Entertainment, Inc.",US,NAS
-DLR,,"Digital Realty Trust, Inc.",US,NYS
 DLTH,,Duluth Holdings Inc.,US,NAS
 DLTR,,"Dollar Tree, Inc.",US,NAS
 DLX,,Deluxe Corporation,US,NYS
 DLXY,,Delixy Holdings Limited - Class A,US,NAS
-DMA,,Destra Multi-Alternative Fund,US,NYS
-DMAA,,Drugs Made In America Acquisition Corp. ,US,NAS
 DMAC,,DiaMedica Therapeutics Inc.,US,NAS
-DMB,,BNY Mellon Municipal Bond Infrastructure,US,NYS
 DMC,,Del Monte Corporation,US,NYS
-DMII,,Drugs Made In America Acquisition II Cor,US,NAS
 DMRA,,"Damora Therapeutics, Inc. -",US,NAS
 DMRC,,Digimarc Corporation,US,NAS
 DNA,,"Ginkgo Bioworks Holdings, Inc. Class A",US,NYS
@@ -1388,7 +1246,6 @@ DNLI,,Denali Therapeutics Inc.,US,NAS
 DNMX,,Dynamix Corporation III - Class A,US,NAS
 DNN,,Denison Mines Corp,US,AMS
 DNOW,,DNOW Inc.,US,NYS
-DNP,,"DNP Select Income Fund, Inc.",US,NYS
 DNTH,,"Dianthus Therapeutics, Inc.",US,NAS
 DNUT,,"Krispy Kreme, Inc.",US,NAS
 DOC,,"Healthpeak Properties, Inc.",US,NYS
@@ -1404,7 +1261,6 @@ DOV,,Dover Corporation,US,NYS
 DOW,,Dow Inc.,US,NYS
 DOX,,Amdocs Limited -,US,NAS
 DPC,,DPC Holdings PLC,US,NYS
-DPG,,Duff & Phelps Utility and Infrastructure,US,NYS
 DPRO,,Draganfly Inc. - Common Shares,US,NAS
 DPU,,Nexpu Ltd. - Class A,US,NAS
 DPZ,,Domino's Pizza Inc,US,NAS
@@ -1414,25 +1270,19 @@ DRIO,,DarioHealth Corp.,US,NAS
 DRK,,DarkHorse Technologies Inc. - Common Sha,US,NAS
 DRS,,"Leonardo DRS, Inc.",US,NAS
 DRTS,,Alpha Tau Medical Ltd. -,US,NAS
-DSAC,,Daedalus Special Acquisition Corp. - Cla,US,NAS
 DSGN,,"Design Therapeutics, Inc.",US,NAS
 DSGX,,The Descartes Systems Group Inc.,US,NAS
-DSL,,DoubleLine Income Solutions Fund Common ,US,NYS
-DSM,,BNY Mellon Strategic Municipal Bond Fund,US,NYS
 DSP,,Viant Technology Inc. - common stock,US,NAS
 DSS,,"DSS, Inc.",US,AMS
-DSU,,"Blackrock Debt Strategies Fund, Inc.",US,NYS
 DSWL,,"Deswell Industries, Inc. - Common Shares",US,NAS
 DSX,,Diana Shipping inc. common stock,US,NYS
 DSY,,Big Tree Cloud Holdings Limited - Class ,US,NAS
 DT,,"Dynatrace, Inc.",US,NYS
 DTCX,,"Datacentrex, Inc.",US,NAS
 DTE,,DTE Energy Company,US,NYS
-DTF,,DTF Tax-Free Income 2028 Term Fund Inc.,US,NYS
 DTI,,Drilling Tools International Corporation,US,NAS
 DTIL,,"Precision BioSciences, Inc.",US,NAS
 DTM,,"DT Midstream, Inc.",US,NYS
-DTSQ,,DT Cloud Star Acquisition Corporation -,US,NAS
 DTST,,Data Storage Corporation,US,NAS
 DUK,,Duke Energy Corporation (Holding Company,US,NYS
 DUKR,,DUKE Robotics Corp.,US,NAS
@@ -1446,7 +1296,6 @@ DX,,"Dynex Capital, Inc.",US,NYS
 DXC,,DXC Technology Company,US,NYS
 DXCM,,"DexCom, Inc.",US,NAS
 DXPE,,"DXP Enterprises, Inc.",US,NAS
-DXR,,Daxor Corporation - Closed End Fund,US,NAS
 DXST,,Decent Holding Inc. - Class A,US,NAS
 DXYZ,,Destiny Tech100 Inc.,US,NYS
 DY,,"Dycom Industries, Inc.",US,NYS
@@ -1463,10 +1312,8 @@ EBC,,"Eastern Bankshares, Inc.",US,NAS
 EBF,,"Ennis, Inc.",US,NYS
 EBON,,Ebang International Holdings Inc. - Clas,US,NAS
 EBS,,Emergent BioSolutions Inc.,US,NYS
-ECAT,,BlackRock ESG Capital Allocation Term Tr,US,NYS
 ECBK,,"ECB Bancorp, Inc.",US,NAS
 ECC,,Eagle Point Credit Company Common Share ,US,NYS
-ECF,,Ellsworth Growth and Income Fund Ltd.,US,AMS
 ECG,,"Everus Construction Group, Inc.",US,NYS
 ECHO,,EchoStar Corporation - Common stock,US,NAS
 ECL,,Ecolab Inc.,US,NYS
@@ -1477,8 +1324,6 @@ ECVT,,Ecovyst Inc.,US,NYS
 ECX,,ECARX Holdings Inc. - Class A Ordinary s,US,NAS
 ED,,"Consolidated Edison, Inc.",US,NYS
 EDBL,,Edible Garden AG Incorporated,US,NAS
-EDD,,Morgan Stanley Emerging Markets Domestic,US,NYS
-EDF,,Virtus Stone Harbor Emerging Markets Inc,US,NYS
 EDIT,,"Editas Medicine, Inc.",US,NAS
 EDRY,,EuroDry Ltd. - Common Shares,US,NAS
 EDSA,,"Edesa Biotech, Inc. - Common Shares",US,NAS
@@ -1487,16 +1332,13 @@ EDU,,New Oriental Education & Technology Grou,US,NYS
 EDUC,,Educational Development Corporation,US,NAS
 EDVA,,"Endovia Health Sciences, Inc.",US,AMS
 EE,,"Excelerate Energy, Inc. Class A",US,NYS
-EEA,,"The European Equity Fund, Inc.",US,NYS
 EEFT,,"Euronet Worldwide, Inc.",US,NAS
 EEIQ,,EpicQuest Education Group International ,US,NAS
 EFC,,Ellington Financial Inc.,US,NYS
 EFOI,,"Energy Focus, Inc.",US,NAS
 EFOR,,"Everforth, Inc.",US,NYS
-EFR,,Eaton Vance Senior Floating-Rate Fund Co,US,NYS
 EFSC,,Enterprise Financial Services Corporatio,US,NAS
 EFSI,,Eagle Financial Services Inc,US,NAS
-EFT,,Eaton Vance Floating Rate Income Trust C,US,NYS
 EFTY,,"Etoiles Capital Group Co., Ltd.",US,NAS
 EFX,,"Equifax, Inc.",US,NYS
 EFXT,,Enerflex Ltd Common Shares,US,NYS
@@ -1504,7 +1346,6 @@ EG,,"Everest Group, Ltd.",US,NYS
 EGAN,,eGain Corporation,US,NAS
 EGBN,,"Eagle Bancorp, Inc.",US,NAS
 EGG,,Enigmatig Limited Class A,US,AMS
-EGHA,,EGH Acquisition Corp. - Class A ordinary,US,NAS
 EGHT,,8x8 Inc - Common stock,US,NAS
 EGO,,Eldorado Gold Corporation,US,NYS
 EGP,,"EastGroup Properties, Inc.",US,NYS
@@ -1512,19 +1353,15 @@ EGY,,"VAALCO Energy, Inc.",US,NYS
 EH,,EHang Holdings Limited - ADS,US,NAS
 EHC,,Encompass Health Corporation,US,NYS
 EHGO,,Eshallgo Inc. - Class A,US,NAS
-EHI,,Western Asset Global High Income Fund In,US,NYS
 EHLD,,Euroholdings Ltd.,US,NAS
-EIC,,Eagle Point Income Company Common Shares,US,NYS
 EIG,,Employers Holdings Inc,US,NYS
 EIKN,,"Eikon Therapeutics, Inc.",US,NAS
-EIM,,Eaton Vance Municipal Bond Fund Common S,US,AMS
 EIX,,Edison International,US,NYS
 EJH,,E-Home Household Service Holdings Limite,US,NAS
 EL,,"Estee Lauder Companies, Inc. (The)",US,NYS
 ELA,,Envela Corporation,US,AMS
 ELAB,,PMGC Holdings Inc.,US,NAS
 ELAN,,Elanco Animal Health Incorporated,US,NYS
-ELC,,"Entergy Louisiana, Inc. Collateral Trust",US,NYS
 ELDN,,"Eledon Pharmaceuticals, Inc.",US,NAS
 ELE,,Elemental Royalty Corporation,US,NAS
 ELF,,"e.l.f. Beauty, Inc.",US,NYS
@@ -1545,10 +1382,7 @@ EMA,,Emera Incorporated Common Shares,US,NYS
 EMAT,,Evolution Metals & Technologies Corp.,US,NAS
 EMBC,,Embecta Corp.,US,NAS
 EMBJ,,Embraer S.A.,US,NYS
-EMD,,Western Asset Emerging Markets Debt Fund,US,NYS
 EME,,"EMCOR Group, Inc.",US,NYS
-EMF,,Templeton Emerging Markets Fund,US,NYS
-EMIS,,Emmis Acquisition Corp. - Class A Ordina,US,NAS
 EML,,Eastern Company (The),US,NAS
 EMN,,Eastman Chemical Company,US,NYS
 EMP,,"Entergy Mississippi, LLC First Mortgage ",US,NYS
@@ -1575,10 +1409,8 @@ ENVB,,"Enveric Biosciences, Inc.",US,NAS
 ENVX,,Enovix Corporation,US,NAS
 EOCN,,Eocene Ltd. -,US,NAS
 EOG,,"EOG Resources, Inc.",US,NYS
-EOI,,Eaton Vance Enhance Equity Income Fund E,US,NYS
 EOLS,,"Evolus, Inc.",US,NAS
 EONR,,EON Resources Inc. Class A,US,AMS
-EOS,,Eaton Vance Enhance Equity Income Fund I,US,NYS
 EOSE,,"Eos Energy Enterprises, Inc.",US,NAS
 EP,,Empire Petroleum Corporation,US,AMS
 EPAC,,Enerpac Tool Group Corp.,US,NYS
@@ -1588,7 +1420,6 @@ EPD,,Enterprise Products Partners L.P.,US,NYS
 EPM,,"Evolution Petroleum Corporation, Inc.",US,AMS
 EPOW,,E-Power Inc. - Class A,US,NAS
 EPR,,EPR Properties,US,NYS
-EPRT,,"Essential Properties Realty Trust, Inc.",US,NYS
 EPRX,,Eupraxia Pharmaceuticals Inc.,US,NAS
 EPSM,,Epsium Enterprise Limited - Class A,US,NAS
 EPSN,,Epsilon Energy Ltd. - Common Shares,US,NAS
@@ -1602,8 +1433,6 @@ EQS,,"Equus Total Return, Inc.",US,NYS
 EQT,,EQT Corporation,US,NYS
 EQX,,Equinox Gold Corp. Common Shares,US,AMS
 ERAS,,"Erasca, Inc.",US,NAS
-ERC,,Allspring Multi-Sector Income Fund,US,AMS
-ERH,,Allspring Utilities and High Income Fund,US,AMS
 ERIE,,Erie Indemnity Company,US,NAS
 ERII,,"Energy Recovery, Inc.",US,NAS
 ERNA,,Ernexa Therapeutics Inc.,US,NAS
@@ -1621,15 +1450,10 @@ ESNT,,Essent Group Ltd. Common Shares,US,NYS
 ESOA,,Energy Services of America Corporation,US,NAS
 ESP,,Espey Mfg. & Electronics Corp.,US,AMS
 ESQ,,"Esquire Financial Holdings, Inc.",US,NAS
-ESRT,,"Empire State Realty Trust, Inc. Class A",US,NYS
-ESS,,"Essex Property Trust, Inc.",US,NYS
 ESTA,,Establishment Labs Holdings Inc. - Commo,US,NAS
 ESTC,,Elastic N.V.,US,NYS
 ESYN,,EnerSyn Global Inc.,US,NAS
-ETB,,Eaton Vance Tax-Managed Buy-Write Income,US,NYS
 ETD,,Ethan Allen Interiors Inc.,US,NYS
-ETG,,Eaton Vance Tax-Advantaged Global Divide,US,NYS
-ETJ,,Eaton Vance Risk-Managed Diversified Equ,US,NYS
 ETN,,"Eaton Corporation, PLC",US,NYS
 ETO,,Eaton Vance Tax-Advantage Global Dividen,US,NYS
 ETON,,"Eton Pharmaceuticals, Inc.",US,NAS
@@ -1638,40 +1462,29 @@ ETR,,Entergy Corporation,US,NYS
 ETRA,,"Electra Therapeutics, Inc. - Common stoc",US,NAS
 ETS,,Elite Express Holding Inc.,US,NAS
 ETSY,,"Etsy, Inc.",US,NYS
-ETX,,Eaton Vance Municipal Income 2028 Term T,US,NYS
-ETY,,Eaton Vance Tax-Managed Diversified Equi,US,NYS
 EUDA,,Euda Health Holdings Limited - Class A,US,NAS
-EVAC,,EQV Ventures Acquisition Corp. II Class ,US,NYS
 EVAX,,Evaxion A/S - American Depositary Share,US,NAS
 EVC,,Entravision Communications Corporation,US,NYS
 EVCM,,EverCommerce Inc.,US,NAS
 EVER,,"EverQuote, Inc.",US,NAS
 EVEX,,"Eve Holding, Inc.",US,NYS
-EVF,,Eaton Vance Senior Income Trust,US,NYS
-EVG,,Eaton Vance Short Diversified Income Fun,US,NYS
 EVGO,,EVgo Inc.,US,NAS
 EVH,,"Evolent Health, Inc Class A",US,NYS
 EVI,,"EVI Industries, Inc.",US,AMS
 EVLV,,"Evolv Technologies Holdings, Inc.",US,NAS
 EVMN,,"Evommune, Inc.",US,NYS
-EVN,,Eaton Vance Municipal Income Trust,US,NYS
-EVOX,,Evolution Global Acquisition Corp - Clas,US,NAS
 EVR,,Evercore Inc. Class A,US,NYS
 EVRG,,"Evergy, Inc.",US,NAS
 EVRL,,Everli Global Holdings,US,NAS
-EVT,,Eaton Vance Tax Advantaged Dividend Inco,US,NYS
 EVTC,,"Evertec, Inc.",US,NYS
 EVTL,,Vertical Aerospace Ltd.,US,NYS
-EVV,,Eaton Vance Limited Duration Income Fund,US,AMS
 EW,,Edwards Lifesciences Corporation,US,NYS
-EWAV,,East West Ave Acquisition Corp.,US,NAS
 EWBC,,"East West Bancorp, Inc.",US,NAS
 EWTX,,"Edgewise Therapeutics, Inc.",US,NAS
 EXC,,Exelon Corporation,US,NAS
 EXE,,Expand Energy Corporation,US,NAS
 EXEL,,"Exelixis, Inc.",US,NAS
 EXFY,,"Expensify, Inc.",US,NAS
-EXG,,Eaton Vance Tax-Managed Global Diversifi,US,NYS
 EXK,,Endeavour Silver Corporation,US,NYS
 EXLS,,"ExlService Holdings, Inc.",US,NAS
 EXOD,,"Exodus Movement, Inc. Class A",US,AMS
@@ -1691,13 +1504,11 @@ F,,Ford Motor Company,US,NYS
 FA,,First Advantage Corporation,US,NAS
 FABC,,"Fabric.AI, Inc.",US,NAS
 FAC,,Factorial Energy Inc.,US,NAS
-FACT,,FACT II Acquisition Corp. - Class A,US,NAS
 FAF,,First American Corporation (New),US,NYS
 FANG,,"Diamondback Energy, Inc.",US,NAS
 FAST,,Fastenal Company,US,NAS
 FATE,,"Fate Therapeutics, Inc.",US,NAS
 FATN,,"FatPipe, Inc. - common stock",US,NAS
-FAX,,"abrdn Asia-Pacific Income Fund, Inc.",US,AMS
 FBGL,,FBS Global Limited -,US,NAS
 FBIN,,"Fortune Brands Innovations, Inc.",US,NYS
 FBIO,,"Fortress Biotech, Inc.",US,NAS
@@ -1706,7 +1517,6 @@ FBK,,FB Financial Corporation,US,NYS
 FBLA,,"FB Bancorp, Inc.",US,NAS
 FBNC,,First Bancorp,US,NAS
 FBP,,First BanCorp. New,US,NYS
-FBRT,,"Franklin BSP Realty Trust, Inc.",US,NYS
 FBYD,,"Falcon's Beyond Global, Inc.",US,NAS
 FC,,Franklin Covey Company,US,NYS
 FCAP,,"First Capital, Inc.",US,NAS
@@ -1718,17 +1528,12 @@ FCFS,,"FirstCash Holdings, Inc.",US,NAS
 FCHL,,Fitness Champs Holdings Limited -,US,NAS
 FCN,,"FTI Consulting, Inc.",US,NYS
 FCNCA,,"First Citizens BancShares, Inc.",US,NAS
-FCPT,,"Four Corners Property Trust, Inc.",US,NYS
-FCRS,,FutureCrest Acquisition Corp. Class A,US,NYS
 FCUV,,Focus Universal Inc.,US,NAS
 FCX,,"Freeport-McMoRan, Inc.",US,NYS
 FDBC,,"Fidelity D & D Bancorp, Inc.",US,NAS
-FDGX,,First Digital Acquisition Corp Ltd. - Cl,US,NAS
-FDMM,,Freedom Metals Acquisition Corp. - Class,US,NAS
 FDMT,,"4D Molecular Therapeutics, Inc.",US,NAS
 FDS,,FactSet Research Systems Inc.,US,NYS
 FDSB,,"Fifth District Bancorp, Inc.",US,NAS
-FDUS,,Fidus Investment Corporation - Closed En,US,NAS
 FDX,,FedEx Corporation,US,NYS
 FDXF,,"FedEx Freight Holding Company, Inc.",US,NYS
 FE,,FirstEnergy Corp.,US,NYS
@@ -1741,7 +1546,6 @@ FER,,Ferrovial N.V. -,US,NAS
 FERG,,Ferguson Enterprises Inc.,US,NYS
 FET,,"Forum Energy Technologies, Inc.",US,NYS
 FF,,FutureFuel Corp.  Common shares,US,NYS
-FFA,,First Trust Enhanced Equity Income Fund ,US,NYS
 FFAI,,Faraday Future Intelligent Electric Inc.,US,NAS
 FFBC,,First Financial Bancorp.,US,NAS
 FFIN,,"First Financial Bankshares, Inc.",US,NAS
@@ -1751,7 +1555,6 @@ FFTT,,Masonglory Limited - Class A,US,NAS
 FG,,"F&G Annuities & Life, Inc.",US,NYS
 FGBI,,"First Guaranty Bancshares, Inc.",US,NAS
 FGI,,FGI Industries Ltd. -,US,NAS
-FGII,,FG Imperii Acquisition Corp. - Class A,US,NAS
 FGL,,Founder Group Limited - Class A,US,NAS
 FHB,,"First Hawaiian, Inc.",US,NAS
 FHI,,"Federated Hermes, Inc.",US,NYS
@@ -1763,8 +1566,6 @@ FIEE,,"FiEE, Inc",US,NAS
 FIG,,"Figma, Inc. Class A",US,NYS
 FIGR,,"Figure Technology Solutions, Inc.",US,NAS
 FIGS,,"FIGS, Inc. Class A",US,NYS
-FIGX,,FIGX Capital Acquisition Corp. - Class A,US,NAS
-FINS,,Angel Oak Financial Strategies Income Te,US,NYS
 FINW,,FinWise Bancorp,US,NAS
 FIP,,FTAI Infrastructure Inc.,US,NAS
 FIRY,,Firy Inc. Class A,US,NYS
@@ -1777,10 +1578,8 @@ FIVE,,"Five Below, Inc.",US,NAS
 FIVN,,"Five9, Inc.",US,NAS
 FIX,,"Comfort Systems USA, Inc.",US,NYS
 FIZZ,,National Beverage Corp.,US,NAS
-FJDI,,ARC Group Securities Acquisition I - Cla,US,NAS
 FJET,,"Starfighters Space, Inc.",US,AMS
 FKWL,,Franklin Wireless Corp. - common stock,US,NAS
-FLC,,Flaherty & Crumrine Total Return Fund In,US,NYS
 FLEX,,Flex Ltd. -,US,NAS
 FLG,,"Flagstar Bank, N.A.",US,NYS
 FLGT,,"Fulgent Genetics, Inc.",US,NAS
@@ -1792,7 +1591,6 @@ FLO,,"Flowers Foods, Inc.",US,NYS
 FLOC,,Flowco Holdings Inc. Class A,US,NYS
 FLR,,Fluor Corporation,US,NYS
 FLS,,Flowserve Corporation,US,NYS
-FLSC,,Frazier Life Sciences Acquisition Corp. ,US,NAS
 FLUT,,Flutter Entertainment plc,US,NYS
 FLWS,,"1-800-FLOWERS.COM, Inc.",US,NAS
 FLXS,,"Flexsteel Industries, Inc.",US,NAS
@@ -1800,15 +1598,12 @@ FLY,,Firefly Aerospace Inc.,US,NAS
 FLYE,,"Fly-E Group, Inc.",US,NAS
 FLYW,,Flywire Corporation - Voting,US,NAS
 FLYX,,"flyExclusive, Inc. Class A",US,AMS
-FMAC,,Future Money Acquisition Corporation -,US,NAS
 FMAO,,"Farmers & Merchants Bancorp, Inc.",US,NAS
 FMBH,,"First Mid Bancshares, Inc.",US,NAS
 FMBM,,F&M Bank Corp.,US,AMS
 FMC,,FMC Corporation,US,NYS
-FMN,,Federated Hermes Premier Municipal Incom,US,NYS
 FMNB,,Farmers National Banc Corp.,US,NAS
 FMX,,Fomento Economico Mexicano S.A.B. de C.V,US,NYS
-FMY,,First Trust Mortgage Income Fund Common ,US,NYS
 FN,,Fabrinet,US,NYS
 FNB,,F.N.B. Corporation,US,NYS
 FND,,"Floor & Decor Holdings, Inc.",US,NYS
@@ -1833,8 +1628,6 @@ FOXF,,Fox Factory Holding Corp.,US,NAS
 FPH,,"Five Point Holdings, LLC Class A Common ",US,NYS
 FPI,,Farmland Partners Inc.,US,NYS
 FPS,,"Forgent Power Solutions, Inc. Class A",US,NYS
-FR,,"First Industrial Realty Trust, Inc.",US,NYS
-FRA,,Blackrock Floating Rate Income Strategie,US,NYS
 FRAF,,Franklin Financial Services Corporation,US,NAS
 FRBA,,First Bank,US,NAS
 FRD,,Friedman Industries Inc.,US,NAS
@@ -1850,11 +1643,9 @@ FRPH,,"FRP Holdings, Inc.",US,NAS
 FRPT,,"Freshpet, Inc.",US,NAS
 FRSH,,Freshworks Inc.,US,NAS
 FRST,,Primis Financial Corp.,US,NAS
-FRT,,Federal Realty Investment Trust,US,NYS
 FRVO,,Fervo Energy Company - Class A common st,US,NAS
 FSBC,,Five Star Bancorp,US,NAS
 FSBW,,"FS Bancorp, Inc.",US,NAS
-FSHP,,Flag Ship Acquisition Corp. -,US,NAS
 FSI,,Flexible Solutions International Inc.,US,AMS
 FSK,,FS KKR Capital Corp.,US,NYS
 FSLR,,"First Solar, Inc.",US,NAS
@@ -1862,24 +1653,19 @@ FSLY,,"Fastly, Inc.",US,NAS
 FSM,,Fortuna Mining Corp. Common Shares,US,NYS
 FSP,,Franklin Street Properties Corp.,US,AMS
 FSS,,Federal Signal Corporation,US,NYS
-FSSL,,FS Specialty Lending Fund Common Shares ,US,NYS
 FSTR,,L.B. Foster Company,US,NAS
 FSUN,,FirstSun Capital Bancorp,US,NAS
 FSV,,FirstService Corporation - Common Shares,US,NAS
-FT,,Franklin Universal Trust,US,NYS
 FTAI,,FTAI Aviation Ltd.,US,NAS
 FTCI,,"FTC Solar, Inc.",US,NAS
 FTDR,,"Frontdoor, Inc.",US,NAS
 FTEK,,"Fuel Tech, Inc.",US,NAS
-FTF,,Franklin Limited Duration Income Trust C,US,AMS
 FTFT,,Future FinTech Group Inc.,US,NAS
 FTH,,"Faeth Therapeutics, Inc.",US,NAS
-FTHA,,Forefront Tech Holdings Acquisition Corp,US,NAS
 FTI,,TechnipFMC plc Ordinary Share,US,NYS
 FTK,,"Flotek Industries, Inc.",US,NYS
 FTLF,,"FitLife Brands, Inc.",US,NAS
 FTNT,,"Fortinet, Inc.",US,NAS
-FTRA,,FutureCorp Space Acquisition 1 Class A,US,NYS
 FTRE,,Fortrea Holdings Inc.,US,NAS
 FTS,,Fortis Inc. Common Shares,US,NYS
 FTV,,Fortive Corporation,US,NYS
@@ -1890,25 +1676,19 @@ FUL,,H. B. Fuller Company,US,NYS
 FULC,,"Fulcrum Therapeutics, Inc.",US,NAS
 FULT,,Fulton Financial Corporation,US,NAS
 FUN,,Six Flags Entertainment Corporation,US,NYS
-FUND,,"Sprott Focus Trust, Inc. - Closed End Fu",US,NAS
 FURY,,Fury Gold Mines Limited Common Shares,US,AMS
 FUSB,,"First US Bancshares, Inc.",US,NAS
-FVAV,,Fortress Value Acquisition Corp. V - Cla,US,NAS
 FVCB,,"FVCBankcorp, Inc.",US,NAS
-FVN,,Future Vision II Acquisition Corporation,US,NAS
 FVR,,"FrontView REIT, Inc.",US,NYS
 FVRR,,Fiverr International Ltd.,US,NYS
-FWAC,,Futurewave Acquisition Corporation -,US,NAS
 FWDI,,"Forward Industries, Inc.",US,NAS
 FWONA,,Liberty Media Corporation - Series A,US,NAS
 FWONK,,Liberty Media Corporation - Series C,US,NAS
 FWRD,,Forward Air Corporation,US,NAS
 FWRG,,"First Watch Restaurant Group, Inc.",US,NAS
-FXAC,,FortuneX Acquisition Corporation - Ordin,US,NAS
 FXHO,,UTime Limited - Class A,US,NAS
 FXNC,,First National Corporation,US,NAS
 G,,Genpact Limited,US,NYS
-GAB,,"Gabelli Equity Trust, Inc. (The)",US,NYS
 GABC,,"German American Bancorp, Inc.",US,NAS
 GAIA,,"Gaia, Inc.",US,NAS
 GAIN,,Gladstone Investment Corporation - Busin,US,NAS
@@ -1920,10 +1700,8 @@ GAP,,"Gap, Inc. (The)",US,NYS
 GASS,,"StealthGas, Inc. - common stock",US,NAS
 GATX,,GATX Corporation,US,NYS
 GAU,,Galiano Gold Inc.,US,AMS
-GBAB,,Guggenheim Taxable Municipal Bond & Inve,US,NYS
 GBC,,"Georgia Banking Company, Inc.",US,NAS
 GBCI,,"Glacier Bancorp, Inc.",US,NYS
-GBDC,,"Golub Capital BDC, Inc. - Closed End Fun",US,NAS
 GBFH,,GBank Financial Holdings Inc.,US,NAS
 GBLI,,"Global Indemnity Group, LLC - Class A Co",US,NAS
 GBR,,"New Concept Energy, Inc",US,AMS
@@ -1935,19 +1713,15 @@ GCMG,,GCM Grosvenor Inc.,US,NAS
 GCO,,Genesco Inc.,US,NYS
 GCT,,GigaCloud Technology Inc - Class A,US,NAS
 GCTS,,"GCT Semiconductor Holding, Inc.",US,NYS
-GCV,,Gabelli Convertible and Income Securitie,US,NYS
 GD,,General Dynamics Corporation,US,NYS
 GDC,,GD Culture Group Limited,US,NAS
 GDDY,,GoDaddy Inc. Class A,US,NYS
 GDEV,,GDEV Inc. -,US,NAS
 GDHG,,Golden Heaven Group Holdings Ltd.  - Cla,US,NAS
-GDL,,"GDL Fund, The Common Shares of Beneficia",US,NYS
 GDOT,,Green Dot Corporation Class A,US,NYS
 GDRX,,"GoodRx Holdings, Inc.",US,NAS
-GDV,,Gabelli Dividend & Income Trust Common S,US,NYS
 GDYN,,"Grid Dynamics Holdings, Inc.",US,NAS
 GE,,GE Aerospace,US,NYS
-GECC,,Great Elm Capital Corp. - Closed End Fun,US,NAS
 GEF,,Greif Inc. Class A,US,NYS
 GEF-B,,"Greif, Inc. Corporation Class B",US,NYS
 GEG,,"Great Elm Group, Inc.",US,NAS
@@ -1963,7 +1737,6 @@ GEOS,,Geospace Technologies Corporation,US,NAS
 GERN,,Geron Corporation,US,NAS
 GEV,,GE Vernova Inc.,US,NYS
 GEVO,,"Gevo, Inc.",US,NAS
-GF,,"New Germany Fund, Inc. (The)",US,NYS
 GFF,,Griffon Corporation,US,NYS
 GFL,,GFL Environmental Inc. Subordinate votin,US,NYS
 GFR,,Greenfire Resources Ltd. Common Shares,US,NYS
@@ -1971,16 +1744,12 @@ GFS,,GlobalFoundries Inc. - Ordinary Share,US,NAS
 GFUZ,,General Fusion Group Ltd. - Common Share,US,NAS
 GGB,,Gerdau S.A.,US,NYS
 GGG,,Graco Inc.,US,NYS
-GGN,,"GAMCO Global Gold, Natural Resources & I",US,AMS
 GGR,,Gogoro Inc. -,US,NAS
-GGT,,"Gabelli Multi-Media Trust, Inc. (The)",US,NYS
-GGZ,,Gabelli Global Small and Mid Cap Value T,US,NYS
 GH,,"Guardant Health, Inc.",US,NAS
 GHC,,Graham Holdings Company,US,NYS
 GHM,,Graham Corporation,US,NYS
 GHRS,,GH Research PLC -,US,NAS
 GHXI,,"Gores Holdings XI, Inc. - Class A",US,NAS
-GHY,,"PGIM Global High Yield Fund, Inc.",US,NYS
 GIB,,CGI Inc.,US,NYS
 GIBO,,GIBO Holdings Limited - Class A,US,NAS
 GIC,,Global Industrial Company,US,NYS
@@ -1994,33 +1763,23 @@ GITS,,"Global Interactive Technologies, Inc.",US,NAS
 GIW,,GigCapital8 Corp. - Class A,US,NAS
 GIX,,GigCapital9 Corp. - Class A Ordinary Sha,US,NAS
 GIXI,,Gix Internet Ltd. -,US,NAS
-GJH,,Synthetic Fixed-Income Securities Inc 6.,US,NYS
-GJO,,"Synthetic Fixed-Income Securities, Inc. ",US,NYS
-GJP,,"Synthetic Fixed-Income Securities, Inc. ",US,NYS
-GJR,,"Synthetic Fixed-Income Securities, Inc. ",US,NYS
-GJS,,Goldman Sachs Group Securities STRATS Tr,US,NYS
-GJT,,"Synthetic Fixed-Income Securities, Inc. ",US,NYS
 GKOS,,Glaukos Corporation,US,NYS
 GL,,Globe Life Inc.,US,NYS
-GLAD,,Gladstone Capital Corporation - Closed E,US,NAS
 GLAS,,Glass House Brands Inc. Subordinate Voti,US,NYS
 GLBE,,Global-E Online Ltd. - ordinary shares,US,NAS
 GLBS,,Globus Maritime Limited,US,NAS
 GLDG,,GoldMining Inc. Common Shares,US,AMS
 GLE,,Global Engine Group Holding Limited - Cl,US,NAS
-GLED,,GalaxyEdge Acquisition Corporation,US,NYS
 GLIBA,,Liberty Capital Corporation - Series A G,US,NAS
 GLIBK,,Liberty Capital Corporation - Series C G,US,NAS
 GLNG,,Golar LNG Limited - Common Shares,US,NAS
 GLOB,,Globant S.A. Common Shares,US,NYS
 GLOO,,"Gloo Holdings, Inc.",US,NAS
 GLPI,,"Gaming and Leisure Properties, Inc.",US,NAS
-GLQ,,Clough Global Equity Fund Clough Global ,US,AMS
 GLRE,,"Greenlight Reinsurance, Ltd. - Class A",US,NAS
 GLSI,,"Greenwich LifeSciences, Inc. - Common st",US,NAS
 GLU,,Gabelli Global Utility Common Shares of ,US,AMS
 GLUE,,"Monte Rosa Therapeutics, Inc.",US,NAS
-GLV,,Clough Global Dividend and Income Fund C,US,AMS
 GLW,,Corning Incorporated,US,NYS
 GLXG,,Galaxy Payroll Group Limited - Class A,US,NAS
 GLXY,,Galaxy Digital Inc. - Class A common sto,US,NAS
@@ -2040,7 +1799,6 @@ GNPX,,"Genprex, Inc.",US,NAS
 GNRC,,Generac Holdlings Inc.,US,NYS
 GNS,,Genius Group Limited,US,AMS
 GNSS,,Genasys Inc.,US,NAS
-GNT,,"GAMCO Natural Resources, Gold & Income T",US,NYS
 GNTX,,Gentex Corporation,US,NAS
 GNW,,Genworth Financial Inc,US,NYS
 GO,,Grocery Outlet Holding Corp.,US,NAS
@@ -2048,20 +1806,16 @@ GOAI,,Eva Live Inc.,US,NAS
 GOGO,,Gogo Inc.,US,NAS
 GOLD,,"Gold.com, Inc.",US,NYS
 GOLF,,Acushnet Holdings Corp.,US,NYS
-GOOD,,Gladstone Commercial Corporation - Real ,US,NAS
 GOOG,,Alphabet Inc. - Class C Capital Stock,US,NAS
 GOOGL,,Alphabet Inc.,US,NAS
 GOOS,,Canada Goose Holdings Inc. Subordinate V,US,NYS
 GORO,,Goldgroup Mining Inc. Common Shares,US,AMS
 GOSS,,"Gossamer Bio, Inc.",US,NAS
 GOW,,GOWell Energy Technology - Ordinary shar,US,NAS
-GPAC,,General Purpose Acquisition Corp. - Clas,US,NAS
-GPAT,,GP-Act III Acquisition Corp. - Class A O,US,NAS
 GPC,,Genuine Parts Company,US,NYS
 GPGI,,"GPGI, Inc. Class A",US,NYS
 GPI,,"Group 1 Automotive, Inc.",US,NYS
 GPK,,Graphic Packaging Holding Company,US,NYS
-GPMT,,Granite Point Mortgage Trust Inc.,US,NYS
 GPN,,Global Payments Inc.,US,NYS
 GPOR,,Gulfport Energy Corporation Common Share,US,NYS
 GPRE,,"Green Plains, Inc.",US,NAS
@@ -2076,7 +1830,6 @@ GRC,,Gorman-Rupp Company (The),US,NYS
 GRCE,,"Grace Therapeutics, Inc.",US,NAS
 GRDN,,"Guardian Pharmacy Services, Inc. Class A",US,NYS
 GRDX,,GridAI Power Corp.,US,NAS
-GRF,,"Eagle Capital Growth Fund, Inc.",US,AMS
 GRI,,"GRI Bio, Inc.",US,NAS
 GRML,,Greenland Mines Ltd,US,NAS
 GRMN,,Garmin Ltd.,US,NYS
@@ -2091,18 +1844,14 @@ GRPN,,"Groupon, Inc.",US,NAS
 GRRR,,Gorilla Technology Group Inc. - Ordinary,US,NAS
 GRSD,,Grandstand Limited -,US,NAS
 GRWG,,GrowGeneration Corp.,US,NAS
-GRX,,The Gabelli Healthcare & Wellness Trust ,US,NYS
 GS,,"Goldman Sachs Group, Inc. (The)",US,NYS
 GSAT,,"Globalstar, Inc.",US,NAS
 GSBC,,"Great Southern Bancorp, Inc.",US,NAS
 GSBD,,"Goldman Sachs BDC, Inc.",US,NYS
-GSHR,,Gesher Acquisition Corp. II - Class A,US,NAS
 GSIT,,"GSI Technology, Inc.",US,NAS
 GSIW,,Garden Stage Limited - Class A,US,NAS
 GSL,,Global Ship Lease Inc New Class A Common,US,NYS
 GSM,,Ferroglobe PLC -,US,NAS
-GSRF,,GSR IV Acquisition Corp. - Class A ordin,US,NAS
-GSRV,,GSR V Acquisition Corp. - Class A ordina,US,NAS
 GT,,The Goodyear Tire & Rubber Company,US,NAS
 GTBP,,"GT Biopharma, Inc.",US,NAS
 GTE,,Gran Tierra Energy Inc.,US,AMS
@@ -2115,11 +1864,8 @@ GTN,,"Gray Media, Inc.",US,NYS
 GTN-A,,"Gray Media, Inc. Class A",US,NYS
 GTX,,Garrett Motion Inc.,US,NAS
 GTY,,Getty Realty Corporation,US,NYS
-GUAC,,Berto Acquisition Corp. II -,US,NAS
 GUER,,"Guerrilla RF, Inc.",US,NAS
-GUG,,Guggenheim Active Allocation Fund Common,US,NYS
 GURE,,"Gulf Resources, Inc.",US,NAS
-GUT,,Gabelli Utility Trust (The),US,NYS
 GVA,,Granite Construction Incorporated,US,NYS
 GVH,,Globavend Holdings Limited - Ord Shares,US,NAS
 GWAV,,"Greenwave Technology Solutions, Inc.",US,NAS
@@ -2130,7 +1876,6 @@ GXO,,"GXO Logistics, Inc.",US,NYS
 GYRE,,"Gyre Therapeutics, Inc.",US,NAS
 GYRO,,"Gyrodyne , LLC",US,NAS
 H,,Hyatt Hotels Corporation Class A,US,NYS
-HACQ,,HCM IV Acquisition Corp. - Class A Ordin,US,NAS
 HAE,,Haemonetics Corporation,US,NYS
 HAFC,,Hanmi Financial Corporation,US,NAS
 HAFN,,Hafnia Limited Common Shares,US,NYS
@@ -2140,7 +1885,6 @@ HAO,,Haoxi Health Technology Limited - Class ,US,NAS
 HAPN,,"Happen, Inc.",US,NAS
 HAS,,"Hasbro, Inc.",US,NAS
 HASI,,"HA Sustainable Infrastructure Capital, I",US,NYS
-HAVA,,Harvard Ave Acquisition Corporation - Cl,US,NAS
 HAWK,,"HawkEye 360, Inc.",US,NYS
 HAYW,,"Hayward Holdings, Inc.",US,NYS
 HBAN,,Huntington Bancshares Incorporated,US,NAS
@@ -2152,7 +1896,6 @@ HBNB,,Hotel101 Global Holdings Corp. - Class A,US,NAS
 HBNC,,"Horizon Bancorp, Inc.",US,NAS
 HBT,,"HBT Financial, Inc.",US,NAS
 HCA,,"HCA Healthcare, Inc.",US,NYS
-HCAC,,Hall Chadwick Acquisition Corp. - Class ,US,NAS
 HCAI,,Huachen AI Parking Management Technology,US,NAS
 HCAT,,"Health Catalyst, Inc - Common stock",US,NAS
 HCC,,"Warrior Met Coal, Inc.",US,NYS
@@ -2160,7 +1903,6 @@ HCHL,,Happy City Holdings Limited - Class A Or,US,NAS
 HCI,,"HCI Group, Inc.",US,NYS
 HCIC,,Hennessy Capital Investment Corp. VIII -,US,NAS
 HCKT,,"The Hackett Group, Inc.",US,NAS
-HCMA,,HCM III Acquisition Corp. - Class A Ordi,US,NAS
 HCSG,,"Healthcare Services Group, Inc.",US,NAS
 HCWB,,HCW Biologics Inc.,US,NAS
 HD,,"Home Depot, Inc. (The)",US,NYS
@@ -2171,15 +1913,12 @@ HEI,,Heico Corporation,US,NYS
 HEI-A,,Heico Corporation,US,NYS
 HELE,,Helen of Troy Limited,US,NAS
 HELP,,Helus Pharma Inc.,US,NAS
-HEQ,,John Hancock Diversified Income Fund Com,US,NYS
-HERZ,,"Herzfeld Credit Income Fund, Inc.  - Clo",US,NAS
 HESM,,Hess Midstream LP Class A Representing L,US,NYS
 HFBL,,"Home Federal Bancorp, Inc. of Louisiana",US,NAS
 HFFG,,HF Foods Group Inc.,US,NAS
 HFWA,,Heritage Financial Corporation,US,NAS
 HG,,"Hamilton Insurance Group, Ltd. Class B C",US,NYS
 HGBL,,Heritage Global Inc.,US,NAS
-HGLB,,Highland Global Allocation Fund,US,NYS
 HGTY,,"Hagerty, Inc. Class A",US,NYS
 HGV,,Hilton Grand Vacations Inc.,US,NYS
 HHH,,Howard Hughes Holdings Inc.,US,NYS
@@ -2194,7 +1933,6 @@ HIPO,,Hippo Holdings Inc.,US,NYS
 HITI,,High Tide Inc. - Common Shares,US,NAS
 HIVE,,HIVE Digital Technologies Ltd - Common S,US,NAS
 HIW,,"Highwoods Properties, Inc.",US,NYS
-HIX,,Western Asset High Income Fund II Inc.,US,NYS
 HKPD,,"Cellyan Biotechnology Co., Ltd  - Class ",US,NAS
 HL,,Hecla Mining Company,US,NYS
 HLF,,Herbalife Ltd. Common Shares,US,NYS
@@ -2232,7 +1970,6 @@ HOV,,"Hovnanian Enterprises, Inc. Class A",US,NYS
 HOVR,,New Horizon Aircraft Ltd. - Class A,US,NAS
 HP,,"Helmerich & Payne, Inc.",US,NYS
 HPE,,Hewlett Packard Enterprise Company,US,NYS
-HPF,,John Hancock Pfd Income Fund II Pfd Inco,US,NYS
 HPK,,"HighPeak Energy, Inc.",US,NAS
 HPP,,"Hudson Pacific Properties, Inc.",US,NYS
 HPQ,,HP Inc.,US,NYS
@@ -2241,7 +1978,6 @@ HQH,,abrdn Healthcare Investors Shares of Ben,US,NYS
 HQI,,"HireQuest, Inc.",US,NAS
 HQL,,abrdn Life Sciences Investors Shares of ,US,NYS
 HQY,,"HealthEquity, Inc.",US,NAS
-HR,,Healthcare Realty Trust Incorporated,US,NYS
 HRB,,"H&R Block, Inc.",US,NYS
 HRI,,Herc Holdings Inc.,US,NYS
 HRL,,Hormel Foods Corporation,US,NYS
@@ -2258,10 +1994,8 @@ HSLV,,Highlander Silver Corp. Common Shares,US,AMS
 HST,,"Host Hotels & Resorts, Inc.",US,NAS
 HSTM,,"HealthStream, Inc.",US,NAS
 HSY,,The Hershey Company,US,NYS
-HTB,,"HomeTrust Bancshares, Inc.",US,NYS
 HTCO,,High-Trend International Group - Class A,US,NAS
 HTCR,,"Heartcore Enterprises, Inc.",US,NAS
-HTD,,John Hancock Tax Advantaged Dividend Inc,US,NYS
 HTFL,,"Heartflow, Inc.",US,NAS
 HTGC,,"Hercules Capital, Inc.",US,NYS
 HTH,,Hilltop Holdings Inc.,US,NYS
@@ -2289,17 +2023,12 @@ HWKN,,"Hawkins, Inc.",US,NAS
 HWM,,Howmet Aerospace Inc.,US,NYS
 HXL,,Hexcel Corporation,US,NYS
 HY,,"Hyster-Yale, Inc. Class A common stock",US,NYS
-HYAC,,Haymaker Acquisition Corp V Class A,US,NYS
 HYFT,,MindWalk Holdings Corp.,US,NAS
 HYLN,,Hyliion Holdings Corp. Class A,US,AMS
 HYMC,,Hycroft Mining Holding Corporation,US,NAS
 HYNE,,"Hoyne Bancorp, Inc.",US,NAS
 HYPD,,"Hyperion DeFi, Inc.",US,NAS
-HYT,,"Blackrock Corporate High Yield Fund, Inc",US,NYS
 IA,,"Innovative Solutions and Support, Inc.",US,NAS
-IACO,,Idea Acquisition Corp. - Class A,US,NAS
-IACQ,,Irenic Acquisition Corp. - Class A,US,NAS
-IAF,,"abrdn Australia Equity Fund, Inc.",US,AMS
 IAG,,Iamgold Corporation,US,NYS
 IAM,,"Iambic Therapeutics, Inc.",US,NAS
 IART,,Integra LifeSciences Holdings Corporatio,US,NAS
@@ -2323,42 +2052,31 @@ ICLR,,ICON plc -,US,NAS
 ICON,,Icon Energy Corp. - Common stock,US,NAS
 ICUI,,"ICU Medical, Inc.",US,NAS
 IDA,,"IDACORP, Inc.",US,NYS
-IDAC,,Iron Dome Acquisition I Corp. - Class A,US,NAS
 IDAI,,T Stamp Inc.,US,NAS
 IDCC,,"InterDigital, Inc.",US,NAS
-IDE,,"Voya Infrastructure, Industrials and Mat",US,NYS
 IDN,,"Intellicheck, Inc.",US,NAS
 IDR,,"Idaho Strategic Resources, Inc.",US,AMS
 IDT,,IDT Corporation Class B,US,NYS
 IDXX,,"IDEXX Laboratories, Inc.",US,NAS
 IDYA,,"IDEAYA Biosciences, Inc.",US,NAS
 IE,,Ivanhoe Electric Inc.,US,AMS
-IEAG,,Infinite Eagle Acquisition Corp. - Class,US,NAS
 IESC,,"IES Holdings, Inc.",US,NAS
 IEX,,IDEX Corporation,US,NYS
 IFBD,,"Infobird Co., Ltd -",US,NAS
 IFF,,"International Flavors & Fragrances, Inc.",US,NYS
-IFN,,"Aberdeen India Fund, Inc.",US,NYS
 IFRX,,InflaRx N.V.,US,NAS
 IFS,,Intercorp Financial Services Inc. Common,US,NYS
-IGAC,,Invest Green Acquisition Corporation - C,US,NAS
 IGC,,"IGC Pharma, Inc.",US,AMS
 IGIC,,International General Insurance Holdings,US,NAS
-IGR,,CBRE Global Real Estate Income Fund Comm,US,NYS
 IHRT,,"iHeartMedia, Inc.",US,NAS
 IHS,,IHS Holding Limited,US,NYS
-IHT,,InnSuites Hospitality Trust Shares of Be,US,AMS
-IIF,,"Morgan Stanley India Investment Fund, In",US,NYS
 III,,"Information Services Group, Inc.",US,NAS
 IIIN,,"Insteel Industries, Inc.",US,NYS
 IIIV,,"i3 Verticals, Inc.",US,NAS
-IIM,,Invesco Value Municipal Income Trust,US,NYS
 IIPR,,"Innovative Industrial Properties, Inc.",US,NYS
 IKT,,"Inhibikase Therapeutics, Inc.",US,NAS
 ILAG,,Intelligent Living Application Group Inc,US,NAS
-ILLU,,Illumination Acquisition Corp I - Class ,US,NAS
 ILMN,,"Illumina, Inc.",US,NAS
-ILPT,,Industrial Logistics Properties Trust - ,US,NAS
 IMA,,"ImageneBio, Inc.",US,NAS
 IMAX,,Imax Corporation,US,NYS
 IMC,,IMC Rare Earths Ltd,US,AMS
@@ -2378,7 +2096,6 @@ IMUX,,"Immunic, Inc.",US,NAS
 IMVT,,"Immunovant, Inc.",US,NAS
 IMXI,,"International Money Express, Inc.",US,NAS
 INAB,,"IN8bio, Inc.",US,NAS
-INAC,,Indigo Acquisition Corp. -,US,NAS
 INBK,,First Internet Bancorp,US,NAS
 INBS,,Intelligent Bio Solutions Inc.,US,NAS
 INBX,,"Inhibrx Biosciences, Inc.",US,NAS
@@ -2435,7 +2152,6 @@ IP,,International Paper Company,US,NYS
 IPAR,,"Interparfums, Inc.",US,NAS
 IPDN,,"Professional Diversity Network, Inc.",US,NAS
 IPGP,,IPG Photonics Corporation,US,NAS
-IPHX,,Inflection Point Acquisition Corp. VIII ,US,NAS
 IPI,,"Intrepid Potash, Inc",US,NYS
 IPM,,Intelligent Protection Management Corp.,US,NAS
 IPSC,,"Century Therapeutics, Inc.",US,NAS
@@ -2444,26 +2160,19 @@ IPVV,,"InterPrivate Investment Partners V, Inc.",US,NAS
 IPW,,iPower Inc.,US,NAS
 IPWR,,Ideal Power Inc.,US,NAS
 IPX,,IperionX Limited - American Depositary S,US,NAS
-IPXG,,Inection Point Acquisition Corp. VII  - ,US,NAS
-IQI,,Invesco Quality Municipal Income Trust,US,NYS
 IQST,,iQSTEL Inc.,US,NAS
 IQV,,"IQVIA Holdings, Inc.",US,NYS
 IR,,Ingersoll Rand Inc.,US,NYS
-IRAB,,Iris Acquisition Corp II Class A,US,NYS
 IRD,,"Opus Genetics, Inc.",US,NAS
 IRDM,,Iridium Communications Inc,US,NAS
 IREN,,IREN Limited -,US,NAS
-IRHO,,Iron Horse Acquisitions II Corp.,US,NAS
 IRLA,,IRulya Therapeutics Inc.,US,NAS
 IRM,,Iron Mountain Incorporated (Delaware)Com,US,NYS
 IRMD,,iRadimed Corporation,US,NAS
 IRON,,"Disc Medicine, Inc.",US,NAS
-IRT,,"Independence Realty Trust, Inc.",US,NYS
 IRTC,,"iRhythm Holdings, Inc.",US,NAS
 IRWD,,"Ironwood Pharmaceuticals, Inc.",US,NAS
 ISBA,,Isabella Bank Corporation - Common stock,US,NAS
-ISD,,"PGIM High Yield Bond Fund, Inc.",US,NYS
-ISNR,,Snow Rothschild Acquisition Corp. - Clas,US,NAS
 ISOU,,IsoEnergy Ltd. Common Shares,US,AMS
 ISPC,,iSpecimen Inc.,US,NAS
 ISPR,,Ispire Technology Inc.,US,NAS
@@ -2471,7 +2180,6 @@ ISRG,,"Intuitive Surgical, Inc.",US,NAS
 ISTR,,Investar Holding Corporation,US,NAS
 IT,,"Gartner, Inc.",US,NYS
 ITG,,"ITG, Inc.",US,NAS
-ITHA,,ITHAX Acquisition Corp III - Class A,US,NAS
 ITIC,,Investors Title Company,US,NAS
 ITOC,,iTonic Holdings Ltd - Class A,US,NAS
 ITP,,"IT Tech Packaging, Inc.",US,AMS
@@ -2483,18 +2191,15 @@ ITW,,Illinois Tool Works Inc.,US,NYS
 IVA,,Inventiva S.A. - American Depository Sha,US,NAS
 IVF,,"INVO Fertility, Inc.",US,NAS
 IVR,,INVESCO MORTGAGE CAPITAL INC,US,NYS
-IVT,,InvenTrust Properties Corp.,US,NYS
 IVZ,,Invesco Ltd,US,NYS
 IXHL,,Incannex Healthcare Inc.,US,NAS
 IZEA,,"IZEA Worldwide, Inc.",US,NAS
 J,,Jacobs Solutions Inc.,US,NYS
 JACK,,Jack In The Box Inc.,US,NAS
-JACS,,Jackson Acquisition Company II Class A,US,NYS
 JAGU,,Jaguar Uranium Corp. Class A Common Shar,US,AMS
 JAKK,,"JAKKS Pacific, Inc.",US,NAS
 JAN,,"Janus Living, Inc. Class A-1",US,NYS
 JANX,,"Janux Therapeutics, Inc.",US,NAS
-JATT,,JATT II Acquisition Corp -,US,NAS
 JAZZ,,Jazz Pharmaceuticals plc -,US,NAS
 JBDI,,JBDI Holdings Limited - Class A,US,NAS
 JBGS,,JBG SMITH Properties Common Shares ,US,NYS
@@ -2508,7 +2213,6 @@ JBS,,JBS N.V. Class A Common Shares,US,NYS
 JBSS,,"John B. Sanfilippo & Son, Inc.",US,NAS
 JBTM,,JBT Marel Corporation,US,NYS
 JCAP,,"Jefferson Capital, Inc.",US,NAS
-JCE,,Nuveen Core Equity Alpha Fund Common Sha,US,NYS
 JCI,,Johnson Controls International plc Ordin,US,NYS
 JCSE,,JE Cleantech Holdings Limited -,US,NAS
 JCTC,,Jewett-Cameron Trading Company - Common ,US,NAS
@@ -2516,11 +2220,6 @@ JDZG,,JIADE LIMITED - Class A,US,NAS
 JEF,,Jefferies Financial Group Inc.,US,NYS
 JELD,,"JELD-WEN Holding, Inc.",US,NYS
 JEM,,707 Cayman Holdings Limited -,US,NAS
-JENA,,Jena Acquisition Corporation II Class A,US,NYS
-JFR,,Nuveen Floating Rate Income Fund,US,NYS
-JGH,,Nuveen Global High Income Fund Common Sh,US,NYS
-JHI,,John Hancock Investors Trust,US,NYS
-JHS,,John Hancock Income Securities Trust,US,NYS
 JHX,,James Hardie Industries plc.,US,NYS
 JILL,,"J. Jill, Inc.",US,NYS
 JJSF,,J & J Snack Foods Corp.,US,NAS
@@ -2528,25 +2227,17 @@ JKHY,,"Jack Henry & Associates, Inc.",US,NAS
 JL,,J-Long Group Limited - Class A,US,NAS
 JLHL,,Julong Holding Limited - Class A,US,NAS
 JLL,,Jones Lang LaSalle Incorporated,US,NYS
-JLS,,Nuveen Mortgage and Income Fund,US,NYS
 JMKE,,Jersey Mike's Subs Inc. Class A,US,NYS
-JMM,,Nuveen Multi-Market Income Fund (MA),US,NYS
 JMSB,,"John Marshall Bancorp, Inc.",US,NAS
 JNJ,,Johnson & Johnson,US,NYS
 JOB,,GEE Group Inc.,US,AMS
 JOBY,,"Joby Aviation, Inc.",US,NYS
 JOE,,St. Joe Company (The),US,NYS
-JOF,,Japan Smaller Capitalization Fund Inc,US,NYS
-JONE,,Jones Ventures INTL Acquisition1 Corp - ,US,NAS
 JOUT,,Johnson Outdoors Inc.,US,NAS
 JPM,,JP Morgan Chase & Co.,US,NYS
-JQC,,Nuveen Credit Strategies Income Fund Sha,US,NYS
-JRI,,Nuveen Real Asset Income and Growth Fund,US,NYS
-JRS,,Nuveen Real Estate Income Fund Common Sh,US,NYS
 JRSH,,"Jerash Holdings (US), Inc.",US,NAS
 JRVR,,"James River Group Holdings, Inc.",US,NAS
 JTAI,,Jet.AI Inc.,US,NAS
-JTTT,,JATT III Acquisition Corp -,US,NAS
 JVA,,"Coffee Holding Co., Inc.",US,NAS
 JWEL,,Jowell Global Ltd. -,US,NAS
 JXG,,JX Luxventure Group Inc.,US,NAS
@@ -2566,7 +2257,6 @@ KBH,,KB Home,US,NYS
 KBON,,Karbon Capital Partners Corp. - Class A,US,NAS
 KBR,,"KBR, Inc.",US,NYS
 KBSX,,FST Corp. -,US,NAS
-KCHV,,Kochav Defense Acquisition Corp. - Class,US,NAS
 KD,,"Kyndryl Holdings, Inc.",US,NYS
 KDK,,"Kodiak AI, Inc.",US,NAS
 KDP,,Keurig Dr Pepper Inc.,US,NAS
@@ -2580,10 +2270,7 @@ KEQU,,Kewaunee Scientific Corporation,US,NAS
 KEX,,Kirby Corporation,US,NYS
 KEY,,KeyCorp,US,NYS
 KEYS,,Keysight Technologies Inc.,US,NYS
-KEYY,,Keystone Acquisition Corp. - Class A,US,NAS
-KF,,"Korea Fund, Inc. (The) New",US,NYS
 KFFB,,Kentucky First Federal Bancorp,US,NAS
-KFII,,K&F Growth Acquisition Corp. II - Class ,US,NAS
 KFRC,,"Kforce, Inc.",US,NYS
 KFY,,Korn Ferry,US,NYS
 KG,,"Kestrel Group, Ltd.",US,NAS
@@ -2630,10 +2317,7 @@ KPET,,KPET Ultra Paceline Corporation Class A,US,NYS
 KPLT,,"Katapult Holdings, Inc.",US,NAS
 KPRX,,"Kiora Pharmaceuticals, Inc.",US,NAS
 KR,,Kroger Company (The),US,NYS
-KRAQ,,KRAKacquisition Corp - Class A,US,NAS
 KRC,,Kilroy Realty Corporation,US,NYS
-KREF,,KKR Real Estate Finance Trust Inc.,US,NYS
-KRG,,Kite Realty Group Trust,US,NYS
 KRMD,,"KORU Medical Systems, Inc.",US,NAS
 KRMN,,Karman Holdings Inc.,US,NYS
 KRNT,,Kornit Digital Ltd. -,US,NAS
@@ -2642,7 +2326,6 @@ KRO,,Kronos Worldwide Inc,US,NYS
 KROS,,"Keros Therapeutics, Inc. - common stock",US,NAS
 KRRO,,"Korro Bio, Inc.",US,NAS
 KRSA,,"Korsana Biosciences, Inc.",US,NAS
-KRSP,,Rice Acquisition Corporation 3 Class A,US,NYS
 KRT,,Karat Packaging Inc.,US,NAS
 KRUS,,"Kura Sushi USA, Inc.",US,NAS
 KRYS,,"Krystal Biotech, Inc.",US,NAS
@@ -2651,9 +2334,7 @@ KSS,,Kohl's Corporation,US,NYS
 KT,,KT Corporation,US,NYS
 KTB,,"Kontoor Brands, Inc.",US,NYS
 KTCC,,Key Tronic Corporation,US,NAS
-KTN,,Structured Products Corp 8.205% CorTS 8.,US,NYS
 KTOS,,"Kratos Defense & Security Solutions, Inc",US,NAS
-KTWO,,K2 Capital Acquisition Corporation - Cla,US,NAS
 KULR,,"KULR Technology Group, Inc.",US,AMS
 KURA,,"Kura Oncology, Inc.",US,NAS
 KUST,,"Kustom Entertainment, Inc.",US,NAS
@@ -2664,14 +2345,12 @@ KWY,,Kingsway Corporation,US,NYS
 KXIN,,Kaixin Holdings -,US,NAS
 KYIV,,Kyivstar Group Ltd. - Common Shares,US,NAS
 KYMR,,"Kymera Therapeutics, Inc.",US,NAS
-KYN,,Kayne Anderson Energy Infrastructure Fun,US,NYS
 KYTX,,"Kyverna Therapeutics, Inc.",US,NAS
 L,,Loews Corporation,US,NYS
 LAC,,Lithium Americas Corp. Common Shares,US,NYS
 LAD,,"Lithia Motors, Inc.",US,NYS
 LADR,,Ladder Capital Corp Class A,US,NYS
 LAES,,SEALSQ Corp -,US,NAS
-LAFA,,LaFayette Acquisition Corp. - Ordinary S,US,NAS
 LAKE,,"Lakeland Industries, Inc.",US,NAS
 LAMR,,Lamar Advertising Company,US,NAS
 LAND,,Gladstone Land Corporation,US,NAS
@@ -2679,7 +2358,6 @@ LANV,,Lanvin Group Holdings Limited,US,NYS
 LAR,,Lithium Argentina AG Common Shares,US,NYS
 LARK,,Landmark Bancorp Inc.,US,NAS
 LASR,,"nLIGHT, Inc.",US,NAS
-LATA,,Galata Acquisition Corp. II - Class A,US,NAS
 LAUR,,"Laureate Education, Inc.",US,NAS
 LAW,,"CS Disco, Inc.",US,NYS
 LAZ,,"Lazard, Inc.",US,NYS
@@ -2690,7 +2368,6 @@ LBRX,,LB Pharmaceuticals Inc,US,NAS
 LBTYA,,Liberty Global Ltd. - Class A Common Sha,US,NAS
 LBTYB,,Liberty Global Ltd. - Class B Common Sha,US,NAS
 LBTYK,,Liberty Global Ltd. - Class C Common Sha,US,NAS
-LCCC,,Lakeshore Acquisition III Corp. -,US,NAS
 LCFY,,Locafy Limited - Ordinary Share,US,NAS
 LCID,,"Lucid Group, Inc.",US,NAS
 LCII,,LCI Industries,US,NYS
@@ -2704,7 +2381,6 @@ LDOS,,"Leidos Holdings, Inc.",US,NYS
 LE,,"Lands' End, Inc.",US,NAS
 LEA,,Lear Corporation,US,NYS
 LECO,,"Lincoln Electric Holdings, Inc. - Common",US,NAS
-LEDR,,Leader's Advantage Acquisition Corp. - C,US,NAS
 LEDS,,SemiLEDS Corporation,US,NAS
 LEE,,"Lee Enterprises, Incorporated",US,NAS
 LEGH,,Legacy Housing Corporation,US,NAS
@@ -2712,15 +2388,12 @@ LEGO,,Legato Merger Corp. IV,US,AMS
 LEN,,Lennar Corporation Class A,US,NYS
 LEN-B,,Lennar Corporation Class B,US,NYS
 LENZ,,"LENZ Therapeutics, Inc.",US,NAS
-LEO,,"BNY Mellon Strategic Municipals, Inc.",US,NYS
 LEU,,Centrus Energy Corp. Class A,US,NYS
 LEVI,,Levi Strauss & Co Class A,US,NYS
 LEXX,,Lexaria Bioscience Corp.,US,NAS
-LFAC,,Leapfrog Acquisition Corporation - Class,US,NAS
 LFCR,,"Lifecore Biomedical, Inc.",US,NAS
 LFMD,,"LifeMD, Inc.",US,NAS
 LFST,,"LifeStance Health Group, Inc.",US,NAS
-LFT,,"Lument Finance Trust, Inc.",US,NYS
 LFTO,,"Liftoff Mobile, Inc.",US,NAS
 LFUS,,"Littelfuse, Inc.",US,NAS
 LFVN,,Lifevantage Corporation,US,NAS
@@ -2728,7 +2401,6 @@ LFWD,,Lifeward Ltd. -,US,NAS
 LGCL,,Lucas GC Limited - Class A,US,NAS
 LGCY,,Legacy Education Inc.,US,AMS
 LGHL,,Lion Group Holding Ltd. - American Depos,US,NAS
-LGI,,Lazard Global Total Return and Income Fu,US,NYS
 LGIH,,"LGI Homes, Inc.",US,NAS
 LGL,,"LGL Group, Inc. (The)",US,AMS
 LGN,,Legence Corp. - Class A Common stock,US,NAS
@@ -2762,7 +2434,6 @@ LIVE,,Live Ventures Incorporated,US,NAS
 LIVN,,LivaNova PLC -,US,NAS
 LKFN,,Lakeland Financial Corporation,US,NAS
 LKQ,,LKQ Corporation,US,NAS
-LKSP,,Lake Superior Acquisition Corp. - Class ,US,NAS
 LLY,,Eli Lilly and Company,US,NYS
 LLYVA,,"Liberty Live Holdings, Inc. - Series A L",US,NAS
 LLYVK,,"Liberty Live Holdings, Inc. - Series C L",US,NAS
@@ -2792,12 +2463,9 @@ LOMA,,Loma Negra Compania Industrial Argentina,US,NYS
 LONA,,"LeonaBio, Inc.",US,NAS
 LOPE,,"Grand Canyon Education, Inc.",US,NAS
 LOVE,,The Lovesac Company,US,NAS
-LOVI,,Live Oak Acquisition Corp. VI - Class A,US,NAS
 LOW,,"Lowe's Companies, Inc.",US,NYS
 LPA,,Logistic Properties of the Americas,US,AMS
-LPBB,,Launch Two Acquisition Corp. - Class A,US,NAS
 LPCN,,Lipocine Inc.,US,NAS
-LPCV,,Launchpad Cadenza Acquisition Corp I - C,US,NAS
 LPG,,Dorian LPG Ltd.,US,NYS
 LPL,,"LG Display Co, Ltd AMERICAN DEPOSITORY S",US,NYS
 LPLA,,LPL Financial Holdings Inc.,US,NAS
@@ -2834,7 +2502,6 @@ LVO,,"LiveOne, Inc.",US,NAS
 LVS,,Las Vegas Sands Corp.,US,NYS
 LVWR,,"LiveWire Group, Inc.",US,NYS
 LW,,"Lamb Weston Holdings, Inc.",US,NYS
-LWAC,,LightWave Acquisition Corp. - Class A,US,NAS
 LWAY,,"Lifeway Foods, Inc.",US,NAS
 LWLG,,"Lightwave Logic, Inc.",US,NAS
 LXEO,,"Lexeo Therapeutics, Inc.",US,NAS
@@ -2889,22 +2556,18 @@ MBLY,,Mobileye Global Inc.,US,NAS
 MBOT,,Microbot Medical Inc.,US,NAS
 MBRX,,"Moleculin Biotech, Inc.",US,NAS
 MBUU,,"Malibu Boats, Inc.",US,NAS
-MBVI,,M3-Brigade Acquisition VI Corp. - Class ,US,NAS
 MBWM,,Mercantile Bank Corporation,US,NAS
 MBX,,"MBX Biosciences, Inc.",US,NAS
 MC,,Moelis & Company Class A,US,NYS
-MCAH,,Mountain Crest Acquisition 6 Corp. -,US,NAS
 MCB,,Metropolitan Bank Holding Corp.,US,NYS
 MCBS,,"MetroCity Bankshares, Inc.",US,NAS
 MCD,,McDonald's Corporation,US,NYS
 MCFT,,"MasterCraft Boat Holdings, Inc.",US,NAS
-MCGA,,Yorkville Acquisition Corp. - Class A Or,US,NAS
 MCHB,,Mechanics Bancorp,US,NAS
 MCHP,,Microchip Technology Incorporated,US,NAS
 MCHX,,"Marchex, Inc.",US,NAS
 MCI,,Barings Corporate Investors,US,NYS
 MCK,,McKesson Corporation,US,NYS
-MCN,,XAI Madison Equity Premium Income Fund C,US,NYS
 MCO,,Moody's Corporation,US,NYS
 MCRB,,"Seres Therapeutics, Inc.",US,NAS
 MCRI,,"Monarch Casino & Resort, Inc.",US,NAS
@@ -2931,30 +2594,24 @@ MEC,,"Mayville Engineering Company, Inc.",US,NYS
 MED,,MEDIFAST INC,US,NYS
 MEDP,,"Medpace Holdings, Inc.",US,NAS
 MEDS,,"DataMeds AI, Inc.",US,NAS
-MEGI,,NYLIM CBRE Global Infrastructure Megatre,US,NYS
 MEI,,"Methode Electronics, Inc.",US,NYS
 MELI,,"MercadoLibre, Inc.",US,NAS
 MENS,,Jyong Biotech Ltd. - Ordinary shares,US,NAS
 MEOH,,Methanex Corporation,US,NAS
-MESH,,Meshflow Acquisition Corp. - Class A,US,NAS
 MET,,"MetLife, Inc.",US,NYS
 META,,"Meta Platforms, Inc.",US,NAS
 METC,,"Ramaco Resources, Inc.",US,NAS
 METCB,,"Ramaco Resources, Inc.",US,NAS
-MEVO,,M Evo Global Acquisition Corp II - Class,US,NAS
 MF,,MindForge Inc. - Class A,US,NAS
 MFA,,"MFA Financial, Inc.",US,NYS
 MFC,,Manulife Financial Corporation,US,NYS
 MFG,,"Mizuho Financial Group, Inc. Sponosred A",US,NYS
 MFI,,mF International Limited - Class A,US,NAS
-MFIC,,MidCap Financial Investment Corporation ,US,NAS
 MFIN,,Medallion Financial Corp.,US,NAS
-MFM,,Aberdeen Municipal Income Fund Common Sh,US,NYS
 MFP,,"Midera Food Processing, Inc.",US,NAS
 MG,,Mistras Group Inc,US,NYS
 MGA,,"Magna International, Inc.",US,NYS
 MGEE,,MGE Energy Inc.,US,NAS
-MGF,,Aberdeen Government Markets Income Fund ,US,NYS
 MGIH,,Millennium Group International Holdings ,US,NAS
 MGLD,,"The Marygold Companies, Inc.",US,AMS
 MGM,,MGM Resorts International,US,NYS
@@ -2968,35 +2625,27 @@ MGX,,"Metagenomi Therapeutics, Inc.",US,NAS
 MGY,,Magnolia Oil & Gas Corporation Class A,US,NYS
 MGYR,,"Magyar Bancorp, Inc.",US,NAS
 MH,,"McGraw Hill, Inc.",US,NYS
-MHD,,"Blackrock MuniHoldings Fund, Inc.",US,NYS
-MHF,,Western Asset Municipal High Income Fund,US,NYS
 MHH,,"Mastech Digital, Inc",US,AMS
 MHK,,"Mohawk Industries, Inc.",US,NYS
 MHO,,"M/I Homes, Inc.",US,NYS
 MI,,NFT Limited Class A Ordinary Share,US,AMS
-MIAC,,Meridian3 Industrials Acquisition Corp -,US,NAS
 MIAX,,"Miami International Holdings, Inc.",US,NYS
 MICC,,The Magnum Ice Cream Company N.V.,US,NYS
 MIDD,,The Middleby Corporation,US,NAS
-MIN,,Aberdeen Intermediate Income Fund Common,US,NYS
 MIND,,"MIND Technology, Inc.",US,NAS
 MINE,,Mayfair Gold Corp. Common Shares,US,AMS
 MIR,,"Mirion Technologies, Inc. Class A",US,NYS
 MIRM,,"Mirum Pharmaceuticals, Inc. - common sto",US,NAS
 MITK,,"Mitek Systems, Inc.",US,NAS
 MITQ,,"Moving iMage Technologies, Inc.",US,AMS
-MITT,,"TPG Mortgage Investment Trust, Inc.",US,NYS
-MIY,,Blackrock MuniYield Michigan Quality Fun,US,NYS
 MKC,,"McCormick & Company, Incorporated",US,NYS
 MKC-V,,"McCormick & Company, Incorporated",US,NYS
 MKDW,,MKDWELL Tech Inc. -,US,NAS
 MKL,,Markel Group Inc.,US,NYS
-MKLY,,McKinley Acquisition Corporation - Class,US,NAS
 MKSI,,MKS Inc.,US,NAS
 MKTW,,"MarketWise, Inc.",US,NAS
 MKTX,,"MarketAxess Holdings, Inc.",US,NAS
 MKZR,,"MacKenzie Realty Capital, Inc.",US,NAS
-MLAA,,Mountain Lake Acquisition Corp. II - Cla,US,NAS
 MLAB,,"Mesa Laboratories, Inc.",US,NAS
 MLCI,,Mount Logan Capital Inc.,US,NAS
 MLGO,,"MicroAlgo, Inc. -",US,NAS
@@ -3015,9 +2664,6 @@ MMI,,"Marcus & Millichap, Inc.",US,NYS
 MMM,,3M Company,US,NYS
 MMS,,"Maximus, Inc.",US,NYS
 MMSI,,"Merit Medical Systems, Inc.",US,NAS
-MMT,,Aberdeen Multi-Market Income Fund Common,US,NYS
-MMTX,,Miluna Acquisition Corp - Class A,US,NAS
-MMU,,"Western Asset Managed Municipals Fund, I",US,NYS
 MMYT,,MakeMyTrip Limited -,US,NAS
 MNDR,,Mobile-health Network Solutions - Class ,US,NAS
 MNDY,,monday.com Ltd. -,US,NAS
@@ -3044,21 +2690,17 @@ MOS,,Mosaic Company (The),US,NYS
 MOV,,Movado Group Inc.,US,NYS
 MOVE,,"Corvex, Inc.",US,NAS
 MP,,MP Materials Corp.,US,NYS
-MPA,,Blackrock MuniYield Pennsylvania Quality,US,NYS
 MPAA,,"Motorcar Parts of America, Inc.",US,NAS
 MPB,,Mid Penn Bancorp,US,NAS
 MPC,,Marathon Petroleum Corporation,US,NYS
 MPLT,,"MapLight Therapeutics, Inc.",US,NAS
-MPT,,"Medical Properties Trust, Inc. common st",US,NYS
 MPTI,,"M-tron Industries, Inc.",US,AMS
 MPU,,Mega Matrix Inc. Class A,US,AMS
 MPV,,Barings Participation Investors,US,NYS
 MPWR,,"Monolithic Power Systems, Inc.",US,NAS
 MQ,,"Marqeta, Inc.",US,NAS
-MQY,,"Blackrock MuniYield Quality Fund, Inc.",US,NYS
 MRAM,,"Everspin Technologies, Inc.",US,NAS
 MRBK,,Meridian Corporation,US,NAS
-MRCO,,Mercator Acquisition Corp. - Class A,US,NAS
 MRCY,,Mercury Systems Inc,US,NAS
 MRDN,,Meridian Holdings Inc.,US,NAS
 MRK,,"Merck & Company, Inc.",US,NYS
@@ -3075,11 +2717,8 @@ MRX,,Marex Group Limited -,US,NAS
 MS,,Morgan Stanley,US,NYS
 MSA,,MSA Safety Incorporated,US,NYS
 MSAI,,"MultiSensor AI Holdings, Inc.",US,NAS
-MSB,,Mesabi Trust,US,NYS
 MSBI,,"Midland States Bancorp, Inc.",US,NAS
 MSCI,,MSCI Inc.,US,NYS
-MSD,,Morgan Stanley Emerging Markets Debt Fun,US,NYS
-MSDL,,Morgan Stanley Direct Lending Fund,US,NYS
 MSEX,,Middlesex Water Company,US,NAS
 MSFT,,Microsoft Corporation,US,NAS
 MSGE,,Madison Square Garden Entertainment Corp,US,NYS
@@ -3087,15 +2726,12 @@ MSGK,,MSG Knickerbockers Corp. Class A,US,NYS
 MSGM,,Motorsport Games Inc.,US,NAS
 MSGR,,MSG Rangers Corp. Class A,US,NYS
 MSI,,"Motorola Solutions, Inc.",US,NYS
-MSIF,,"MSC Income Fund, Inc.",US,NYS
 MSLE,,Satellos Bioscience Inc.,US,NAS
 MSM,,"MSC Industrial Direct Company, Inc.",US,NYS
 MSN,,Emerson Radio Corporation,US,AMS
 MSTR,,Strategy Inc,US,NAS
 MT,,Arcelor Mittal NY Registry Shares NEW,US,NYS
 MTA,,Metalla Royalty & Streaming Ltd. Common ,US,AMS
-MTAK,,Market Technology Acquisition Corp - Cla,US,NAS
-MTAL,,Metals Acquisition Corp. II Class A,US,NYS
 MTB,,M&T Bank Corporation,US,NYS
 MTC,,"MMTec, Inc. - Common Shares",US,NAS
 MTCH,,"Match Group, Inc.",US,NAS
@@ -3108,7 +2744,6 @@ MTH,,Meritage Homes Corporation,US,NYS
 MTN,,"Vail Resorts, Inc.",US,NYS
 MTNB,,"Matinas Biopharma Holdings, Inc.",US,AMS
 MTNE,,CH4 Natural Solutions Corporation Class ,US,NYS
-MTR,,Mesa Royalty Trust,US,NYS
 MTRI,,"Mentari Therapeutics, Inc.",US,NAS
 MTRN,,Materion Corporation,US,NYS
 MTRX,,Matrix Service Company,US,NAS
@@ -3118,14 +2753,10 @@ MTW,,"Manitowoc Company, Inc. (The)",US,NYS
 MTX,,Minerals Technologies Inc.,US,NYS
 MTZ,,"MasTec, Inc.",US,NYS
 MU,,"Micron Technology, Inc.",US,NAS
-MUA,,"Blackrock MuniAssets Fund, Inc",US,NYS
-MUC,,Blackrock MuniHoldings California Qualit,US,NYS
 MUFG,,"Mitsubishi UFJ Financial Group, Inc.",US,NYS
-MUJ,,Blackrock MuniHoldings New Jersey Qualit,US,NYS
 MUR,,Murphy Oil Corporation,US,NYS
 MUSA,,Murphy USA Inc.,US,NYS
 MUX,,McEwen Inc.,US,NYS
-MUZE,,Muzero Acquisition Corp - Class A,US,NAS
 MVBF,,MVB Financial Corp.,US,NAS
 MVIS,,"MicroVision, Inc.",US,NAS
 MWA,,MUELLER WATER PRODUCTS,US,NYS
@@ -3135,32 +2766,23 @@ MWYN,,"Marwynn Holdings, Inc. - Common stock",US,NAS
 MX,,Magnachip Semiconductor Corporation,US,NYS
 MXC,,Mexco Energy Corporation,US,AMS
 MXCT,,"MaxCyte, Inc.",US,NAS
-MXE,,"Mexico Equity and Income Fund, Inc. (The",US,NYS
-MXF,,"Mexico Fund, Inc. (The)",US,NYS
 MXL,,"MaxLinear, Inc",US,NAS
 MYE,,"Myers Industries, Inc.",US,NYS
 MYFW,,"First Western Financial, Inc.",US,NAS
 MYGN,,"Myriad Genetics, Inc.",US,NAS
-MYI,,"Blackrock MuniYield Quality Fund III, In",US,NYS
-MYN,,Blackrock MuniYield New York Quality Fun,US,NYS
 MYO,,Myomo Inc.,US,AMS
 MYPS,,"PLAYSTUDIOS, Inc.",US,NAS
 MYRG,,"MYR Group, Inc.",US,NAS
 MYSE,,"Myseum.AI, Inc.",US,NAS
 MYSZ,,"My Size, Inc.",US,NAS
-MYX,,Maywood Acquisition Corp. 2 - Class A Or,US,NAS
 MZTI,,The Marzetti Company,US,NAS
-MZYX,,MOZAYYX Acquisition Corp. Class A,US,NYS
 NABL,,"N-able, Inc.",US,NYS
-NAC,,Nuveen California Quality Municipal Inco,US,NYS
-NAD,,Nuveen Quality Municipal Income Fund,US,NYS
 NAGE,,"Niagen Bioscience, Inc.",US,NAS
 NAII,,"Natural Alternatives International, Inc.",US,NAS
 NAK,,"Northern Dynasty Minerals, Ltd.",US,AMS
 NAKA,,Nakamoto Inc.,US,NAS
 NAMM,,Namib Minerals -,US,NAS
 NAMS,,NewAmsterdam Pharma Company N.V. -,US,NAS
-NAN,,Nuveen New York Quality Municipal Income,US,NYS
 NANO,,Forge Nano Holdings Inc. - Common stock,US,NAS
 NARA,,"Narragansett Bancorp, Inc.",US,NAS
 NAT,,Nordic American Tankers Limited,US,NYS
@@ -3169,22 +2791,16 @@ NATR,,"Nature's Sunshine Products, Inc.",US,NAS
 NAUT,,"Nautilus Biotechnology, Inc.",US,NAS
 NAVI,,"Navient Holdings, Inc.",US,NAS
 NAVN,,"Navan, Inc.",US,NAS
-NAZ,,Nuveen Arizona Quality Municipal Income ,US,NYS
 NB,,NioCorp Developments Ltd.,US,NAS
-NBB,,Nuveen Taxable Municipal Income Fund Com,US,NYS
 NBBK,,"NB Bancorp, Inc.",US,NAS
-NBH,,Neuberger Municipal Fund Inc.,US,AMS
 NBHC,,National Bank Holdings Corporation,US,NYS
 NBIS,,Nebius Group N.V. - Class A,US,NAS
 NBIX,,"Neurocrine Biosciences, Inc.",US,NAS
 NBN,,Northeast Bank,US,NAS
 NBR,,Nabors Industries Ltd.,US,NYS
-NBRG,,Newbridge Acquisition Limited - Class A ,US,NAS
 NBTB,,NBT Bancorp Inc.,US,NAS
 NBTX,,Nanobiotix S.A. - ADSs,US,NAS
-NBXG,,Neuberger Next Generation Connectivity F,US,NYS
 NC,,"NACCO Industries, Inc.",US,NYS
-NCA,,Nuveen California Municipal Income Fund,US,NYS
 NCDL,,Nuveen Churchill Direct Lending Corp.,US,NYS
 NCEL,,NewcelX Ltd. -,US,NAS
 NCEW,,New Century Logistics (BVI) Limited -,US,NAS
@@ -3192,18 +2808,14 @@ NCI,,Neo-Concept International Group Holdings,US,NAS
 NCLH,,Norwegian Cruise Line Holdings Ltd.,US,NYS
 NCMI,,"National CineMedia, Inc.",US,NAS
 NCNO,,"nCino, Inc.",US,NAS
-NCO,,Southern Cross Acquisition I Corp. -,US,NAS
 NCRA,,"Nocera, Inc. - common stock",US,NAS
 NCT,,Intercont (Cayman) Limited - Class A Ord,US,NAS
 NCTY,,The9 Limited - American Depository Share,US,NAS
-NCV,,Virtus Convertible & Income Fund Common ,US,NYS
-NCZ,,Virtus Convertible & Income Fund II Comm,US,NYS
 NDAQ,,"Nasdaq, Inc.",US,NAS
 NDLS,,Noodles & Company,US,NAS
 NDRA,,ENDRA Life Sciences Inc.,US,NAS
 NDSN,,Nordson Corporation,US,NAS
 NE,,Noble Corporation plc A,US,NYS
-NEA,,Nuveen AMT-Free Quality Municipal Income,US,NYS
 NEE,,"NextEra Energy, Inc.",US,NYS
 NEGG,,"Newegg Commerce, Inc. - Common Shares",US,NAS
 NEM,,Newmont Corporation,US,NYS
@@ -3225,7 +2837,6 @@ NEXT,,NextDecade Corporation,US,NAS
 NFE,,New Fortress Energy Inc.,US,NAS
 NFG,,National Fuel Gas Company,US,NYS
 NFGC,,New Found Gold Corp Common Shares,US,AMS
-NFJ,,"Virtus Dividend, Interest & Premium Stra",US,NYS
 NFLX,,"Netflix, Inc.",US,NAS
 NGEN,,NervGen Pharma Corp. - Common stock,US,NAS
 NGNE,,Neurogene Inc.,US,NAS
@@ -3236,12 +2847,9 @@ NHC,,National HealthCare Corporation,US,AMS
 NHI,,"National Health Investors, Inc.",US,NYS
 NHIV,,NewHold Investment Corp IV - Class A,US,NAS
 NHP,,"National Healthcare Properties, Inc.",US,NAS
-NHS,,Neuberger High Yield Strategies Fund Inc,US,AMS
 NI,,NiSource Inc,US,NYS
 NIC,,Nicolet Bankshares Inc.,US,NYS
-NIE,,Virtus Equity & Convertible Income Fund ,US,NYS
 NIKI,,"Niki BioSolutions, Inc.",US,NAS
-NIM,,Nuveen Select Maturities Municipal Fund,US,NYS
 NINE,,"Nine Energy Service, Inc.",US,AMS
 NIQ,,NIQ Global Intelligence plc,US,NYS
 NIVF,,NewGenIvf Group Limited - Class A,US,NAS
@@ -3251,23 +2859,16 @@ NKLR,,Terra Innovatum Global N.V. - Ordinary s,US,NAS
 NKSH,,"National Bankshares, Inc.",US,NAS
 NKTR,,Nektar Therapeutics,US,NAS
 NKTX,,"Nkarta, Inc.",US,NAS
-NKX,,Nuveen California AMT-Free Quality Munic,US,NYS
 NL,,"NLI Holdings, Inc.",US,NYS
 NLOP,,Net Lease Office Properties Common Share,US,NYS
 NLST,,"Netlist, Inc.",US,NAS
 NLY,,Annaly Capital Management Inc.,US,NYS
 NMAD,,"Nomad Power Solutions, Inc.",US,NAS
-NMAI,,Nuveen Multi-Asset Income Fund Common Sh,US,NYS
 NMAX,,"Newsmax, Inc. Class B",US,NYS
 NMFC,,New Mountain Finance Corporation,US,NAS
 NMG,,Nouveau Monde Graphite Inc. Common Share,US,NYS
-NMI,,"Nuveen Municipal Income Fund, Inc.",US,NYS
 NMIH,,NMI Holdings Inc,US,NAS
-NML,,Neuberger Energy Infrastructure and Inco,US,AMS
-NMP,,NMP Acquisition Corp. - Class A,US,NAS
 NMRK,,"Newmark Group, Inc.",US,NAS
-NMS,,Nuveen Minnesota Quality Municipal Incom,US,NYS
-NMT,,Nuveen Massachusetts Quality Municipal I,US,NYS
 NMTC,,NeuroOne Medical Technologies Corporatio,US,NAS
 NN,,NextNav Inc. - Common stock,US,NAS
 NNBR,,"NN, Inc.",US,NAS
@@ -3276,7 +2877,6 @@ NNI,,"Nelnet, Inc.",US,NYS
 NNN,,"NNN REIT, Inc.",US,NYS
 NNNN,,Anbio Biotechnology - Class A,US,NAS
 NNVC,,"NanoViricides, Inc.",US,AMS
-NNY,,Nuveen New York Municipal Income Fund,US,NYS
 NOA,,North American Construction Group Ltd. C,US,NYS
 NOC,,Northrop Grumman Corporation,US,NYS
 NODK,,"NI Holdings, Inc.",US,NAS
@@ -3289,15 +2889,12 @@ NOV,,NOV Inc.,US,NYS
 NOVT,,Novanta Inc. - Common Shares,US,NAS
 NOW,,"ServiceNow, Inc.",US,NYS
 NP,,Neptune Insurance Holdings Inc. Class A,US,NYS
-NPAC,,New Providence Acquisition Corp. III -,US,NAS
 NPB,,"Northpointe Bancshares, Inc.",US,NYS
 NPCE,,"Neuropace, Inc.",US,NAS
-NPCT,,Nuveen Core Plus Impact Fund Common Shar,US,NYS
 NPK,,"National Presto Industries, Inc.",US,NYS
 NPKI,,NPK International Inc.,US,NYS
 NPO,,Enpro Inc.,US,NYS
 NPT,,Texxon Holding Limited - Ordinary shares,US,NAS
-NPV,,Nuveen Virginia Quality Municipal Income,US,NYS
 NPWR,,NET Power Inc. Class A,US,NYS
 NRC,,NRC Health,US,NAS
 NRDS,,"NerdWallet, Inc.",US,NAS
@@ -3307,16 +2904,11 @@ NRG,,"NRG Energy, Inc.",US,NYS
 NRGV,,"Energy Vault Holdings, Inc.",US,NYS
 NRIM,,Northrim BanCorp Inc,US,NAS
 NRIX,,"Nurix Therapeutics, Inc. - Common stock",US,NAS
-NRK,,Nuveen New York AMT-Free Quality Municip,US,NYS
-NRO,,Neuberger Real Estate Securities Income ,US,AMS
 NRP,,Natural Resource Partners LP Limited Par,US,NYS
-NRT,,North European Oil Royality Trust,US,NYS
 NRXP,,"NRX Pharmaceuticals, Inc.",US,NAS
 NRXS,,"Neuraxis, Inc.",US,AMS
-NSAI,,NorthStrive Acquisition Corp I. - Class ,US,NAS
 NSC,,Norfolk Southern Corporation,US,NYS
 NSIT,,"Insight Enterprises, Inc.",US,NAS
-NSLR,,Neostellar Capital Corp. - Closed End Fu,US,NAS
 NSP,,"Insperity, Inc.",US,NYS
 NSRX,,Nasus Pharma Ltd.,US,AMS
 NSSC,,"NAPCO Security Technologies, Inc.",US,NAS
@@ -3336,20 +2928,16 @@ NTR,,Nutrien Ltd. Common Shares,US,NYS
 NTRA,,"Natera, Inc.",US,NAS
 NTRB,,Nutriband Inc.,US,NAS
 NTRP,,"NextTrip, Inc.",US,NAS
-NTRS,,Northern Trust Corporation,US,NAS
 NTSK,,"Netskope, Inc.",US,NAS
 NTST,,NetSTREIT Corp.,US,NYS
 NTWK,,NETSOL Technologies Inc.,US,NAS
-NTWO,,Newbury Street II Acquisition Corp - Cla,US,NAS
 NU,,Nu Holdings Ltd. Class A,US,NYS
 NUAI,,"New Era Energy & Digital, Inc.",US,NAS
 NUCL,,Eagle Nuclear Energy Corp. - Common stoc,US,NAS
 NUE,,Nucor Corporation,US,NYS
 NUS,,"Nu Skin Enterprises, Inc.",US,NYS
 NUTX,,Nutex Health Inc.,US,NAS
-NUV,,"Nuveen Municipal Value Fund, Inc.",US,NYS
 NUVB,,Nuvation Bio Inc. Class A,US,NYS
-NUW,,Nuveen AMT-Free Municipal Value Fund,US,NYS
 NUWE,,"Nuwellis, Inc.",US,NAS
 NVA,,Nova Minerals Corp,US,AMS
 NVAX,,"Novavax, Inc.",US,NAS
@@ -3357,7 +2945,6 @@ NVCR,,NovoCure Limited -,US,NAS
 NVCT,,"Nuvectis Pharma, Inc.",US,NAS
 NVDA,,NVIDIA Corporation,US,NAS
 NVEC,,NVE Corporation,US,NAS
-NVG,,Nuveen AMT-Free Municipal Credit Income ,US,NYS
 NVGS,,Navigator Holdings Ltd.,US,NYS
 NVMI,,Nova Ltd. -,US,NAS
 NVNO,,enVVeno Medical Corporation,US,NAS
@@ -3369,7 +2956,6 @@ NVST,,Envista Holdings Corporation,US,NYS
 NVT,,nVent Electric plc,US,NYS
 NVTS,,Navitas Semiconductor Corporation,US,NAS
 NVX,,NOVONIX Limited - American Depository Sh,US,NAS
-NWAX,,New America Acquisition I Corp. Class A,US,NYS
 NWBI,,"Northwest Bancshares, Inc.",US,NAS
 NWCL,,newcleo plc -,US,NAS
 NWFL,,Norwood Financial Corp.,US,NAS
@@ -3381,15 +2967,11 @@ NWSA,,News Corporation,US,NAS
 NX,,Quanex Building Products Corporation,US,NYS
 NXB,,NextBoat Inc. Common Stcok,US,AMS
 NXDR,,"Nextdoor Holdings, Inc.",US,NAS
-NXDT,,NexPoint Diversified Real Estate Trust,US,NYS
 NXE,,Nexgen Energy Ltd. Common Shares,US,NYS
-NXG,,NXG NextGen Infrastructure Income Fund C,US,NYS
 NXGL,,"NexGel, Inc",US,NAS
 NXH,,"Neighborhood Intelligence, Inc.",US,NAS
-NXP,,Nuveen Select Tax Free Income Portfolio,US,NYS
 NXPI,,NXP Semiconductors N.V.,US,NAS
 NXPL,,NextPlat Corp,US,NAS
-NXRT,,"NexPoint Residential Trust, Inc.",US,NYS
 NXST,,"Nexstar Media Group, Inc.",US,NAS
 NXT,,Nextpower Inc.,US,NAS
 NXTS,,Nexentis Technologies Inc.,US,NAS
@@ -3398,11 +2980,7 @@ NYAX,,Nayax Ltd. -,US,NAS
 NYC,,American Strategic Investment Co. Class ,US,NYS
 NYT,,New York Times Company (The),US,NYS
 NYXH,,Nyxoah SA -,US,NAS
-NZF,,Nuveen Municipal Credit Income Fund ,US,NYS
-O,,Realty Income Corporation,US,NYS
 OABI,,"OmniAb, Inc.",US,NAS
-OACC,,Oaktree Acquisition Corp. III Life Scien,US,NAS
-OBA,,Oxley Bridge Acquisition Limited - Class,US,NAS
 OBDC,,Blue Owl Capital Corporation,US,NYS
 OBE,,Obsidian Energy Ltd. Common Shares,US,AMS
 OBIO,,"Orchestra BioMed Holdings, Inc. -",US,NAS
@@ -3410,14 +2988,10 @@ OBK,,"Origin Bancorp, Inc.",US,NAS
 OBT,,"Orange County Bancorp, Inc.",US,NAS
 OBX,,"Obsidian Therapeutics, Inc.",US,NAS
 OC,,Owens Corning Inc,US,NYS
-OCAC,,Ocean Capital Acquisition Corporation,US,NYS
 OCC,,Optical Cable Corporation,US,NAS
-OCCI,,"OFS Credit Company, Inc. - Closed End Fu",US,NAS
 OCFC,,OceanFirst Financial Corp.,US,NAS
 OCG,,Oriental Culture Holding LTD -,US,NAS
-OCLT,,OceanLight Acquisition Corporation -,US,NAS
 OCS,,Oculis Holding AG - Ordinary shares,US,NAS
-OCSL,,Oaktree Specialty Lending Corporation - ,US,NAS
 OCTV,,Octave Intelligence plc - Class B,US,NAS
 OCUL,,"Ocular Therapeutix, Inc.",US,NAS
 ODC,,Oil-Dri Corporation Of America,US,NYS
@@ -3432,19 +3006,16 @@ OFG,,OFG Bancorp,US,NYS
 OFIX,,Orthofix Medical Inc.,US,NAS
 OFLX,,"Omega Flex, Inc.",US,NAS
 OFRM,,"Once Upon a Farm, PBC",US,NYS
-OFS,,OFS Capital Corporation - Closed End Fun,US,NAS
 OGC,,OceanaGold Corporation Common Shares,US,NYS
 OGE,,OGE Energy Corp,US,NYS
 OGEN,,Oragenics Inc.,US,AMS
 OGG,,Osisko Gold Group Inc. Common Shares,US,NYS
 OGN,,Organon & Co.,US,NYS
 OGS,,"ONE Gas, Inc.",US,NYS
-OHAC,,Oceanhawk Acquisition Corp. - Class A,US,NAS
 OHI,,"Omega Healthcare Investors, Inc.",US,NYS
 OI,,"O-I Glass, Inc.",US,NYS
 OIG,,Orion180 Insurance Group Inc.,US,NAS
 OII,,"Oceaneering International, Inc.",US,NYS
-OIM,,OneIM Acquisition Corp. - Class A,US,NAS
 OIO,,OIO Group -,US,NAS
 OIS,,"Oil States International, Inc.",US,NYS
 OKE,,"ONEOK, Inc.",US,NYS
@@ -3469,7 +3040,6 @@ OMH,,Ohmyhome Limited - Class A,US,NAS
 OMSE,,OMS Energy Technologies Inc. -,US,NAS
 ON,,ON Semiconductor Corporation,US,NAS
 ONB,,Old National Bancorp,US,NAS
-ONCH,,1RT Acquisition Corp. - Class A Ordinary,US,NAS
 ONCO,,"Onconetix, Inc.",US,NAS
 ONDS,,Ondas Inc,US,NAS
 ONEG,,OneConstruction Group Limited -,US,NAS
@@ -3490,7 +3060,6 @@ OPEN,,Opendoor Technologies Inc,US,NAS
 OPFI,,OppFi Inc. Class A,US,NYS
 OPHC,,"OptimumBank Holdings, Inc.",US,AMS
 OPHI,,OptiPhi Computing Ltd. -,US,NAS
-OPI,,Office Properties Income Trust - Common ,US,NAS
 OPK,,"Opko Health, Inc.",US,NAS
 OPLN,,"OPENLANE, Inc.",US,NYS
 OPRT,,Oportun Financial Corporation - common s,US,NAS
@@ -3522,16 +3091,13 @@ OSG,,"Octave Specialty Group, Inc.",US,NYS
 OSIS,,"OSI Systems, Inc.",US,NAS
 OSK,,Oshkosh Corporation (Holding Company)Com,US,NYS
 OSPN,,OneSpan Inc.,US,NAS
-OSPR,,Osprey Acquisition Corp. III - Class A,US,NAS
 OSS,,"One Stop Systems, Inc.",US,NAS
 OST,,"Ostin Technology Group Co., Ltd. - Class",US,NAS
 OSTX,,OS Therapies Incorporated,US,AMS
 OSUR,,"OraSure Technologies, Inc.",US,NAS
 OSW,,OneSpaWorld Holdings Limited - Common Sh,US,NAS
-OTAI,,Starlink AI Acquisition Corporation,US,NYS
 OTEX,,Open Text Corporation - Common Shares,US,NAS
 OTF,,Blue Owl Technology Finance Corp.,US,NYS
-OTGA,,OTG Acquisition Corp. I - Class A Ordina,US,NAS
 OTIS,,Otis Worldwide Corporation,US,NYS
 OTTR,,Otter Tail Corporation,US,NAS
 OUST,,"Ouster, Inc.",US,NAS
@@ -3544,30 +3110,22 @@ OWL,,Blue Owl Capital Inc. Class A,US,NYS
 OWLS,,OBOOK Holdings Inc. - Class A Common Sha,US,NAS
 OWLT,,"Owlet, Inc. Class A",US,NYS
 OXBR,,Oxbridge Re Holdings Limited -,US,NAS
-OXLC,,Oxford Lane Capital Corp. - Closed End F,US,NAS
 OXM,,"Oxford Industries, Inc.",US,NYS
-OXSQ,,Oxford Square Capital Corp. - Closed End,US,NAS
 OXY,,Occidental Petroleum Corporation,US,NYS
-OYSE,,Oyster Enterprises II Acquisition Corp -,US,NAS
 OZK,,Bank OZK,US,NAS
 P,,"Everpure, Inc. Class A common stock",US,NYS
-PAAC,,Proem Acquisition Corp I -,US,NAS
 PAAI,,"Paradium.AI, Inc.",US,AMS
 PAAS,,Pan American Silver Corp.,US,NYS
 PAC,,"Grupo Aeroportuario Del Pacifico, S.A. B",US,NYS
 PACB,,"Pacific Biosciences of California, Inc.",US,NAS
-PACH,,Pioneer Acquisition I Corp - Class A,US,NAS
 PACK,,Ranpak Holdings Corp Class A,US,NYS
 PACS,,"PACS Group, Inc.",US,NYS
 PAG,,"Penske Automotive Group, Inc.",US,NYS
 PAGP,,"Plains GP Holdings, L.P. - Class A Share",US,NAS
 PAGS,,PagSeguro Digital Ltd. Class A Common Sh,US,NYS
 PAHC,,Phibro Animal Health Corporation,US,NAS
-PAI,,Western Asset Investment Grade Income Fu,US,NYS
-PAII,,Pyrophyte Acquisition Corp. II Class A,US,NYS
 PAL,,"Proficient Auto Logistics, Inc.",US,NAS
 PALI,,"Palisade Bio, Inc.",US,NAS
-PALO,,Paloma Acquisition Corp I - Class A,US,NAS
 PAM,,Pampa Energia S.A.,US,NYS
 PAMT,,PAMT CORP,US,NAS
 PANL,,Pangaea Logistics Solutions Ltd.,US,NAS
@@ -3581,8 +3139,6 @@ PATK,,"Patrick Industries, Inc.",US,NAS
 PAVM,,PAVmed Inc.,US,NAS
 PAVS,,Paranovus Entertainment Technology Ltd. ,US,NAS
 PAX,,Patria Investments Limited - Class A Com,US,NAS
-PAXG,,Pine Tree Acquisition Corp. - Class A,US,NAS
-PAXS,,PIMCO Access Income Fund Common Shares o,US,NYS
 PAY,,"Paymentus Holdings, Inc. Class A",US,NYS
 PAYC,,"Paycom Software, Inc.",US,NYS
 PAYO,,Payoneer Global Inc.,US,NAS
@@ -3601,15 +3157,10 @@ PBLS,,"Parabilis Medicines, Inc.",US,NAS
 PBM,,Psyence Biomedical Ltd. - Common Shares,US,NAS
 PBR,,Petroleo Brasileiro S.A. Petrobras ADS,US,NYS
 PBYI,,Puma Biotechnology Inc,US,NAS
-PCAP,,ProCap Acquisition Corp - Class A,US,NAS
 PCAR,,PACCAR Inc.,US,NAS
 PCB,,PCB Bancorp,US,NAS
-PCF,,High Income Securities Fund,US,NYS
 PCG,,Pacific Gas & Electric Co.,US,NYS
-PCM,,"PCM Fund, Inc.",US,NYS
-PCN,,Pimco Corporate & Income Strategy Fund,US,NYS
 PCOR,,"Procore Technologies, Inc.",US,NYS
-PCQ,,PIMCO California Municipal Income Fund,US,NYS
 PCT,,"PureCycle Technologies, Inc. - Common st",US,NAS
 PCTY,,Paylocity Holding Corporation,US,NAS
 PCVX,,"Vaxcyte, Inc.",US,NAS
@@ -3618,17 +3169,11 @@ PD,,"PagerDuty, Inc.",US,NYS
 PDCC,,Pearl Diver Credit Company Inc.,US,NYS
 PDEX,,"Pro-Dex, Inc.",US,NAS
 PDFS,,"PDF Solutions, Inc.",US,NAS
-PDI,,PIMCO Dynamic Income Fund,US,NYS
 PDLB,,"Ponce Financial Group, Inc.",US,NAS
-PDM,,"Piedmont Realty Trust, Inc. Class A",US,NYS
 PDS,,Precision Drilling Corporation,US,NYS
-PDT,,John Hancock Premium Dividend Fund,US,NYS
-PDX,,PIMCO Dynamic Income Strategy Fund Commo,US,NYS
 PDYN,,Palladyne AI Corp. - Common stock,US,NAS
-PEB,,Pebblebrook Hotel Trust Common Shares of,US,NYS
 PEBK,,"Peoples Bancorp of North Carolina, Inc.",US,NAS
 PEBO,,Peoples Bancorp Inc.,US,NAS
-PECE,,Peace Acquisition Corp -,US,NAS
 PECO,,"Phillips Edison & Company, Inc.",US,NAS
 PED,,Pedevco Corp.,US,AMS
 PEG,,Public Service Enterprise Group Incorpor,US,NYS
@@ -3636,7 +3181,6 @@ PEGA,,Pegasystems Inc.,US,NAS
 PEN,,"Penumbra, Inc.",US,NYS
 PENG,,"Penguin Solutions, Inc.",US,NAS
 PENN,,"PENN Entertainment, Inc.",US,NAS
-PEO,,"Adams Natural Resources Fund, Inc.",US,NYS
 PEP,,"PepsiCo, Inc.",US,NAS
 PEPG,,PepGen Inc.,US,NAS
 PERI,,Perion Network Ltd -,US,NAS
@@ -3649,9 +3193,7 @@ PFE,,"Pfizer, Inc.",US,NYS
 PFG,,Principal Financial Group Inc,US,NAS
 PFGC,,Performance Food Group Company,US,NYS
 PFIS,,Peoples Financial Services Corp.,US,NAS
-PFL,,PIMCO Income Strategy Fund Shares of Ben,US,NYS
 PFLT,,PennantPark Floating Rate Capital Ltd.,US,NYS
-PFN,,PIMCO Income Strategy Fund II,US,NYS
 PFS,,"Provident Financial Services, Inc",US,NYS
 PFSA,,"Profusa, Inc.",US,NAS
 PFSI,,"PennyMac Financial Services, Inc.",US,NYS
@@ -3660,17 +3202,14 @@ PG,,Procter & Gamble Company (The),US,NYS
 PGC,,Peapack-Gladstone Financial Corporation,US,NAS
 PGEN,,"Precigen, Inc.",US,NAS
 PGNY,,"Progyny, Inc.",US,NAS
-PGP,,Pimco Global StocksPlus & Income Fund Co,US,NYS
 PGR,,Progressive Corporation (The),US,NYS
 PGY,,Pagaya Technologies Ltd. - Class A,US,NAS
-PGZ,,Principal Real Estate Income Fund Common,US,NYS
 PH,,Parker-Hannifin Corporation,US,NYS
 PHAR,,"Pharming Group N.V. - ADS, each represen",US,NAS
 PHAT,,"Phathom Pharmaceuticals, Inc.",US,NAS
 PHG,,Koninklijke Philips N.V. NY Registry Sha,US,NYS
 PHI,,PLDT Inc. Sponsored ADR,US,NYS
 PHIN,,PHINIA Inc.,US,NYS
-PHK,,Pimco High Income Fund,US,NYS
 PHM,,"PulteGroup, Inc.",US,NYS
 PHOE,,Phoenix Asia Holdings Limited -,US,NAS
 PHR,,"Phreesia, Inc.",US,NYS
@@ -3680,8 +3219,6 @@ PI,,"Impinj, Inc.",US,NAS
 PICS,,PicS N.V. - Class A Common Shares,US,NAS
 PII,,Polaris Inc.,US,NYS
 PIII,,P3 Health Partners Inc.,US,NAS
-PIM,,Franklin Master Intermediate Income Trus,US,NYS
-PINE,,"Alpine Income Property Trust, Inc.",US,NYS
 PINS,,"Pinterest, Inc. Class A",US,NYS
 PIPR,,Piper Sandler Companies,US,NYS
 PJT,,PJT Partners Inc. Class A,US,NYS
@@ -3697,7 +3234,6 @@ PLAY,,"Dave & Buster's Entertainment, Inc.",US,NAS
 PLBC,,Plumas Bancorp,US,NAS
 PLBL,,Polibeli Group Ltd - Class A,US,NAS
 PLBY,,"Playboy, Inc.",US,NAS
-PLCI,,Pelican Acquisition II Corporation -,US,NAS
 PLD,,"Prologis, Inc.",US,NYS
 PLG,,Platinum Group Metals Ltd.,US,AMS
 PLGO,,Pelagos Insurance Capital Limited Common,US,NYS
@@ -3711,7 +3247,6 @@ PLSM,,Pulsenmore Ltd. -,US,NAS
 PLTK,,Playtika Holding Corp.,US,NAS
 PLTR,,Palantir Technologies Inc.,US,NAS
 PLUG,,"Plug Power, Inc.",US,NAS
-PLUN,,Plutonian Acquisition Corp II Class A,US,NYS
 PLUS,,ePlus inc.,US,NAS
 PLUT,,Plutus Financial Group Limited -,US,NAS
 PLX,,"Protalix BioTherapeutics, Inc. (DE)",US,AMS
@@ -3722,18 +3257,12 @@ PMA,,PMA Graphene Technology Group Inc. - Cla,US,NAS
 PMAX,,Powell Max Limited - Class A,US,NAS
 PMCB,,"PharmaCyte  Biotech, Inc.",US,NAS
 PMI,,"Picard Medical, Inc.",US,AMS
-PML,,Pimco Municipal Income Fund II Common Sh,US,NYS
-PMM,,Franklin Managed Municipal Income Trust ,US,NYS
 PMN,,ProMIS Neurosciences Inc. - Common Share,US,NAS
-PMT,,PennyMac Mortgage Investment Trust Commo,US,NYS
-PMTR,,Perimeter Acquisition Corp. I - Class A,US,NAS
 PMTS,,CPI Card Group Inc.,US,NAS
 PMVP,,"PMV Pharmaceuticals, Inc.",US,NAS
 PN,,PN Smart Energy Limited - Class A,US,NAS
-PNAQ,,Pinnacle Acquisition Corporation Class A,US,NYS
 PNC,,"PNC Financial Services Group, Inc. (The)",US,NYS
 PNFP,,"Pinnacle Financial Partners, Inc. Common",US,NYS
-PNI,,Pimco New York Municipal Income Fund II ,US,NYS
 PNNT,,PennantPark Investment Corporation,US,NYS
 PNR,,Pentair plc. Ordinary Share,US,NYS
 PNRG,,PrimeEnergy Resources Corporation,US,NAS
@@ -3745,11 +3274,9 @@ PODC,,"PodcastOne, Inc.",US,NAS
 PODD,,Insulet Corporation,US,NAS
 POET,,POET Technologies Inc. - Common Shares,US,NAS
 POLA,,"Polar Power, Inc.",US,NAS
-POLE,,Andretti Acquisition Corp. II - Class A,US,NAS
 PONO,,"Pono Capital Four, Inc. - Class A",US,NAS
 POOL,,Pool Corporation,US,NAS
 POR,,Portland General Electric Co,US,NYS
-PORT,,Southport Acquisition Corp. II Class A,US,NYS
 POST,,"Post Holdings, Inc.",US,NYS
 POWI,,"Power Integrations, Inc.",US,NAS
 POWL,,"Powell Industries, Inc.",US,NAS
@@ -3762,7 +3289,6 @@ PPIH,,"Perma-Pipe International Holdings, Inc.",US,NAS
 PPL,,PPL Corporation,US,NYS
 PPLI,,People Incorporated,US,NAS
 PPSI,,"Pioneer Power Solutions, Inc.",US,NAS
-PPT,,Franklin Premier Income Trust Shares of ,US,NYS
 PPTA,,Perpetua Resources Corp. - Common Shares,US,NAS
 PR,,Permian Resources Corporation Class A,US,NYS
 PRAA,,"PRA Group, Inc.",US,NAS
@@ -3797,7 +3323,6 @@ PRVA,,"Privia Health Group, Inc.",US,NAS
 PS,,Pershing Square Inc.,US,NYS
 PSA,,Public Storage,US,NYS
 PSBD,,Palmer Square Capital BDC Inc.,US,NYS
-PSEC,,Prospect Capital Corporation - Closed En,US,NAS
 PSFE,,Paysafe Limited Common Shares,US,NYS
 PSHG,,Performance Shipping Inc. - Common Share,US,NAS
 PSIG,,PS International Group Ltd. -,US,NAS
@@ -3808,10 +3333,8 @@ PSNY,,Polestar Automotive Holding UK Limited -,US,NAS
 PSNYW,,Polestar Automotive Holding UK Limited -,US,NAS
 PSO,,"Pearson, Plc",US,NYS
 PSQL,,Pasqal Holding SA -,US,NAS
-PSTL,,"Postal Realty Trust, Inc. Class A",US,NYS
 PSUS,,"Pershing Square USA, Ltd. Common Shares",US,NYS
 PSX,,Phillips 66,US,NYS
-PTAC,,Patriot Acquisition Corp. - Class A,US,NAS
 PTC,,PTC Inc.,US,NAS
 PTCT,,"PTC Therapeutics, Inc.",US,NAS
 PTEN,,"Patterson-UTI Energy, Inc.",US,NAS
@@ -3821,7 +3344,6 @@ PTIV,,Pineapple Financial Inc.,US,AMS
 PTLO,,Portillo's Inc.,US,NAS
 PTN,,"Palatin Technologies, Inc.",US,NAS
 PTON,,"Peloton Interactive, Inc.",US,NAS
-PTOR,,Praetorian Acquisition Corp. - Class A,US,NAS
 PTRN,,Pattern Group Inc. - Series A,US,NAS
 PUBM,,"PubMatic, Inc.",US,NAS
 PUK,,Prudential Public Limited Company,US,NYS
@@ -3844,14 +3366,12 @@ PYXS,,"Pyxis Oncology, Inc.",US,NAS
 PZG,,Paramount Gold Nevada Corp.,US,AMS
 PZZA,,"Papa John's International, Inc.",US,NAS
 Q,,"Qnity Electronics, Inc.",US,NYS
-QADR,,QDRO Acquisition Corp. - Class A,US,NAS
 QBTS,,D-Wave Quantum Inc.,US,NAS
 QCOM,,QUALCOMM Incorporated,US,NAS
 QCRH,,"QCR Holdings, Inc.",US,NAS
 QDEL,,QuidelOrtho Corporation,US,NAS
 QGEN,,Qiagen N.V. Common Shares,US,NYS
 QH,,Quhuo Limited - Class A,US,NAS
-QLEP,,Quantum Leap Acquisition Corp Class A,US,NYS
 QLYS,,"Qualys, Inc.",US,NAS
 QMCO,,Quantum Corporation,US,NAS
 QMLS,,"QumulusAI, Inc.",US,NAS
@@ -3860,11 +3380,8 @@ QNC,,Quantum eMotion Corp. Common Shares,US,AMS
 QNST,,"QuinStreet, Inc.",US,NAS
 QNT,,Quantinuum Inc.,US,NAS
 QNTM,,Quantum Biopharma Ltd. - Class B Subordi,US,NAS
-QQQX,,Nuveen NASDAQ 100 Dynamic Overwrite Fund,US,NAS
-QRED,,QuasarEdge Acquisition Corporation,US,NYS
 QRHC,,Quest Resource Holding Corporation,US,NAS
 QS,,QuantumScape Corporation,US,NAS
-QSEA,,Quartzsea Acquisition Corporation -,US,NAS
 QSI,,Quantum-Si Incorporated,US,NAS
 QSPC,,"Quantum Space, Inc. Class A-1",US,NYS
 QSR,,Restaurant Brands International Inc. Com,US,NYS
@@ -3878,21 +3395,17 @@ QUBT,,Quantum Computing Inc.,US,NAS
 QUCY,,Quantum Cyber N.V. -,US,NAS
 QUIK,,QuickLogic Corporation,US,NAS
 QUIT,,"Achieve Life Sciences, Inc.  - Common Sh",US,NAS
-QUMS,,Quantumsphere Acquisition Corp. -,US,NAS
 QURE,,uniQure N.V. -,US,NAS
 QVCG,,"QVC Group, Inc.",US,NAS
 QXL,,Quantum X Labs Inc.,US,NAS
 QXO,,"QXO, Inc.",US,NYS
 R,,"Ryder System, Inc.",US,NYS
-RA,,Brookfield Real Assets Income Fund Inc.,US,NYS
-RAC,,Rithm Acquisition Corp. Class A,US,NYS
 RACC,,Research Alliance Corporation III - Clas,US,NAS
 RACD,,Research Alliance Corporation IV - Class,US,NAS
 RACE,,Ferrari N.V. Common Shares,US,NYS
 RACV,,Research Alliance Corporation V -,US,NAS
 RAIL,,"Freightcar America, Inc.",US,NAS
 RAL,,Ralliant Corporation,US,NYS
-RAND,,Rand Capital Corporation - Closed End Fu,US,NAS
 RAPP,,"Rapport Therapeutics, Inc.",US,NAS
 RARE,,Ultragenyx Pharmaceutical Inc.,US,NAS
 RAVE,,"Rave Restaurant Group, Inc.",US,NAS
@@ -3910,17 +3423,13 @@ RC,,Ready Capital Corporation,US,NYS
 RCAT,,"Red Cat Holdings, Inc.",US,NAS
 RCBC,,River City Bank - Common stock,US,NAS
 RCEL,,"Avita Medical, Inc.",US,NAS
-RCG,,"RENN Fund, Inc",US,AMS
 RCI,,"Rogers Communication, Inc.",US,NYS
 RCKT,,"Rocket Pharmaceuticals, Inc.",US,NAS
 RCKY,,"Rocky Brands, Inc.",US,NAS
 RCL,,Royal Caribbean Cruises Ltd.,US,NYS
 RCMT,,"RCM Technologies, Inc.",US,NAS
 RCON,,"Recon Technology, Ltd. - Class A",US,NAS
-RCS,,"PIMCO Strategic Income Fund, Inc.",US,NYS
 RCUS,,"Arcus Biosciences, Inc.",US,NYS
-RDAC,,Rising Dragon Acquisition Corp. -,US,NAS
-RDAG,,Republic Digital Acquisition Company - C,US,NAS
 RDCM,,Radcom Ltd. -,US,NAS
 RDDT,,"Reddit, Inc. Class A",US,NYS
 RDGT,,"Ridgetech, Inc. -",US,NAS
@@ -3957,13 +3466,8 @@ REXR,,"Rexford Industrial Realty, Inc.",US,NYS
 REYN,,Reynolds Consumer Products Inc.,US,NAS
 REZI,,"Resideo Technologies, Inc.",US,NYS
 RF,,Regions Financial Corporation,US,NYS
-RFAI,,RF Acquisition Corp II -,US,NAS
-RFAM,,RF Acquisition Corp III -,US,NAS
-RFI,,"Cohen & Steers Total Return Realty Fund,",US,NYS
 RFIL,,"RF Industries, Ltd.",US,NAS
 RFL,,"Rafael Holdings, Inc. Class B",US,NYS
-RFM,,RiverNorth Flexible Municipal Income Fun,US,NYS
-RFMZ,,RiverNorth Flexible Municipal Income Fun,US,NYS
 RGA,,"Reinsurance Group of America, Incorporat",US,NYS
 RGC,,Regencell Bioscience Holdings Limited -,US,NAS
 RGCO,,RGC Resources Inc.,US,NAS
@@ -3974,7 +3478,6 @@ RGNX,,REGENXBIO Inc.,US,NAS
 RGP,,"Resources Connection, Inc.",US,NAS
 RGR,,"Sturm, Ruger & Company, Inc.",US,NYS
 RGS,,Regis Corporation,US,NAS
-RGT,,"Royce Global Trust, Inc.",US,NYS
 RGTI,,"Rigetti Computing, Inc.  - Common stock",US,NAS
 RH,,RH,US,NYS
 RHI,,Robert Half Inc.,US,NYS
@@ -3996,7 +3499,6 @@ RL,,Ralph Lauren Corporation,US,NYS
 RLAY,,"Relay Therapeutics, Inc.",US,NAS
 RLGT,,"Radiant Logistics, Inc.",US,AMS
 RLI,,RLI Corp.,US,NYS
-RLJ,,RLJ Lodging Trust Common Shares of Benef,US,NYS
 RLMD,,"Relmada Therapeutics, Inc.",US,NAS
 RM,,Regional Management Corp.,US,NYS
 RMBI,,"Richmond Mutual Bancorporation, Inc.",US,NAS
@@ -4004,22 +3506,16 @@ RMBS,,"Rambus, Inc.",US,NAS
 RMCF,,"Rocky Mountain Chocolate Factory, Inc.",US,NAS
 RMCO,,Royalty Management Holding Corporation,US,NAS
 RMD,,ResMed Inc.,US,NYS
-RMI,,RiverNorth Opportunistic Municipal Incom,US,NYS
 RMIX,,"Suncrete, Inc.",US,NAS
-RMM,,RiverNorth Managed Duration Municipal In,US,NYS
-RMMZ,,RiverNorth Managed Duration Municipal In,US,NYS
 RMNI,,"Rimini Street, Inc.",US,NAS
 RMR,,The RMR Group Inc.,US,NAS
-RMT,,"Royce Micro-Cap Trust, Inc.",US,NYS
 RMTI,,"Rockwell Medical, Inc.",US,NAS
 RMTX,,"Remix Therapeutics, Inc.",US,NAS
 RNA,,"Atrium Therapeutics, Inc.",US,NAS
 RNAC,,"Cartesian Therapeutics, Inc.",US,NAS
-RNAQ,,Rainier Acquisition Corporation - Class ,US,NAS
 RNAZ,,"TransCode Therapeutics, Inc.",US,NAS
 RNG,,"RingCentral, Inc. Class A",US,NYS
 RNGR,,"Ranger Energy Services, Inc. Class A",US,NYS
-RNGT,,Range Capital Acquisition Corp II - Clas,US,NAS
 RNR,,RenaissanceRe Holdings Ltd.,US,NYS
 RNST,,Renasant Corporation,US,NYS
 RNTZ,,Rantizo - Class A,US,NAS
@@ -4042,17 +3538,13 @@ RPC,,"Ridgepost Capital, Inc. Class A",US,NYS
 RPD,,"Rapid7, Inc.",US,NAS
 RPM,,RPM International Inc.,US,NYS
 RPRX,,Royalty Pharma plc - Class A,US,NAS
-RPT,,Rithm Property Trust Inc. Common stock,US,NYS
-RQI,,Cohen & Steers Quality Income Realty Fun,US,NYS
 RR,,Richtech Robotics Inc.,US,NAS
 RRBI,,"Red River Bancshares, Inc.",US,NAS
 RRC,,Range Resources Corporation,US,NYS
-RREV,,RRE Ventures Acquisition Corp. - Class A,US,NAS
 RRGB,,"Red Robin Gourmet Burgers, Inc.",US,NAS
 RRR,,"Red Rock Resorts, Inc.",US,NAS
 RRX,,Regal Rexnord Corporation,US,NYS
 RS,,"Reliance, Inc.",US,NYS
-RSF,,RiverNorth Capital and Income Fund,US,NYS
 RSG,,"Republic Services, Inc.",US,NYS
 RSI,,"Rush Street Interactive, Inc. Class A",US,NYS
 RSKD,,Riskified Ltd. Class A,US,NYS
@@ -4066,17 +3558,13 @@ RUM,,RUM Group Inc.,US,NAS
 RUN,,Sunrun Inc.,US,NAS
 RUSHA,,"Rush Enterprises, Inc.",US,NAS
 RUSHB,,"Rush Enterprises, Inc.",US,NAS
-RVI,,Robinhood Ventures Fund I Common Shares ,US,NYS
-RVII,,Robinhood Ventures Fund II Common Shares,US,NYS
 RVLV,,"Revolve Group, Inc. Class A",US,NYS
 RVMD,,"Revolution Medicines, Inc.",US,NAS
 RVP,,"Retractable Technologies, Inc.",US,AMS
 RVSB,,Riverview Bancorp Inc,US,NAS
 RVSN,,Rail Vision Ltd. -,US,NAS
-RVT,,"Royce Small-Cap Trust, Inc.",US,NYS
 RVTY,,"Revvity, Inc.",US,NYS
 RWAY,,Runway Growth Finance Corp.,US,NAS
-RWT,,"Redwood Trust, Inc.",US,NYS
 RXO,,"RXO, Inc.",US,NYS
 RXRX,,"Recursion Pharmaceuticals, Inc.",US,NAS
 RXST,,"RxSight, Inc.",US,NAS
@@ -4095,14 +3583,11 @@ RZLT,,"Rezolute, Inc.",US,NAS
 RZLV,,Rezolve AI PLC -,US,NAS
 S,,"SentinelOne, Inc. Class A",US,NYS
 SA,,"Seabridge Gold, Inc. Common Shares New",US,NYS
-SAAQ,,Space Asset Acquisition Corp. - Class A,US,NAS
 SABR,,Sabre Corporation,US,NAS
 SABS,,"SAB Biotherapeutics, Inc.",US,NAS
-SAC,,Safeguard Acquisition Corp. Class A,US,NYS
 SACH,,Sachem Capital Corp. Common Shares,US,AMS
 SAFE,,Safehold Inc. New,US,NYS
 SAFT,,"Safety Insurance Group, Inc.",US,NAS
-SAGU,,Shreya Acquisition Group Class A,US,NYS
 SAH,,"Sonic Automotive, Inc.",US,NYS
 SAIA,,"Saia, Inc.",US,NAS
 SAIC,,Science Applications International Corpo,US,NAS
@@ -4111,7 +3596,6 @@ SAIL,,"SailPoint, Inc.",US,NAS
 SAIQ,,WISeSat.Space Holdings Corp. -,US,NAS
 SAM,,"Boston Beer Company, Inc. (The)",US,NYS
 SAMG,,Silvercrest Asset Management Group Inc.,US,NAS
-SAMO,,Samos Energy Acquisition Corporation Cla,US,NYS
 SAN,,"Banco Santander, S.A. Sponsored ADR (Spa",US,NYS
 SANA,,"Sana Biotechnology, Inc.",US,NAS
 SANG,,Sangoma Technologies Corporation - Commo,US,NAS
@@ -4128,28 +3612,22 @@ SBFG,,"SB Financial Group, Inc.",US,NAS
 SBFM,,Sunshine Biopharma Inc. - Common stock,US,NAS
 SBGI,,"Sinclair, Inc.",US,NAS
 SBH,,"Sally Beauty Holdings, Inc. (Name to be ",US,NYS
-SBI,,Western Asset Intermediate Muni Fund Inc,US,NYS
 SBLK,,Star Bulk Carriers Corp. - Common Shares,US,NAS
 SBMT,,Silver Bow Mining Corp. Common Shares,US,AMS
-SBR,,Sabine Royalty Trust,US,NYS
 SBRA,,"Sabra Health Care REIT, Inc.",US,NAS
 SBSI,,"Southside Bancshares, Inc.",US,NYS
 SBSW,,D/B/A Sibanye-Stillwater Limited ADS,US,NYS
 SBUX,,Starbucks Corporation,US,NAS
 SBXE,,SilverBox Corp V Class A,US,NYS
-SCAT,,Southern Cross Acquisition II Corp. -,US,NAS
 SCCO,,Southern Copper Corporation,US,NYS
-SCD,,LMP Capital and Income Fund Inc.,US,NYS
 SCHL,,Scholastic Corporation,US,NAS
 SCHW,,Charles Schwab Corporation (The),US,NYS
 SCI,,Service Corporation International,US,NYS
-SCII,,SC II Acquisition Corp. - Class A ordina,US,NAS
 SCL,,Stepan Company,US,NYS
 SCM,,Stellus Capital Investment Corporation,US,NYS
 SCNX,,"Scienture Holdings, Inc.",US,NAS
 SCOR,,"comScore, Inc.",US,NAS
 SCPQ,,Social Commerce Partners Corporation - C,US,NAS
-SCQC,,SPACCircle Acquisition Corp. - Class A,US,NAS
 SCSC,,"ScanSource, Inc.",US,NAS
 SCTX,,Scribe Therapeutics Inc.,US,NAS
 SCWO,,374Water Inc. - common stock,US,NAS
@@ -4159,7 +3637,6 @@ SD,,"SandRidge Energy, Inc.",US,NYS
 SDEV,,Stablecoin Development Corporation,US,AMS
 SDGR,,"Schrodinger, Inc.",US,NAS
 SDHC,,Smith Douglas Homes Corp. Class A,US,NYS
-SDHI,,Siddhi Acquisition Corp - Class A Common,US,NAS
 SDOT,,Sadot Group Inc.,US,NAS
 SDRL,,Seadrill Limited Common Shares,US,NYS
 SEAT,,Vivid Seats Inc. - Class A common stock,US,NAS
@@ -4181,7 +3658,6 @@ SERA,,"Sera Prognostics, Inc.",US,NAS
 SERV,,Serve Robotics Inc.,US,NAS
 SES,,SES AI Corporation Class A,US,NYS
 SEV,,Aptera Motors Corp.,US,NAS
-SEVN,,Seven Hills Realty Trust,US,NAS
 SEZL,,Sezzle Inc.,US,NAS
 SF,,Stifel Financial Corporation,US,NYS
 SFBC,,"Sound Financial Bancorp, Inc.",US,NAS
@@ -4236,7 +3712,6 @@ SIGI,,"Selective Insurance Group, Inc.",US,NAS
 SII,,Sprott Inc. Common Shares,US,NYS
 SILC,,Silicom Ltd -,US,NAS
 SILO,,"Silo Pharma, Inc.",US,NAS
-SIMA,,SIM Acquisition Corp. I - Class A,US,NAS
 SIND,,Sinda Ltd.,US,NYS
 SINT,,"SiNtx Technologies, Inc.",US,NAS
 SION,,"Sionna Therapeutics, Inc.",US,NAS
@@ -4246,7 +3721,6 @@ SITE,,"SiteOne Landscape Supply, Inc.",US,NYS
 SITM,,SiTime Corporation,US,NAS
 SJ,,Scienjoy Holding Corporation - Class A,US,NAS
 SJM,,The J.M. Smucker Company,US,NYS
-SJT,,San Juan Basin Royalty Trust,US,NYS
 SKE,,Skeena Resources Limited Common Shares,US,NYS
 SKIL,,Skillsoft Corp. Class A,US,NYS
 SKIN,,SkinHealth Systems Inc.,US,NAS
@@ -4277,7 +3751,6 @@ SLN,,Silence Therapeutics Plc - American Depo,US,NAS
 SLND,,"Southland Holdings, Inc.",US,AMS
 SLNG,,"Stabilis Solutions, Inc.",US,NAS
 SLQT,,"SelectQuote, Inc.",US,NYS
-SLRC,,SLR Investment Corp. - Closed End Fund,US,NAS
 SLS,,"SELLAS Life Sciences Group, Inc.",US,NAS
 SLSN,,"Solesence, Inc. - Common stock",US,NAS
 SLSR,,Solaris Resources Inc. Common Shares,US,AMS
@@ -4327,7 +3800,6 @@ SO,,Southern Company (The),US,NYS
 SOAR,,"SOAR AI, Inc. Class A",US,AMS
 SOBO,,South Bow Corporation Common Shares,US,NYS
 SOC,,Sable Offshore Corp.,US,NYS
-SOCA,,Solarius Capital Acquisition Corp. - Cla,US,NAS
 SOFI,,"SoFi Technologies, Inc.",US,NAS
 SOLS,,Solstice Advanced Materials Inc.,US,NAS
 SOLV,,Solventum Corporation,US,NYS
@@ -4337,10 +3809,8 @@ SONO,,"Sonos, Inc.",US,NAS
 SOPH,,SOPHiA GENETICS SA -,US,NAS
 SOR,,"Source Capital, Inc. Cmn Shs of BI",US,NYS
 SORA,,AsiaStrategy -,US,NAS
-SORN,,Soren Acquisition Corp. - Class A,US,NAS
 SOS,,SOS Limited Class A,US,NYS
 SOTK,,Sono-Tek Corporation,US,NAS
-SOUL,,Soulpower Acquisition Corporation Class ,US,NYS
 SOUN,,"SoundHound AI, Inc.",US,NAS
 SOWG,,Sow Good Inc.,US,NAS
 SPAI,,Safe Pro Group Inc.,US,NAS
@@ -4348,7 +3818,6 @@ SPB,,"Spectrum Brands Holdings, Inc.",US,NYS
 SPCB,,"SuperCom, Ltd. -",US,NAS
 SPCE,,"Virgin Galactic Holdings, Inc.",US,NYS
 SPCX,,Space Exploration Technologies Corp.,US,NAS
-SPEG,,Silver Pegasus Acquisition Corp - Class ,US,NAS
 SPFI,,"South Plains Financial, Inc.",US,NAS
 SPG,,"Simon Property Group, Inc.",US,NYS
 SPGI,,S&P Global Inc.,US,NYS
@@ -4371,7 +3840,6 @@ SPT,,"Sprout Social, Inc",US,NAS
 SPTX,,"Seaport Therapeutics, Inc.",US,NAS
 SPWH,,"Sportsman's Warehouse Holdings, Inc.",US,NAS
 SPXC,,"SPX Technologies, Inc.",US,NYS
-SPXX,,Nuveen S&P 500 Dynamic Overwrite Fund,US,NYS
 SQM,,Sociedad Quimica y Minera S.A.,US,NYS
 SR,,Spire Inc.,US,NYS
 SRAD,,Sportradar Group AG - Class A,US,NAS
@@ -4386,14 +3854,11 @@ SRPT,,"Sarepta Therapeutics, Inc.",US,NAS
 SRRK,,Scholar Rock Holding Corporation,US,NAS
 SRTA,,"Strata Critical Medical, Inc.",US,NAS
 SRTS,,"Sensus Healthcare, Inc.",US,NAS
-SRV,,NXG Cushing Midstream Energy Fund Common,US,NYS
 SRXH,,SRX Global Inc.,US,AMS
 SRZN,,"Surrozen, Inc.",US,NAS
-SSAC,,SPACSphere Acquisition Corp. - Class A,US,NAS
 SSB,,SouthState Bank Corporation,US,NYS
 SSBI,,Summit State Bank,US,NAS
 SSD,,"Simpson Manufacturing Company, Inc.",US,NYS
-SSEA,,Starry Sea Acquisition Corp -,US,NAS
 SSII,,SS Innovations International Inc.,US,NAS
 SSM,,Sono Group N.V. -,US,NAS
 SSMR,,Sunshine Silver Mining & Refining Compan,US,NYS
@@ -4412,13 +3877,11 @@ STDN,,"Standard Nuclear, Inc. Class A",US,NYS
 STE,,STERIS plc (Ireland),US,NYS
 STEM,,"Stem, Inc. Class A",US,NYS
 STEP,,StepStone Group Inc.,US,NAS
-STEW,,"SRH Total Return Fund, Inc.",US,NYS
 STFS,,Star Fashion Culture Holdings Limited - ,US,NAS
 STGW,,Stagwell Inc.,US,NAS
 STHO,,Star Holdings - Shares of Beneficial Int,US,NAS
 STI,,"Solidion Technology, Inc.",US,NAS
 STIM,,"Neuronetics, Inc.",US,NAS
-STK,,Columbia Seligman Premium Technology Gro,US,NYS
 STKE,,Sol Strategies Inc. - Common Shares,US,NAS
 STKS,,"The ONE Group Hospitality, Inc.",US,NAS
 STLA,,Stellantis N.V. Common Shares,US,NYS
@@ -4440,7 +3903,6 @@ STT,,State Street Corporation,US,NYS
 STTK,,"Shattuck Labs, Inc.",US,NAS
 STUB,,"StubHub Holdings, Inc. Class A",US,NYS
 STVN,,Stevanato Group S.p.A.,US,NYS
-STWD,,"STARWOOD PROPERTY TRUST, INC. Starwood P",US,NYS
 STX,,Seagate Technology Holdings PLC -,US,NAS
 STXS,,"Stereotaxis, Inc.",US,AMS
 STZ,,"Constellation Brands, Inc.",US,NYS
@@ -4448,19 +3910,14 @@ SU,,Suncor Energy  Inc.,US,NYS
 SUGP,,SU Group Holdings Limited - Class A,US,NAS
 SUIG,,Sui Group Holdings Limited,US,NAS
 SUJA,,"Suja Life, Inc.",US,NAS
-SUMA,,SUMA Acquisition Corporation - Class A,US,NAS
 SUNB,,"Sunbelt Rentals Holdings, Inc.",US,NYS
 SUNE,,"SUNation Energy, Inc.",US,NAS
-SUNS,,"Sunrise Realty Trust, Inc.",US,NAS
 SUPN,,"Supernus, Inc.",US,NAS
 SUPX,,SuperX AI Technology Limited -,US,NAS
 SVA,,"Sinovac Biotech, Ltd. -",US,NAS
-SVAQ,,Silicon Valley Acquisition Corp. - Class,US,NAS
-SVC,,Service Properties Trust - Common Shares,US,NAS
 SVCC,,Stellar V Capital Corp. - Class A,US,NAS
 SVCO,,"Silvaco Group, Inc.",US,NAS
 SVIA,,"Silvia, Inc.",US,NAS
-SVIV,,Spring Valley Acquisition Corp. IV - Cla,US,NAS
 SVM,,Silvercorp Metals Inc. Common Shares,US,AMS
 SVRA,,"Savara, Inc.",US,NAS
 SVV,,"Savers Value Village, Inc.",US,NYS
@@ -4474,7 +3931,6 @@ SWMR,,"Swarmer, Inc - common stock",US,NAS
 SWRD,,Stewards Inc,US,NAS
 SWVL,,Swvl Holdings Corp -,US,NAS
 SWX,,"Southwest Gas Holdings, Inc.",US,NYS
-SWZ,,Total Return Securities Fund,US,NYS
 SXC,,"SunCoke Energy, Inc.",US,NYS
 SXI,,Standex International Corporation,US,NYS
 SXT,,Sensient Technologies Corporation,US,NYS
@@ -4489,11 +3945,8 @@ SYNX,,Silynxcom Ltd.,US,AMS
 SYPR,,"Sypris Solutions, Inc.",US,NAS
 SYRE,,"Spyre Therapeutics, Inc.",US,NAS
 SYY,,Sysco Corporation,US,NYS
-SZZL,,Sizzle Acquisition Corp. II - Class A or,US,NAS
 T,,AT&T Inc.,US,NYS
 TAC,,TransAlta Corporation,US,NYS
-TACH,,Titan Acquisition Corp. - Class A,US,NAS
-TACO,,Berto Acquisition Corp. -,US,NAS
 TACT,,TransAct Technologies Incorporated,US,NAS
 TALO,,"Talos Energy, Inc.",US,NYS
 TANH,,Tantech Holdings Ltd. - Class A Common S,US,NAS
@@ -4504,7 +3957,6 @@ TARA,,"Protara Therapeutics, Inc.",US,NAS
 TARS,,"Tarsus Pharmaceuticals, Inc.",US,NAS
 TASK,,"TaskUs, Inc.",US,NAS
 TATT,,TAT Technologies Ltd. -,US,NAS
-TAVI,,Tavia Acquisition Corp. -,US,NAS
 TAYD,,"Taylor Devices, Inc.",US,NAS
 TBBB,,BBB Foods Inc. Class A Common Shares,US,NYS
 TBBK,,"The Bancorp, Inc.",US,NAS
@@ -4515,18 +3967,13 @@ TBLA,,Taboola.com Ltd. -,US,NAS
 TBN,,Tamboran Resources Corporation Common st,US,NYS
 TCBK,,TriCo Bancshares,US,NAS
 TCBX,,"Third Coast Bancshares, Inc.",US,NYS
-TCGX,,TCGX Acquisition Corp. - Class A,US,NAS
 TCI,,"Transcontinental Realty Investors, Inc.",US,NYS
 TCMD,,"Tactile Systems Technology, Inc.",US,NAS
-TCPC,,BlackRock TCP Capital Corp. - Closed End,US,NAS
 TCRT,,"Alaunos Therapeutics, Inc.",US,NAS
 TCX,,Tucows Inc.,US,NAS
-TCXB,,TCGX Acquisition Corp. II - Class A,US,NAS
 TD,,Toronto Dominion Bank (The),US,NYS
-TDAC,,Translational Development Acquisition Co,US,NAS
 TDAY,,"USA TODAY Co., Inc.",US,NYS
 TDC,,Teradata Corporation,US,NYS
-TDF,,"Templeton Dragon Fund, Inc.",US,NYS
 TDG,,Transdigm Group Incorporated,US,NYS
 TDIC,,Dreamland Limited - Class A,US,NAS
 TDOC,,"Teladoc Health, Inc.",US,NYS
@@ -4534,14 +3981,12 @@ TDS,,"Telephone and Data Systems, Inc. Common ",US,NYS
 TDTH,,Trident Digital Tech Holdings Ltd - Clas,US,NAS
 TDUP,,ThredUp Inc.,US,NAS
 TDW,,Tidewater Inc.,US,NYS
-TDWD,,Tailwind 2.0 Acquisition Corp. - Class A,US,NAS
 TDY,,Teledyne Technologies Incorporated,US,NYS
 TE,,T1 Energy Inc.,US,NYS
 TEAM,,Atlassian Corporation,US,NAS
 TECH,,Bio-Techne Corp,US,NAS
 TECK,,Teck Resources Ltd,US,NYS
 TECX,,"Tectonic Therapeutic, Inc.",US,NAS
-TEI,,"Templeton Emerging Markets Income Fund, ",US,NYS
 TEL,,TE Connectivity plc,US,NYS
 TELO,,"Telomir Pharmaceuticals, Inc.",US,NAS
 TEM,,"Tempus AI, Inc.",US,NAS
@@ -4570,7 +4015,6 @@ TGTX,,"TG Therapeutics, Inc.",US,NAS
 TH,,Target Hospitality Corp.,US,NAS
 THC,,Tenet Healthcare Corporation,US,NYS
 THCH,,TH International Limited - Ordinary shar,US,NAS
-THEO,,BOA Acquisition Corp. II - Class A,US,NAS
 THFF,,First Financial Corporation,US,NAS
 THG,,Hanover Insurance Group Inc,US,NYS
 THH,,TryHard Holdings Limited -,US,NAS
@@ -4578,7 +4022,6 @@ THM,,"International Tower Hill Mines, Ltd.",US,AMS
 THO,,"Thor Industries, Inc.",US,NYS
 THRM,,Gentherm Inc,US,NAS
 THRY,,"Thryv Holdings, Inc.",US,NAS
-THW,,abrdn World Healthcare Fund Shares of Be,US,NYS
 TIC,,"TIC Solutions, Inc.",US,NYS
 TIGO,,Millicom International Cellular S.A.,US,NAS
 TII,,Titan Mining Corporation Common Shares,US,AMS
@@ -4594,7 +4037,6 @@ TKC,,Turkcell Iletisim Hizmetleri AS,US,NYS
 TKNO,,"Alpha Teknova, Inc.",US,NAS
 TKO,,"TKO Group Holdings, Inc. Class A",US,NYS
 TKR,,Timken Company (The),US,NYS
-TLAC,,Three Lions Acquisition Corp. -,US,NAS
 TLF,,"Tandy Leather Factory, Inc. - common sto",US,NAS
 TLIH,,Ten-League International Holdings Limite,US,NAS
 TLK,,"PT Telekomunikasi Indonesia, Tbk",US,NYS
@@ -4616,7 +4058,6 @@ TMO,,Thermo Fisher Scientific Inc,US,NYS
 TMP,,Tompkins Financial Corporation,US,AMS
 TMQ,,Trilogy Metals Inc.,US,AMS
 TMS,,Teamshares Inc.,US,NAS
-TMTS,,Spartacus Acquisition Corp. II - Class A,US,NAS
 TMUS,,"T-Mobile US, Inc.",US,NAS
 TNC,,Tennant Company,US,NYS
 TNDM,,"Tandem Diabetes Care, Inc.",US,NAS
@@ -4650,7 +4091,6 @@ TPL,,Texas Pacific Land Corporation,US,NYS
 TPR,,"Tapestry, Inc.",US,NYS
 TPVG,,TriplePoint Venture Growth BDC Corp.,US,NYS
 TR,,"Tootsie Roll Industries, Inc.",US,NYS
-TRAD,,APEX Tech Acquisition Inc.,US,NYS
 TRAK,,"ReposiTrak, Inc.",US,NYS
 TRAX,,"First Tracks Biotherapeutics, Inc. -",US,NAS
 TRBG,,TurboGen Ltd. -,US,NAS
@@ -4660,7 +4100,6 @@ TREE,,"LendingTree, Inc.",US,NAS
 TREO,,Tactical Resources Corp. - Common Shares,US,NAS
 TREX,,"Trex Company, Inc.",US,NYS
 TRGP,,"Targa Resources, Inc.",US,NYS
-TRGS,,TRG Latin America Acquisitions Corp. - C,US,NAS
 TRI,,Thomson Reuters Corp - Common Shares,US,NAS
 TRIN,,Trinity Capital Inc.,US,NYS
 TRIP,,"TripAdvisor, Inc.",US,NAS
@@ -4681,7 +4120,6 @@ TRS,,TriMas Corporation,US,NAS
 TRSG,,Tungray Technologies Inc - Class A,US,NAS
 TRST,,TrustCo Bank Corp NY,US,NAS
 TRT,,Trio-Tech International,US,NAS
-TRTX,,"TPG RE Finance Trust, Inc.",US,NYS
 TRU,,TransUnion,US,NYS
 TRUP,,"Trupanion, Inc.",US,NAS
 TRV,,"The Travelers Companies, Inc.",US,NYS
@@ -4693,7 +4131,6 @@ TSBK,,"Timberland Bancorp, Inc.",US,NAS
 TSCO,,Tractor Supply Company,US,NAS
 TSEM,,Tower Semiconductor Ltd. -,US,NAS
 TSHA,,"Taysha Gene Therapies, Inc.",US,NAS
-TSI,,"TCW Strategic Income Fund, Inc.",US,NYS
 TSLA,,"Tesla, Inc.",US,NAS
 TSLX,,"Sixth Street Specialty Lending, Inc.",US,NYS
 TSM,,Taiwan Semiconductor Manufacturing Compa,US,NYS
@@ -4717,12 +4154,9 @@ TU,,Telus Corporation,US,NYS
 TULP,,"Bloomia Holdings, Inc.",US,NAS
 TUSK,,"Mammoth Energy Services, Inc.",US,NAS
 TV,,Grupo Televisa S.A.B.,US,NYS
-TVA,,Texas Ventures Acquisition III Corp - Cl,US,NAS
-TVAI,,Thayer Ventures Acquisition Corporation ,US,NAS
 TVC,,Tennessee Valley Authority,US,NYS
 TVE,,Tennessee Valley Authority,US,NYS
 TVGN,,Tevogen Inc.,US,NAS
-TVIV,,Texas Ventures Acquisition IV Corp - Cla,US,NAS
 TVRD,,"Tvardi Therapeutics, Inc.",US,NAS
 TVTX,,"Travere Therapeutics, Inc.",US,NAS
 TW,,Tradeweb Markets Inc.,US,NAS
@@ -4733,7 +4167,6 @@ TWI,,"Titan International, Inc. (DE)",US,NYS
 TWIN,,"Twin Disc, Incorporated",US,NAS
 TWLO,,Twilio Inc. Class A,US,NYS
 TWLV,,Twelve Seas Investment Company III - Cla,US,NAS
-TWN,,"Taiwan Fund, Inc. (The)",US,NYS
 TWST,,Twist Bioscience Corporation,US,NAS
 TXCP,,"Texas Capital Bancshares, Inc.",US,NAS
 TXG,,"10x Genomics, Inc.",US,NAS
@@ -4769,7 +4202,6 @@ UGI,,UGI Corporation,US,NYS
 UHAL,,U-Haul Holding Company,US,NYS
 UHAL-B,,U-Haul Holding Company Series N Non-Voti,US,NYS
 UHS,,"Universal Health Services, Inc.",US,NYS
-UHT,,Universal Health Realty Income Trust,US,NYS
 UI,,Ubiquiti Inc.,US,NYS
 UIS,,Unisys Corporation New,US,NYS
 UK,,Ucommune International Ltd  - Class A,US,NAS
@@ -4797,7 +4229,6 @@ URBN,,"Urban Outfitters, Inc.",US,NAS
 URG,,Ur Energy Inc Common Shares (Canada),US,AMS
 URGN,,UroGen Pharma Ltd. -,US,NAS
 UROY,,Uranium Royalty Corp.,US,NAS
-USA,,Liberty All-Star Equity Fund,US,NYS
 USAR,,"USA Rare Earth, Inc.",US,NAS
 USAS,,Americas Gold and Silver Corporation Com,US,AMS
 USAU,,U.S. Gold Corp.,US,NAS
@@ -4810,8 +4241,6 @@ USGO,,U.S. GoldMining Inc. - Common stock,US,NAS
 USIO,,"Usio, Inc.",US,NAS
 USNA,,"USANA Health Sciences, Inc.",US,NYS
 USPH,,"U.S. Physical Therapy, Inc.",US,NYS
-UTF,,"Cohen & Steers Infrastructure Fund, Inc",US,NYS
-UTG,,Reaves Utility Income Fund Common Shares,US,AMS
 UTI,,Universal Technical Institute Inc,US,NYS
 UTMD,,"Utah Medical Products, Inc.",US,NAS
 UTSI,,UTStarcom Holdings Corp -,US,NAS
@@ -4820,7 +4249,6 @@ UVE,,UNIVERSAL INSURANCE HOLDINGS INC,US,NYS
 UVSP,,Univest Financial Corporation,US,NAS
 UVV,,Universal Corporation,US,NYS
 UWMC,,UWM Holdings Corporation Class A,US,NYS
-UYSC,,UY Scuti Acquisition Corp. -,US,NAS
 UZX,,Linkage Global Inc - Class A,US,NAS
 V,,Visa Inc.,US,NYS
 VABK,,Virginia National Bankshares Corporation,US,NAS
@@ -4828,16 +4256,12 @@ VAC,,Marriott Vacations Worldwide Corporation,US,NYS
 VALU,,"Value Line, Inc.",US,NAS
 VANI,,"Vivani Medical, Inc.",US,NAS
 VATE,,INNOVATE Corp.,US,NYS
-VBF,,Invesco Bond Fund,US,NYS
 VBIO,,"Valion Bio, Inc. - Common stock",US,NAS
 VC,,Visteon Corporation,US,NAS
 VCEL,,Vericel Corporation,US,NAS
 VCIG,,VCI Global Limited - Ordinary Share,US,NAS
 VCTR,,"Victory Capital Holdings, Inc.",US,NAS
-VCV,,Invesco California Value Municipal Incom,US,NYS
-VCX,,"Fundrise Innovation Fund, LLC Common Sha",US,NYS
 VCYT,,"Veracyte, Inc.",US,NAS
-VECA,,Vernal Capital Acquisition Corp.,US,NYS
 VECO,,Veeco Instruments Inc.,US,NAS
 VEEA,,Veea Inc.,US,NAS
 VEEE,,Twin Vee PowerCats Co.,US,NAS
@@ -4855,8 +4279,6 @@ VFF,,"Village Farms International, Inc. - Comm",US,NAS
 VFS,,VinFast Auto Ltd. -,US,NAS
 VG,,"Venture Global, Inc. Class A common stoc",US,NYS
 VGAS,,"Verde Clean Fuels, Inc.",US,NAS
-VGI,,Virtus Global Multi-Sector Income Fund C,US,NYS
-VGM,,Invesco Trust for Investment Grade Munic,US,NYS
 VGNT,,Versigent PLC,US,NYS
 VGZ,,Vista Gold Corp,US,AMS
 VHC,,VirnetX Holding Corp,US,NAS
@@ -4867,7 +4289,6 @@ VIAV,,Viavi Solutions Inc.,US,NAS
 VICI,,VICI Properties Inc.,US,NYS
 VICR,,Vicor Corporation,US,NAS
 VIDA,,VIDA Global Inc. Class A,US,AMS
-VII,,Viking Acquisition Corp. II Class A,US,NYS
 VIK,,Viking Holdings Ltd,US,NYS
 VINP,,Vinci Compass Investments Ltd. - Class A,US,NAS
 VIP,,Vulcan Infrastructure and Power Inc.,US,NAS
@@ -4879,14 +4300,10 @@ VITL,,"Vital Farms, Inc.",US,NAS
 VIVK,,"Vivakor, Inc.",US,NAS
 VIVO,,VivoPower PLC - Class A,US,NAS
 VJET,,"Flyte Aviation, Inc.",US,AMS
-VKI,,Invesco Advantage Municipal Income Trust,US,AMS
-VKQ,,Invesco Municipal Trust,US,NYS
 VKTX,,"Viking Therapeutics, Inc.",US,NAS
 VLGEA,,"Village Super Market, Inc.",US,NAS
 VLN,,Valens Semiconductor Ltd.,US,NYS
 VLO,,Valero Energy Corporation,US,NYS
-VLOS,,Velos Acquisition I Corp. - Class A Ordi,US,NAS
-VLT,,Invesco High Income Trust II,US,NYS
 VLTO,,Veralto Corp,US,NYS
 VLY,,Valley National Bancorp,US,NAS
 VMAR,,Vision Marine Technologies Inc. - Common,US,NAS
@@ -4897,8 +4314,6 @@ VMI,,"Valmont Industries, Inc.",US,NYS
 VMRK,,Vivmark Residential Common Shares of Ben,US,NYS
 VNCE,,Vince Holding Corp.,US,NAS
 VNDA,,Vanda Pharmaceuticals Inc.,US,NAS
-VNME,,Vendome Acquisition Corporation I - Clas,US,NAS
-VNO,,Vornado Realty Trust,US,NYS
 VNOM,,"Viper Energy, Inc.",US,NAS
 VNRX,,VolitionRX Limited,US,AMS
 VNT,,Vontier Corporation,US,NYS
@@ -4909,7 +4324,6 @@ VOXR,,Vox Royalty Corp. - common stock,US,NAS
 VOYA,,"Voya Financial, Inc.",US,NYS
 VOYG,,"Voyager Technologies, Inc. Class A",US,NYS
 VPG,,"Vishay Precision Group, Inc.",US,NYS
-VPV,,Invesco Pennsylvania Value Municipal Inc,US,NYS
 VRA,,"Vera Bradley, Inc.",US,NAS
 VRAX,,Virax Biolabs Group Limited -,US,NAS
 VRCA,,Verrica Pharmaceuticals Inc.,US,NAS
@@ -4935,7 +4349,6 @@ VSTM,,"Verastem, Inc.",US,NAS
 VSTS,,Vestis Corporation,US,NYS
 VSXY,,Victorias Secret & Co.,US,NYS
 VTEX,,VTEX Class A Common Shares,US,NYS
-VTN,,Invesco Trust for Investment Grade New Y,US,NYS
 VTOL,,"Bristow Group, Inc.",US,NYS
 VTR,,"Ventas, Inc.",US,NYS
 VTRS,,Viatris Inc.,US,NAS
@@ -4943,7 +4356,6 @@ VTS,,"Vitesse Energy, Inc.",US,NYS
 VTSI,,"VirTra, Inc.",US,NAS
 VTVT,,vTv Therapeutics Inc.,US,NAS
 VUZI,,Vuzix Corporation,US,NAS
-VVR,,Invesco Senior Income Trust,US,NYS
 VVV,,Valvoline Inc.,US,NYS
 VVVV,,vVARDIS Holding AG Class A,US,NYS
 VVX,,"V2X, Inc.",US,NYS
@@ -4961,7 +4373,6 @@ WABC,,Westamerica Bancorporation,US,NAS
 WAFD,,"WaFd, Inc.",US,NAS
 WAFU,,Wah Fu Education & Technology Group Ltd.,US,NAS
 WAL,,Western Alliance Bancorporation,US,NYS
-WASH,,"Washington Trust Bancorp, Inc.",US,NAS
 WAT,,Waters Corporation,US,NYS
 WATR,,Air Water Ventures Limited -,US,NAS
 WATT,,Energous Corporation,US,NAS
@@ -4976,13 +4387,10 @@ WD,,"Walker & Dunlop, Inc",US,NYS
 WDAY,,"Workday, Inc.",US,NAS
 WDC,,Western Digital Corporation,US,NAS
 WDFC,,WD-40 Company,US,NAS
-WDI,,Western Asset Diversified Income Fund Co,US,NYS
-WEA,,Western Asset Bond Fund Share of Benefic,US,NYS
 WEC,,"WEC Energy Group, Inc.",US,NYS
 WELL,,Welltower Inc.,US,NYS
 WEN,,Wendy's Company (The),US,NAS
 WENC,,West Enclave Merger Corp.,US,NYS
-WENN,,Wen Acquisition Corp - Class A,US,NAS
 WERN,,"Werner Enterprises, Inc.",US,NAS
 WEST,,Westrock Coffee Company,US,NAS
 WETH,,Wetouch Technology Inc.,US,NAS
@@ -4998,13 +4406,10 @@ WGO,,"Winnebago Industries, Inc.",US,NYS
 WGS,,GeneDx Holdings Corp.,US,NAS
 WH,,"Wyndham Hotels & Resorts, Inc.",US,NYS
 WHD,,"Cactus, Inc. Class A",US,NYS
-WHF,,"WhiteHorse Finance, Inc. - Closed End Fu",US,NAS
 WHG,,Westwood Holdings Group Inc,US,NYS
 WHK,,WhiteHawk Minerals Corp Class A,US,NYS
-WHLR,,"Wheeler Real Estate Investment Trust, In",US,NAS
 WHR,,Whirlpool Corporation,US,NYS
 WHWK,,"Whitehawk Therapeutics, Inc.",US,NAS
-WIA,,Western Asset Inflation-Linked Income Fu,US,NYS
 WINA,,Winmark Corporation,US,NAS
 WING,,Wingstop Inc.,US,NAS
 WIT,,Wipro Limited,US,NYS
@@ -5016,7 +4421,6 @@ WLCO,,Wilco 63 Corporation - Class A,US,NAS
 WLDN,,"Willdan Group, Inc.",US,NAS
 WLDS,,Wearable Devices Ltd. - Ordinary Share,US,NAS
 WLFC,,Willis Lease Finance Corporation,US,NAS
-WLII,,Willow Lane Acquisition Corp. II - Class,US,NAS
 WLK,,Westlake Corporation,US,NYS
 WLTH,,Wealthfront Corporation,US,NAS
 WLY,,"John Wiley & Sons, Inc.",US,NYS
@@ -5035,7 +4439,6 @@ WOLF,,"Wolfspeed, Inc.",US,NYS
 WOOF,,"Petco Health and Wellness Company, Inc.",US,NAS
 WOR,,"Worthington Enterprises, Inc. Common Sha",US,NYS
 WORX,,SCWorx Corp.,US,NAS
-WPAC,,White Pearl Acquisition Corp. Class A,US,NYS
 WPC,,W. P. Carey Inc. REIT,US,NYS
 WPM,,Wheaton Precious Metals Corp Common Shar,US,NYS
 WQEY,,WISeQey Corp -,US,NAS
@@ -5056,12 +4459,9 @@ WSM,,"Williams-Sonoma, Inc.",US,NYS
 WSO,,"Watsco, Inc.",US,NYS
 WSO-B,,"Watsco, Inc. Class B",US,NYS
 WST,,"West Pharmaceutical Services, Inc.",US,NYS
-WSTN,,Westin Acquisition Corp - Class A Ordina,US,NAS
 WT,,"WisdomTree, Inc.",US,NYS
 WTBA,,West Bancorporation,US,NAS
 WTF,,Waton Financial Limited -,US,NAS
-WTFC,,Wintrust Financial Corporation,US,NAS
-WTG,,Wintergreen Acquisition Corp. -,US,NAS
 WTI,,"W&T Offshore, Inc.",US,NYS
 WTM,,"White Mountains Insurance Group, Ltd.",US,NYS
 WTRG,,"Essential Utilities, Inc.",US,NYS
@@ -5086,7 +4486,6 @@ XAIR,,"Beyond Air, Inc.",US,NAS
 XBIO,,"Xenetic Biosciences, Inc.",US,NAS
 XBIT,,XBiotech Inc.,US,NAS
 XBP,,"XBP Global Holdings, Inc.",US,NAS
-XCBE,,X3 Acquisition Corp. Ltd. - Class A,US,NAS
 XCH,,XCHG Limited - ADS,US,NAS
 XCUR,,"Exicure, Inc.",US,NAS
 XE,,"X-Energy, Inc.",US,NAS
@@ -5094,7 +4493,6 @@ XEL,,Xcel Energy Inc.,US,NAS
 XENE,,Xenon Pharmaceuticals Inc. - Common Shar,US,NAS
 XERS,,"Xeris Biopharma Holdings, Inc.",US,NAS
 XFLH,,XFLH Capital Corporation,US,NYS
-XFLT,,XAI Floating Rate & Alternative Income T,US,NYS
 XFOR,,"X4 Pharmaceuticals, Inc.",US,NAS
 XGN,,Exagen Inc.,US,NAS
 XGPU,,"Reliance Global Group, Inc.",US,NAS
@@ -5122,7 +4520,6 @@ XRN,,Chiron Real Estate Inc.,US,NYS
 XRPN,,Evernorth Holdings Inc. - Class A,US,NAS
 XRTX,,XORTX Therapeutics Inc. - Common Shares,US,NAS
 XRX,,Xerox Holdings Corporation,US,NAS
-XSLL,,Xsolla SPAC 1 - Class A,US,NAS
 XTER,,Xterax Corporation II - Class A,US,NAS
 XTIA,,"XTI Aerospace, Inc.",US,NAS
 XTND,,"Xtend AI Robotics, Inc.",US,NYS
@@ -5135,7 +4532,6 @@ XZO,,"Exzeo Group, Inc.",US,NYS
 YAAS,,Youxin Technology Ltd - Class A Ordinary,US,NAS
 YARW,,"Yarrow Bioscience, Inc.",US,NAS
 YCBD,,"cbdMD, Inc.",US,AMS
-YCY,,AA Mission Acquisition Corp. II Class A,US,NYS
 YDDL,,One and One Green Technologies. INC - Cl,US,NAS
 YDES,,YD Bio Limited -,US,NAS
 YDKG,,Yueda Digital Holding - Class A Ordinary,US,NAS
@@ -5176,7 +4572,6 @@ ZIP,,"ZipRecruiter, Inc. Class A",US,NYS
 ZJK,,"ZJK Industrial Co., Ltd. - Class A",US,NAS
 ZJYL,,JIN MEDICAL INTERNATIONAL LTD. - Class A,US,NAS
 ZKIN,,"ZK International Group Co., Ltd - Ordina",US,NAS
-ZKP,,Lafayette Digital Acquisition Corp. I - ,US,NAS
 ZM,,"Zoom Communications, Inc.",US,NAS
 ZNB,,Zeta Network Group - Class A,US,NAS
 ZNTL,,"Zentalis Pharmaceuticals, Inc. - common ",US,NAS
@@ -5186,7 +4581,6 @@ ZOOZ,,ZOOZ Strategy Ltd. -,US,NAS
 ZS,,"Zscaler, Inc.",US,NAS
 ZSQR,,Z Squared Inc.,US,NAS
 ZSTK,,ZeroStack Corp.,US,NAS
-ZTR,,Virtus Total Return Fund Inc.,US,NYS
 ZTS,,Zoetis Inc. Class A,US,NYS
 ZUMZ,,Zumiez Inc.,US,NAS
 ZURA,,Zura Bio Limited - Class A Ordinary shar,US,NAS
