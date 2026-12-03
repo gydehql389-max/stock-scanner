@@ -1,36 +1,36 @@
 {
  "market": "kr",
  "strategy": "복합 신호 (변동성 수축·박스 돌파·매집·상대강도)",
- "updated": "2026-12-03 17:13",
+ "updated": "2026-12-03 19:21",
  "data_date": "2026-12-03",
  "scanned": 2535,
  "failed": 35,
- "seconds": 288,
+ "seconds": 196,
  "regime": [
   {
    "label": "박스 돌파 + 점수 50 이상 · 지수 상승장 (20일선 위)",
    "stats": {
-    "n": 1473,
-    "hit10": 27.6,
-    "hit20": 9.6,
-    "avg_max": 8.28,
-    "win": 42.4,
-    "avg_hold": -0.01,
-    "rule_avg": -0.02,
-    "rule_win": 43.1
+    "n": 2869,
+    "hit10": 21.9,
+    "hit20": 7.5,
+    "avg_max": 7.03,
+    "win": 43.5,
+    "avg_hold": 0.07,
+    "rule_avg": -0.0,
+    "rule_win": 44.1
    }
   },
   {
    "label": "박스 돌파 + 점수 50 이상 · 지수 하락장 (20일선 아래)",
    "stats": {
-    "n": 696,
-    "hit10": 28.6,
-    "hit20": 11.5,
-    "avg_max": 9.21,
-    "win": 38.5,
-    "avg_hold": -0.66,
-    "rule_avg": -0.73,
-    "rule_win": 38.5
+    "n": 1443,
+    "hit10": 22.3,
+    "hit20": 8.5,
+    "avg_max": 7.49,
+    "win": 40.8,
+    "avg_hold": -0.38,
+    "rule_avg": -0.44,
+    "rule_win": 40.9
    }
   }
  ],
@@ -62,27 +62,27 @@
   {
    "label": "박스 돌파 + 점수 50 이상",
    "stats": {
-    "n": 3353,
-    "hit10": 22.9,
-    "hit20": 8.4,
-    "avg_max": 7.5,
-    "win": 42.7,
-    "avg_hold": -0.04,
-    "rule_avg": -0.18,
-    "rule_win": 42.9
+    "n": 4312,
+    "hit10": 22.1,
+    "hit20": 7.9,
+    "avg_max": 7.19,
+    "win": 42.6,
+    "avg_hold": -0.08,
+    "rule_avg": -0.15,
+    "rule_win": 43.0
    }
   },
   {
    "label": "박스 돌파 + 점수 65 이상",
    "stats": {
-    "n": 287,
-    "hit10": 18.8,
-    "hit20": 5.9,
-    "avg_max": 6.94,
-    "win": 40.8,
-    "avg_hold": -0.61,
-    "rule_avg": -0.35,
-    "rule_win": 42.5
+    "n": 468,
+    "hit10": 17.7,
+    "hit20": 5.6,
+    "avg_max": 6.27,
+    "win": 41.9,
+    "avg_hold": -0.52,
+    "rule_avg": -0.29,
+    "rule_win": 43.2
    }
   }
  ],
@@ -90,53 +90,53 @@
   {
    "label": "0~40점",
    "stats": {
-    "n": 10391,
-    "hit10": 25.6,
-    "hit20": 9.5,
-    "avg_max": 8.02,
-    "win": 44.1,
-    "avg_hold": -0.01,
-    "rule_avg": -0.22,
-    "rule_win": 42.5
+    "n": 8636,
+    "hit10": 26.7,
+    "hit20": 10.1,
+    "avg_max": 8.31,
+    "win": 43.7,
+    "avg_hold": -0.05,
+    "rule_avg": -0.25,
+    "rule_win": 42.0
    }
   },
   {
    "label": "40~55점",
    "stats": {
-    "n": 6262,
+    "n": 7387,
     "hit10": 24.2,
     "hit20": 8.6,
-    "avg_max": 7.68,
-    "win": 42.0,
-    "avg_hold": -0.22,
-    "rule_avg": -0.28,
-    "rule_win": 41.7
+    "avg_max": 7.63,
+    "win": 42.8,
+    "avg_hold": -0.12,
+    "rule_avg": -0.22,
+    "rule_win": 42.3
    }
   },
   {
    "label": "55~70점",
    "stats": {
-    "n": 1729,
-    "hit10": 23.4,
-    "hit20": 8.0,
-    "avg_max": 7.45,
-    "win": 43.8,
-    "avg_hold": 0.13,
-    "rule_avg": -0.09,
-    "rule_win": 43.4
+    "n": 2273,
+    "hit10": 21.0,
+    "hit20": 7.0,
+    "avg_max": 6.98,
+    "win": 44.3,
+    "avg_hold": 0.04,
+    "rule_avg": -0.16,
+    "rule_win": 43.6
    }
   },
   {
    "label": "70~100점",
    "stats": {
-    "n": 64,
-    "hit10": 14.1,
-    "hit20": 7.8,
-    "avg_max": 6.3,
-    "win": 40.6,
-    "avg_hold": -1.96,
-    "rule_avg": -0.16,
-    "rule_win": 46.9
+    "n": 150,
+    "hit10": 13.3,
+    "hit20": 4.7,
+    "avg_max": 5.32,
+    "win": 35.3,
+    "avg_hold": -1.26,
+    "rule_avg": -0.53,
+    "rule_win": 39.3
    }
   }
  ],
