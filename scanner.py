@@ -32,8 +32,9 @@ KST = timezone(timedelta(hours=9))
 HISTORY_YEARS = 5
 HISTORY_KEEP_DAYS = 180
 
-MIN_VALUE = {"kr": 5e8, "us": 1e6}      # 20일 평균 거래대금: 5억원 / 100만달러
-MIN_PRICE = {"kr": 1000, "us": 1.0}
+MIN_VALUE = {"kr": 5e8, "us": 5e5}      # 20일 평균 거래대금: 5억원 / 50만달러
+MIN_PRICE = {"kr": 1000, "us": 0.1}
+MAX_PRICE = {"kr": float("inf"), "us": 10.0}   # 미국은 $10 이하 소형주만 (사용자 요청)
 INDEX = {"KOSPI": "^KS11", "KOSDAQ": "^KQ11", "US": "^GSPC"}
 INDEX_NAME = {"KOSPI": "코스피", "KOSDAQ": "코스닥", "US": "S&P500"}
 MAX_BREAKOUT = 300                     # 저장할 돌파형 최대 종목 수 (점수 순)
@@ -189,8 +190,15 @@ def get_prices(tickers: list[str], metas: dict, market: str, sleep=1.0) -> dict[
 
 def get_index(market: str) -> dict[str, pd.Series]:
     names = ["KOSPI", "KOSDAQ"] if market == "kr" else ["US"]
-    raw = download_batch([INDEX[n] for n in names], f"{HISTORY_YEARS}y")
-    return {n: raw[INDEX[n]]["Close"] for n in names if INDEX[n] in raw}
+    out = {}
+    for n in names:                      # 지수별로 따로, 최대 3번 시도
+        for _ in range(3):
+            raw = download_batch([INDEX[n]], f"{HISTORY_YEARS}y")
+            if INDEX[n] in raw and len(raw[INDEX[n]]) > 100:
+                out[n] = raw[INDEX[n]]["Close"]
+                break
+            time.sleep(3)
+    return out
 
 
 # ============================================================ 성적표
@@ -235,7 +243,7 @@ def run(market: str, limit: int | None = None) -> None:
         if not e.get("done"):
             pending.setdefault(e["ticker"], []).append(e)
 
-    cands, bt_parts = [], []
+    cands, bt_parts, cross_parts = [], [], []
     base = {"n": 0, "hit10": 0, "hit20": 0, "max_sum": 0.0, "hold_sum": 0.0, "win": 0}
     ok = fail = 0
     last_date = None
@@ -251,20 +259,27 @@ def run(market: str, limit: int | None = None) -> None:
         last_date = max(last_date or f.index[-1], f.index[-1])
 
         c = S.pick(f, m, market, MIN_VALUE[market], MIN_PRICE[market])
-        if c:
+        if c and c["price"] <= MAX_PRICE[market]:
             cands.append(c)
         for e in pending.get(t, []):
             evaluate(e, f)
 
-        liquid = (f["value20"] >= MIN_VALUE[market]) & (f["close"] >= MIN_PRICE[market])
+        liquid = ((f["value20"] >= MIN_VALUE[market]) & (f["close"] >= MIN_PRICE[market])
+                  & (f["close"] <= MAX_PRICE[market]))
         valid = liquid & f["ma20"].notna() & (f["box63"].notna() if market == "us" else f["box60"].notna())
         rows = np.flatnonzero((valid & f["signal"]).to_numpy())
         if len(rows):
             sim = S.simulate(f, rows)
             if len(sim):
-                cols = ["score", "mkt_up", "box63", "box126", "box252"]
+                cols = ["score", "mkt_up", "box63", "box126", "box252", "close", "quiet_ratio", "accum_days"]
                 info = f.iloc[sim["i"].to_numpy()][cols].reset_index(drop=True)
                 bt_parts.append(pd.concat([sim.drop(columns="i"), info], axis=1))
+        if market == "us":           # 비교용: 횡보 조건 없이 5/20 돌파만
+            xr = np.flatnonzero((valid & f["cross"] & (f["chg"] < S.MAX_SIGNAL_JUMP)).to_numpy())
+            if len(xr):
+                xs = S.simulate(f, xr)
+                if len(xs):
+                    cross_parts.append(xs.drop(columns="i"))
         b = S.base_stats(f, valid)
         for k in base:
             base[k] += b[k]
@@ -273,13 +288,14 @@ def run(market: str, limit: int | None = None) -> None:
 
     rows = pd.concat(bt_parts, ignore_index=True) if bt_parts else pd.DataFrame(
         columns=["max_up", "hold", "rule", "score", "mkt_up", "box63", "box126", "box252"])
+    if cross_parts:
+        rows.attrs["all_cross"] = pd.concat(cross_parts, ignore_index=True)
     data_date = last_date.strftime("%Y-%m-%d") if last_date else None
 
     # 성적표: 오늘 돌파형 중 기본 조건을 통과한 종목 기록
     seen = {(e["ticker"], e["date"]) for e in history}
     for c in cands:
-        good = c["type"] == "돌파" and c["days_ago"] == 0 and (
-            c["score"] >= 50 if market == "kr" else (c.get("box63") or 999) <= 30)
+        good = c["type"] == "돌파" and c["days_ago"] == 0 and c["score"] >= 50
         if good and (c["ticker"], c["signal_date"]) not in seen:
             history.append({"date": c["signal_date"], "ticker": c["ticker"], "name": c["name"],
                             "score": c["score"], "close": c["price"], "stop": c["stop"], "done": False})
@@ -315,10 +331,7 @@ def notify(market: str, meta: dict, cands: list[dict]) -> None:
     token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
         return
-    if market == "kr":
-        good = [c for c in cands if c["score"] >= 50][:10]
-    else:
-        good = [c for c in cands if (c.get("box63") or 999) <= 30][:10]
+    good = [c for c in cands if c["score"] >= 50][:10]
     title = "🇰🇷 국내" if market == "kr" else "🇺🇸 미국"
     lines = [f"{title} 급등 후보 ({meta['data_date']} 기준)", meta["strategy"]]
     for name, r in meta.get("regime", {}).items():

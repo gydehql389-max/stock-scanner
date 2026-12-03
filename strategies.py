@@ -22,7 +22,8 @@ MAX_SIGNAL_JUMP = 15.0   # 신호일 상승률이 이 이상이면 '이미 급�
 TRIGGER_WINDOW = 3       # 최근 며칠 안의 신호를 후보로 볼지
 BOX_DAYS = {"3개월": 63, "6개월": 126, "12개월": 252}
 STRATEGY_NAME = {"kr": "복합 신호 (변동성 수축·박스 돌파·매집·상대강도)",
-                 "us": "장기 횡보 + 5일선↗20일선 돌파"}
+                 "us": "소형주($0.1~$10) · 조용한 횡보 + 매집 흔적 + 5일선↗20일선 돌파"}
+QUIET_MAX = 0.8          # 미국: 3개월 박스 폭이 그 종목 평소(2년 중앙값)의 80% 이하면 '조용한 횡보'
 
 
 # ============================================================ 공통 지표
@@ -71,6 +72,16 @@ def features(df: pd.DataFrame, index_close: pd.Series | None = None) -> pd.DataF
     f["obv40"] = (obv - obv.shift(40)) / (v.rolling(40).mean() * 40)
     f["px40"] = (c / c.shift(40) - 1) * 100
 
+    # 조용한 횡보: 3개월 박스 폭 ÷ 그 종목의 평소 3개월 박스 폭(최근 2년 중앙값)
+    f["quiet_ratio"] = f["box63"] / f["box63"].rolling(500, min_periods=200).median()
+    # 자금 흐름(CMF 20일): 종가가 고가 쪽에서 끝나며 거래가 실리면 +
+    rng = (h - l).replace(0, np.nan)
+    mfv = ((c - l) - (h - c)) / rng * v
+    f["cmf"] = mfv.rolling(20).sum() / v.rolling(20).sum()
+    # 매집봉: 신호 전 60일 동안 거래량 2배 이상 + 양봉 + 상승 마감한 날 수
+    acc = (v > 2 * avgv20) & (c > o) & (c.pct_change() > 0)
+    f["accum_days"] = acc.astype(float).shift(1).rolling(60).sum()
+
     # 상대강도·시장 국면
     if index_close is not None and len(index_close):
         idx = index_close.reindex(f.index).ffill()
@@ -105,15 +116,19 @@ def score_kr(f: pd.DataFrame) -> pd.Series:
 
 
 def score_us(f: pd.DataFrame) -> pd.Series:
+    """매집 45 · 조용한 횡보 20 · 돌파일 거래량 15 · 112/224/448일선 15 · 양봉 5"""
     s = pd.Series(0.0, index=f.index)
-    s += (25 * (40 - f["box63"]).clip(0, 30) / 30).fillna(0)                      # 3개월 박스 좁음 25
-    s += 10 * (f["box126"] <= 40) + 5 * (f["box252"] <= 50)                       # 더 긴 횡보 15
-    s += (20 * (f["vol_ratio"] - 1).clip(0, 2) / 2).fillna(0)                     # 거래량 20
-    s += 5 * f["bull"].fillna(0)                                                  # 양봉 5
-    s += (15 * (20 - f["lt_spread"]).clip(0, 15) / 15).fillna(0)                  # 장기선 밀집 15
-    for n in (112, 224, 448):                                                     # 장기선 위/직전 15
+    obv = (15 * (f["obv40"] / 0.3).clip(0, 1)).fillna(0)
+    s += np.where(f["px40"].abs() < 15, obv, obv * 0.5)                           # OBV 매집 15
+    s += (15 * (f["cmf"].shift(1) / 0.15).clip(0, 1)).fillna(0)                   # 자금 유입 15
+    s += (15 * (f["accum_days"] / 4).clip(0, 1)).fillna(0)                        # 매집봉 15
+    s += (20 * (1 - f["quiet_ratio"]).clip(0, 0.6) / 0.6).fillna(0)               # 조용한 횡보 20
+    s += (15 * (f["vol_ratio"] - 1).clip(0, 2) / 2).fillna(0)                     # 돌파일 거래량 15
+    s += (8 * (20 - f["lt_spread"]).clip(0, 15) / 15).fillna(0)                   # 장기선 밀집 8
+    for n in (112, 224, 448):                                                     # 장기선 위/직전 7
         p = f[f"pos{n}"]
-        s += np.where(p >= 0, 5, np.where(p >= -5, 3, 0)) * p.notna()
+        s += np.where(p >= 0, 7 / 3, np.where(p >= -5, 1.2, 0)) * p.notna()
+    s += 5 * f["bull"].fillna(0)                                                  # 양봉 5
     return s.round(1)
 
 
@@ -125,7 +140,7 @@ def prepare(f: pd.DataFrame, market: str) -> pd.DataFrame:
         f["stop"] = f["boxhi60"] * 0.95              # 박스 안으로 5% 되밀리면 실패한 돌파
         f["target"] = f["boxhi60"] + (f["boxhi60"] - f["boxlo60"])
     else:
-        f["signal"] = f["cross"]
+        f["signal"] = f["cross"] & (f["quiet_ratio"] <= QUIET_MAX)
         f["score"] = score_us(f)
         f["stop"] = f["ma20"] * 0.98                 # 20일선 2% 이탈
         f["target"] = f["boxhi63"] + (f["boxhi63"] - f["boxlo63"])
@@ -167,9 +182,14 @@ def reasons_us(r: dict) -> list[str]:
                    else f"{r['days_ago']}거래일 전 5일선이 20일선 상향 돌파")
     else:
         out.append(f"5일선이 20일선 바로 아래 ({r['to_trigger']:.1f}% 차이), 상승 중")
-    for label, n in BOX_DAYS.items():
-        if r.get(f"box{n}") is not None and r[f"box{n}"] <= 30:
-            out.append(f"{label} 박스권 횡보 (폭 {r[f'box{n}']:.0f}%)")
+    if r.get("obv40") is not None and r["obv40"] >= 0.15:
+        out.append("OBV 상승 — 주가는 제자리인데 거래량이 쌓임 (매집 흔적)")
+    if r.get("accum_days") and r["accum_days"] >= 2:
+        out.append(f"횡보 중 거래량 실린 양봉 {r['accum_days']:.0f}번 (매집봉)")
+    if r.get("cmf") is not None and r["cmf"] >= 0.1:
+        out.append(f"자금 유입 지표(CMF) +{r['cmf']:.2f}")
+    if r.get("quiet_ratio") is not None:
+        out.append(f"3개월 변동 폭이 평소의 {r['quiet_ratio'] * 100:.0f}% (조용한 횡보, 폭 {r.get('box63') or 0:.0f}%)")
     if r.get("vol_ratio") and r["vol_ratio"] >= 1.5:
         out.append(f"거래량 평소의 {r['vol_ratio']:.1f}배")
     if r.get("lt_spread") is not None and r["lt_spread"] <= 10:
@@ -177,9 +197,8 @@ def reasons_us(r: dict) -> list[str]:
     above = [str(n) for n in (112, 224, 448) if r.get(f"pos{n}") is not None and r[f"pos{n}"] >= 0]
     if above:
         out.append(f"주가가 {'·'.join(above)}일선 위")
-    near = [str(n) for n in (112, 224, 448) if r.get(f"pos{n}") is not None and -5 <= r[f"pos{n}"] < 0]
-    if near:
-        out.append(f"{'·'.join(near)}일선 돌파 직전 (5% 이내)")
+    if r.get("price") is not None and r["price"] < 1:
+        out.append("⚠️ 1달러 미만 — 상장폐지·급등락 위험 큼")
     return out
 
 
@@ -187,7 +206,7 @@ def _n(x, d=2):
     return None if x is None or pd.isna(x) else round(float(x), d)
 
 
-KEEP = ["box60", "box63", "box126", "box252", "vol_ratio", "lt_spread", "pos112", "pos224", "pos448",
+KEEP = ["quiet_ratio", "cmf", "accum_days", "box60", "box63", "box126", "box252", "vol_ratio", "lt_spread", "pos112", "pos224", "pos448",
         "squeeze", "near52", "spread3", "dry", "obv40", "rs60", "chg"]
 
 
@@ -213,9 +232,9 @@ def pick(f: pd.DataFrame, meta: dict, market: str, min_value: float, min_price: 
         else:
             gap = (last["ma20"] / last["ma5"] - 1) * 100
             ok = (not last["above"] and 0 <= gap <= 2 and last["ma5"] > f["ma5"].iloc[-2]
-                  and pd.notna(last["box63"]) and last["box63"] <= 40)
+                  and pd.notna(last["quiet_ratio"]) and last["quiet_ratio"] <= QUIET_MAX)
             to_trig = gap
-        if not ok:
+        if not ok or last["chg"] >= MAX_SIGNAL_JUMP:
             return None
         typ, sig_row, days_ago = "임박", last, 0
     else:
@@ -231,7 +250,7 @@ def pick(f: pd.DataFrame, meta: dict, market: str, min_value: float, min_price: 
          "boxhi": _n(sig_row["boxhi60" if market == "kr" else "boxhi63"]),
          "boxlo": _n(sig_row["boxlo60" if market == "kr" else "boxlo63"])}
     for k in KEEP:
-        r[k] = _n(sig_row[k], 3 if k in ("squeeze", "dry", "obv40") else 2)
+        r[k] = _n(sig_row[k], 3 if k in ("squeeze", "dry", "obv40", "quiet_ratio", "cmf") else 2)
     bonus = {0: 5, 1: 3, 2: 1}.get(days_ago, 0) if typ == "돌파" else 0
     r["score"] = round(float(sig_row["score"]) + bonus, 1)
     r["reasons"] = reasons_kr(r) if market == "kr" else reasons_us(r)
@@ -311,14 +330,19 @@ def summarize(rows: pd.DataFrame, base: dict, market: str) -> dict:
         main_label = "박스 돌파 + 점수 50 이상"
         core = rows
     else:
-        groups.append({"label": "5일선↗20일선 돌파만", "stats": stats(rows)})
-        for label, n in BOX_DAYS.items():
-            for w in (20, 30, 40):
-                groups.append({"label": f"돌파 + {label} 횡보 (폭 ≤{w}%)", "period": label, "width": w,
-                               "stats": stats(rows[rows[f"box{n}"] <= w])})
-        main = rows[rows["box63"] <= 30]
-        main_label = "돌파 + 3개월 횡보 (폭 ≤30%)"
-        core = main
+        allx = rows.attrs.get("all_cross")
+        if allx is not None:
+            groups.append({"label": "5일선↗20일선 돌파만 (횡보 조건 없이)", "stats": stats(allx)})
+        groups.append({"label": "돌파 + 조용한 횡보", "stats": stats(rows)})
+        groups.append({"label": "돌파 + 조용한 횡보 + 매집 점수 50 이상", "stats": stats(rows[rows["score"] >= 50])})
+        groups.append({"label": "돌파 + 조용한 횡보 + 매집 점수 65 이상", "stats": stats(rows[rows["score"] >= 65])})
+        if "close" in rows:
+            for lo, hi, lb in ((0, 1, "$1 미만"), (1, 5, "$1~5"), (5, 10.01, "$5~10")):
+                groups.append({"label": f"돌파 + 조용한 횡보 · 주가 {lb}",
+                               "stats": stats(rows[(rows["close"] >= lo) & (rows["close"] < hi)])})
+        main = rows[rows["score"] >= 50]
+        main_label = "돌파 + 조용한 횡보 + 매집 점수 50 이상"
+        core = rows
     buckets = [{"label": f"{lo}~{min(hi, 100)}점", "stats": stats(core[(core["score"] >= lo) & (core["score"] < hi)])}
                for lo, hi in ((0, 40), (40, 55), (55, 70), (70, 101))]
     regime = [{"label": f"{main_label} · 지수 상승장 (20일선 위)", "stats": stats(main[main["mkt_up"] == 1])},

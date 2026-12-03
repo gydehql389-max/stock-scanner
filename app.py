@@ -166,8 +166,9 @@ with tab_scan:
                                         help="돌파: 최근 3거래일 안에 신호 발생 / 임박: 신호 직전") or "돌파"
             if MK == "us":
                 period = st.radio("횡보 기간 (돌파 이전)", list(BOX_N), horizontal=True)
-                width = st.slider("박스 폭 최대(%) — 기간 중 최고가÷최저가", 10, 80, 30, 5)
-                min_score = st.slider("최소 점수", 0, 100, 0, 5)
+                width = st.slider("박스 폭 최대(%) — 기간 중 최고가÷최저가 (100이면 제한 없음)", 10, 100, 100, 5,
+                                  help="스캐너가 이미 '평소보다 조용한 횡보'인 종목만 골라요. 더 좁히고 싶을 때만 줄이세요.")
+                min_score = st.slider("최소 점수 (매집 중심)", 0, 100, 50, 5)
             else:
                 period, width = "3개월", None
                 min_score = st.slider("최소 점수", 0, 100, 50, 5,
@@ -179,8 +180,8 @@ with tab_scan:
                  if (kind == "전체" or c["type"] == kind)
                  and c["score"] >= min_score and (c.get("vol_ratio") or 0) >= min_vol
                  and (fresh == "최근 3일" or c["days_ago"] == 0)
-                 and (width is None or (c.get(f"box{n}") is not None and c[f"box{n}"] <= width))]
-        cond = f"{period} 횡보(폭 ≤{width}%) · " if MK == "us" else ""
+                 and (width is None or width >= 100 or (c.get(f"box{n}") is not None and c[f"box{n}"] <= width))]
+        cond = (f"$0.1~$10 · 조용한 횡보{'' if width >= 100 else f'(폭 ≤{width}%)'} · " if MK == "us" else "")
         st.caption(f"{SCAN['data_date']} 종가 기준 · {SCAN['scanned']:,}종목 스캔 · {cond}"
                    f"점수 ≥{min_score} → **{len(cands)}종목**")
         if not cands:
