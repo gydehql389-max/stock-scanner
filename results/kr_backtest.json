@@ -1,36 +1,36 @@
 {
  "market": "kr",
  "strategy": "복합 신호 (변동성 수축·박스 돌파·매집·상대강도)",
- "updated": "2026-12-03 16:26",
+ "updated": "2026-12-03 16:41",
  "data_date": "2026-12-03",
  "scanned": 2535,
  "failed": 35,
- "seconds": 314,
+ "seconds": 287,
  "regime": [
   {
    "label": "박스 돌파 + 점수 50 이상 · 지수 상승장 (20일선 위)",
    "stats": {
-    "n": 2882,
-    "hit10": 21.8,
+    "n": 2869,
+    "hit10": 21.9,
     "hit20": 7.5,
-    "avg_max": 7.0,
-    "win": 43.7,
-    "avg_hold": 0.05,
-    "rule_avg": -0.02,
-    "rule_win": 44.2
+    "avg_max": 7.03,
+    "win": 43.5,
+    "avg_hold": 0.07,
+    "rule_avg": -0.0,
+    "rule_win": 44.1
    }
   },
   {
    "label": "박스 돌파 + 점수 50 이상 · 지수 하락장 (20일선 아래)",
    "stats": {
-    "n": 1446,
+    "n": 1443,
     "hit10": 22.3,
     "hit20": 8.5,
     "avg_max": 7.49,
-    "win": 41.1,
-    "avg_hold": -0.37,
-    "rule_avg": -0.43,
-    "rule_win": 41.1
+    "win": 40.8,
+    "avg_hold": -0.38,
+    "rule_avg": -0.44,
+    "rule_win": 40.9
    }
   }
  ],
@@ -38,51 +38,51 @@
   {
    "label": "아무 날이나 매수 (비교 기준)",
    "stats": {
-    "n": 1540661,
+    "n": 1540660,
     "hit10": 20.0,
     "hit20": 6.6,
-    "avg_max": Infinity,
-    "win": 44.1,
-    "avg_hold": Infinity
+    "avg_max": 6.83,
+    "win": 44.0,
+    "avg_hold": -0.19
    }
   },
   {
    "label": "60일 박스 돌파만",
    "stats": {
-    "n": 18562,
+    "n": 18446,
     "hit10": 24.9,
-    "hit20": 9.0,
-    "avg_max": 7.83,
-    "win": 43.5,
-    "avg_hold": -0.07,
+    "hit20": 9.1,
+    "avg_max": 7.85,
+    "win": 43.3,
+    "avg_hold": -0.08,
     "rule_avg": -0.23,
-    "rule_win": 42.4
+    "rule_win": 42.3
    }
   },
   {
    "label": "박스 돌파 + 점수 50 이상",
    "stats": {
-    "n": 4328,
-    "hit10": 22.0,
-    "hit20": 7.8,
-    "avg_max": 7.16,
-    "win": 42.8,
-    "avg_hold": -0.09,
-    "rule_avg": -0.16,
-    "rule_win": 43.1
+    "n": 4312,
+    "hit10": 22.1,
+    "hit20": 7.9,
+    "avg_max": 7.19,
+    "win": 42.6,
+    "avg_hold": -0.08,
+    "rule_avg": -0.15,
+    "rule_win": 43.0
    }
   },
   {
    "label": "박스 돌파 + 점수 65 이상",
    "stats": {
-    "n": 469,
-    "hit10": 17.5,
-    "hit20": 5.5,
-    "avg_max": 6.25,
-    "win": 42.0,
-    "avg_hold": -0.54,
-    "rule_avg": -0.32,
-    "rule_win": 43.3
+    "n": 468,
+    "hit10": 17.7,
+    "hit20": 5.6,
+    "avg_max": 6.27,
+    "win": 41.9,
+    "avg_hold": -0.52,
+    "rule_avg": -0.29,
+    "rule_win": 43.2
    }
   }
  ],
@@ -90,53 +90,53 @@
   {
    "label": "0~40점",
    "stats": {
-    "n": 8706,
-    "hit10": 26.6,
-    "hit20": 10.0,
-    "avg_max": 8.28,
-    "win": 43.8,
+    "n": 8636,
+    "hit10": 26.7,
+    "hit20": 10.1,
+    "avg_max": 8.31,
+    "win": 43.7,
     "avg_hold": -0.05,
-    "rule_avg": -0.26,
-    "rule_win": 42.1
+    "rule_avg": -0.25,
+    "rule_win": 42.0
    }
   },
   {
    "label": "40~55점",
    "stats": {
-    "n": 7426,
+    "n": 7387,
     "hit10": 24.2,
     "hit20": 8.6,
     "avg_max": 7.63,
-    "win": 43.0,
+    "win": 42.8,
     "avg_hold": -0.12,
-    "rule_avg": -0.21,
-    "rule_win": 42.4
+    "rule_avg": -0.22,
+    "rule_win": 42.3
    }
   },
   {
    "label": "55~70점",
    "stats": {
-    "n": 2283,
+    "n": 2273,
     "hit10": 21.0,
-    "hit20": 7.1,
-    "avg_max": 6.96,
-    "win": 44.5,
+    "hit20": 7.0,
+    "avg_max": 6.98,
+    "win": 44.3,
     "avg_hold": 0.04,
-    "rule_avg": -0.17,
-    "rule_win": 43.8
+    "rule_avg": -0.16,
+    "rule_win": 43.6
    }
   },
   {
    "label": "70~100점",
    "stats": {
-    "n": 147,
-    "hit10": 12.9,
-    "hit20": 4.8,
-    "avg_max": 5.33,
-    "win": 35.4,
-    "avg_hold": -1.31,
-    "rule_avg": -0.59,
-    "rule_win": 39.5
+    "n": 150,
+    "hit10": 13.3,
+    "hit20": 4.7,
+    "avg_max": 5.32,
+    "win": 35.3,
+    "avg_hold": -1.26,
+    "rule_avg": -0.53,
+    "rule_win": 39.3
    }
   }
  ],
