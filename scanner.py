@@ -36,7 +36,8 @@ MIN_VALUE = {"kr": 5e8, "us": 1e6}      # 20일 평균 거래대금: 5억원 / 1
 MIN_PRICE = {"kr": 1000, "us": 1.0}
 INDEX = {"KOSPI": "^KS11", "KOSDAQ": "^KQ11", "US": "^GSPC"}
 INDEX_NAME = {"KOSPI": "코스피", "KOSDAQ": "코스닥", "US": "S&P500"}
-WATCH_MAX = 400                        # 실시간 감시 목록 최대 종목 수
+MAX_BREAKOUT = 300                     # 저장할 돌파형 최대 종목 수 (점수 순)
+MAX_NEAR = 200                         # 저장할 임박형 최대 종목 수 (점수 순)
 EXCH_MAP = {"Q": "NAS", "N": "NYS", "A": "AMS", "P": "AMS", "Z": "NYS", "V": "NAS"}
 
 
@@ -58,7 +59,9 @@ def universe_us() -> pd.DataFrame:
     txt = requests.get("https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqtraded.txt", timeout=60).text
     df = pd.read_csv(io.StringIO(txt), sep="|", dtype=str)
     df = df[(df["ETF"] == "N") & (df["Test Issue"] == "N") & df["Financial Status"].fillna("N").eq("N")]
-    bad = "Warrant|Unit|Right|Preferred|Depositary Shares|Notes|Debenture"
+    # 워런트·우선주 등 + 폐쇄형 펀드·신탁·스팩(주가가 거의 안 움직여 횡보 조건에 대량으로 걸림) 제외
+    bad = ("Warrant|Unit|Right|Preferred|Depositary Shares|Notes|Debenture"
+           r"|\bFund\b|Trust\b|Income|Municipal|Acquisition|\bSPAC\b|Blank Check")
     name = df["Security Name"].astype(str)
     keep = ~name.str.contains(bad, case=False) & df["Symbol"].astype(str).str.fullmatch(r"[A-Z]{1,5}(\.[A-Z])?")
     df, name = df[keep], name[keep]
@@ -290,10 +293,9 @@ def run(market: str, limit: int | None = None) -> None:
                                      "chg": round(float((s.iloc[-1] / s.iloc[-2] - 1) * 100), 2),
                                      "above20": bool(s.iloc[-1] > s.iloc[-20:].mean())}
 
-    cands.sort(key=lambda r: (r["type"] != "돌파", -r["score"]))
-    breakout = [c for c in cands if c["type"] == "돌파"]
-    near = sorted([c for c in cands if c["type"] == "임박"], key=lambda r: -r["score"])
-    cands = breakout + near[:max(0, WATCH_MAX - len(breakout))]
+    breakout = sorted([c for c in cands if c["type"] == "돌파"], key=lambda r: -r["score"])[:MAX_BREAKOUT]
+    near = sorted([c for c in cands if c["type"] == "임박"], key=lambda r: -r["score"])[:MAX_NEAR]
+    cands = breakout + near
 
     RESULTS.mkdir(exist_ok=True)
     meta = {"market": market, "strategy": S.STRATEGY_NAME[market],
