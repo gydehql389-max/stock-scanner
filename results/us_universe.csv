@@ -618,7 +618,7 @@ BMRA,,"Biomerica, Inc.",US,NAS
 BMRC,,Bank of Marin Bancorp,US,NAS
 BMRN,,BioMarin Pharmaceutical Inc.,US,NAS
 BMY,,Bristol-Myers Squibb Company,US,NYS
-BN,,Brookfield Corporation Class A Limited V,US,NYS
+BN,,Brookfield Corporation Ltd. Class A Limi,US,NYS
 BNAI,,Brand Engagement Network Inc.,US,NAS
 BNC,,BNB Standard Corporation,US,NAS
 BNED,,"Barnes & Noble Education, Inc",US,NYS
@@ -626,7 +626,6 @@ BNGO,,"Bionano Genomics, Inc.",US,NAS
 BNKK,,"Bonk, Inc.",US,NAS
 BNL,,"Broadstone Net Lease, Inc.",US,NYS
 BNS,,Bank Nova Scotia Halifax Pfd 3,US,NYS
-BNT,,Brookfield Wealth Solutions Ltd. Class A,US,NYS
 BNTC,,Benitec Biopharma Inc.,US,NAS
 BNY,,The Bank of New York Mellon Corporation,US,NYS
 BOBS,,"Bob's Discount Furniture, Inc.",US,NYS
@@ -832,7 +831,6 @@ CECO,,CECO Environmental Corp.,US,NAS
 CEG,,Constellation Energy Corporation,US,NAS
 CELC,,Celcuity Inc.,US,NAS
 CELH,,"Celsius Holdings, Inc.",US,NAS
-CELU,,Celularity Inc.,US,NAS
 CENN,,Cenntro Inc.,US,NAS
 CENT,,Central Garden & Pet Company,US,NAS
 CENTA,,Central Garden & Pet Company,US,NAS
@@ -1370,6 +1368,7 @@ ELMD,,"Electromed, Inc.",US,AMS
 ELMT,,The Elmet Group Co.,US,NAS
 ELOX,,"Eloxx Pharmaceuticals, Inc.",US,NAS
 ELPW,,Elong Power Holding Limited - Class A,US,NAS
+ELRY,,"Elroy Air, Inc.",US,NAS
 ELS,,"Equity Lifestyle Properties, Inc.",US,NYS
 ELTK,,Eltek Ltd. -,US,NAS
 ELTX,,"Elicio Therapeutics, Inc.",US,NAS
@@ -2155,12 +2154,10 @@ IPGP,,IPG Photonics Corporation,US,NAS
 IPI,,"Intrepid Potash, Inc",US,NYS
 IPM,,Intelligent Protection Management Corp.,US,NAS
 IPSC,,"Century Therapeutics, Inc.",US,NAS
-IPST,,"IP Strategy Holdings, Inc.",US,NAS
 IPVV,,"InterPrivate Investment Partners V, Inc.",US,NAS
 IPW,,iPower Inc.,US,NAS
 IPWR,,Ideal Power Inc.,US,NAS
 IPX,,IperionX Limited - American Depositary S,US,NAS
-IQST,,iQSTEL Inc.,US,NAS
 IQV,,"IQVIA Holdings, Inc.",US,NYS
 IR,,Ingersoll Rand Inc.,US,NYS
 IRD,,"Opus Genetics, Inc.",US,NAS
@@ -2455,6 +2452,7 @@ LNZA,,"LanzaTech Global, Inc.",US,NAS
 LOAN,,"Manhattan Bridge Capital, Inc",US,NAS
 LOAR,,Loar Holdings Inc.,US,NYS
 LOB,,"Live Oak Bancshares, Inc.",US,NYS
+LOBO,,LOBO TECHNOLOGIES LTD. - Class A,US,NAS
 LOCL,,Local Bounti Corporation,US,NYS
 LOCO,,"El Pollo Loco Holdings, Inc.",US,NAS
 LODE,,Comstock Inc.,US,AMS
@@ -2621,7 +2619,6 @@ MGNX,,"MacroGenics, Inc.",US,NAS
 MGRC,,McGrath RentCorp,US,NAS
 MGRT,,Mega Fortune Company Limited -,US,NAS
 MGTX,,MeiraGTx Holdings plc -,US,NAS
-MGX,,"Metagenomi Therapeutics, Inc.",US,NAS
 MGY,,Magnolia Oil & Gas Corporation Class A,US,NYS
 MGYR,,"Magyar Bancorp, Inc.",US,NAS
 MH,,"McGraw Hill, Inc.",US,NYS
@@ -2838,6 +2835,7 @@ NFE,,New Fortress Energy Inc.,US,NAS
 NFG,,National Fuel Gas Company,US,NYS
 NFGC,,New Found Gold Corp Common Shares,US,AMS
 NFLX,,"Netflix, Inc.",US,NAS
+NG,,NovaGold Corp Voting,US,NYS
 NGEN,,NervGen Pharma Corp. - Common stock,US,NAS
 NGNE,,Neurogene Inc.,US,NAS
 NGS,,"Natural Gas Services Group, Inc.",US,NYS
@@ -2884,7 +2882,6 @@ NOEM,,CO2 Energy Transition Corp.,US,NAS
 NOG,,"Northern Oil and Gas, Inc.",US,NYS
 NOMA,,NOMADAR Corp.,US,NAS
 NOMD,,Nomad Foods Limited,US,NYS
-NORD,,Nordicus Partners Corporation,US,NAS
 NOV,,NOV Inc.,US,NYS
 NOVT,,Novanta Inc. - Common Shares,US,NAS
 NOW,,"ServiceNow, Inc.",US,NYS
@@ -2945,7 +2942,7 @@ NVCR,,NovoCure Limited -,US,NAS
 NVCT,,"Nuvectis Pharma, Inc.",US,NAS
 NVDA,,NVIDIA Corporation,US,NAS
 NVEC,,NVE Corporation,US,NAS
-NVGS,,Navigator Holdings Ltd.,US,NYS
+NVGS,,Navigator Gas plc,US,NYS
 NVMI,,Nova Ltd. -,US,NAS
 NVNO,,enVVeno Medical Corporation,US,NAS
 NVO,,Novo Nordisk A/S,US,NYS
@@ -3156,6 +3153,7 @@ PBI,,Pitney Bowes Inc.,US,NYS
 PBLS,,"Parabilis Medicines, Inc.",US,NAS
 PBM,,Psyence Biomedical Ltd. - Common Shares,US,NAS
 PBR,,Petroleo Brasileiro S.A. Petrobras ADS,US,NYS
+PBT,,"PBT Land and Minerals, Inc. Class A",US,NYS
 PBYI,,Puma Biotechnology Inc,US,NAS
 PCAR,,PACCAR Inc.,US,NAS
 PCB,,PCB Bancorp,US,NAS
@@ -3342,7 +3340,6 @@ PTGX,,"Protagonist Therapeutics, Inc.",US,NAS
 PTHS,,Pelthos Therapeutics Inc.,US,AMS
 PTIV,,Pineapple Financial Inc.,US,AMS
 PTLO,,Portillo's Inc.,US,NAS
-PTN,,"Palatin Technologies, Inc.",US,NAS
 PTON,,"Peloton Interactive, Inc.",US,NAS
 PTRN,,Pattern Group Inc. - Series A,US,NAS
 PUBM,,"PubMatic, Inc.",US,NAS
@@ -3503,7 +3500,6 @@ RLMD,,"Relmada Therapeutics, Inc.",US,NAS
 RM,,Regional Management Corp.,US,NYS
 RMBI,,"Richmond Mutual Bancorporation, Inc.",US,NAS
 RMBS,,"Rambus, Inc.",US,NAS
-RMCF,,"Rocky Mountain Chocolate Factory, Inc.",US,NAS
 RMCO,,Royalty Management Holding Corporation,US,NAS
 RMD,,ResMed Inc.,US,NYS
 RMIX,,"Suncrete, Inc.",US,NAS
@@ -3739,7 +3735,6 @@ SLBT,,SL Science Holding Limited -,US,NAS
 SLDB,,Solid Biosciences Inc.,US,NAS
 SLDE,,"Slide Insurance Holdings, Inc.",US,NAS
 SLDP,,"Solid Power, Inc.",US,NAS
-SLE,,"Super League Enterprise, Inc.",US,NAS
 SLF,,Sun Life Financial Inc.,US,NYS
 SLG,,SL Green Realty Corp,US,NYS
 SLGL,,Sol-Gel Technologies Ltd. -,US,NAS
@@ -3912,6 +3907,7 @@ SUIG,,Sui Group Holdings Limited,US,NAS
 SUJA,,"Suja Life, Inc.",US,NAS
 SUNB,,"Sunbelt Rentals Holdings, Inc.",US,NYS
 SUNE,,"SUNation Energy, Inc.",US,NAS
+SUPA,,"Superplanet, Inc.",US,NAS
 SUPN,,"Supernus, Inc.",US,NAS
 SUPX,,SuperX AI Technology Limited -,US,NAS
 SVA,,"Sinovac Biotech, Ltd. -",US,NAS
@@ -3984,7 +3980,6 @@ TDW,,Tidewater Inc.,US,NYS
 TDY,,Teledyne Technologies Incorporated,US,NYS
 TE,,T1 Energy Inc.,US,NYS
 TEAM,,Atlassian Corporation,US,NAS
-TECH,,Bio-Techne Corp,US,NAS
 TECK,,Teck Resources Ltd,US,NYS
 TECX,,"Tectonic Therapeutic, Inc.",US,NAS
 TEL,,TE Connectivity plc,US,NYS
@@ -4253,6 +4248,7 @@ UZX,,Linkage Global Inc - Class A,US,NAS
 V,,Visa Inc.,US,NYS
 VABK,,Virginia National Bankshares Corporation,US,NAS
 VAC,,Marriott Vacations Worldwide Corporation,US,NYS
+VAI,,Valor Energy Incorporated,US,NAS
 VALU,,"Value Line, Inc.",US,NAS
 VANI,,"Vivani Medical, Inc.",US,NAS
 VATE,,INNOVATE Corp.,US,NYS

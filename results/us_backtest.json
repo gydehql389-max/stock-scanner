@@ -1,36 +1,36 @@
 {
  "market": "us",
- "strategy": "장기 횡보 + 5일선↗20일선 돌파",
- "updated": "2026-12-03 17:08",
+ "strategy": "소형주($0.1~$10) · 조용한 횡보 + 매집 흔적 + 5일선↗20일선 돌파",
+ "updated": "2026-12-03 17:41",
  "data_date": "2026-12-02",
- "scanned": 4524,
- "failed": 67,
- "seconds": 604,
+ "scanned": 4518,
+ "failed": 69,
+ "seconds": 370,
  "regime": [
   {
-   "label": "돌파 + 3개월 횡보 (폭 ≤30%) · 지수 상승장 (20일선 위)",
+   "label": "돌파 + 조용한 횡보 + 매집 점수 50 이상 · 지수 상승장 (20일선 위)",
    "stats": {
-    "n": 31881,
-    "hit10": 3.1,
-    "hit20": 0.3,
-    "avg_max": 3.11,
-    "win": 51.5,
-    "avg_hold": 0.15,
-    "rule_avg": 0.11,
-    "rule_win": 46.6
+    "n": 799,
+    "hit10": 22.5,
+    "hit20": 9.9,
+    "avg_max": 8.12,
+    "win": 46.2,
+    "avg_hold": 0.45,
+    "rule_avg": 0.18,
+    "rule_win": 43.3
    }
   },
   {
-   "label": "돌파 + 3개월 횡보 (폭 ≤30%) · 지수 하락장 (20일선 아래)",
+   "label": "돌파 + 조용한 횡보 + 매집 점수 50 이상 · 지수 하락장 (20일선 아래)",
    "stats": {
-    "n": 11960,
-    "hit10": 3.7,
-    "hit20": 0.4,
-    "avg_max": 3.32,
-    "win": 51.2,
-    "avg_hold": -0.06,
-    "rule_avg": -0.03,
-    "rule_win": 42.9
+    "n": 305,
+    "hit10": 24.3,
+    "hit20": 6.6,
+    "avg_max": 7.59,
+    "win": 41.6,
+    "avg_hold": -1.11,
+    "rule_avg": -0.59,
+    "rule_win": 40.7
    }
   }
  ],
@@ -38,160 +38,103 @@
   {
    "label": "아무 날이나 매수 (비교 기준)",
    "stats": {
-    "n": 3415378,
-    "hit10": 13.5,
-    "hit20": 3.6,
-    "avg_max": 5.67,
-    "win": 49.9,
-    "avg_hold": 0.09
+    "n": 832276,
+    "hit10": 26.6,
+    "hit20": 9.1,
+    "avg_max": 9.28,
+    "win": 47.3,
+    "avg_hold": 0.58
    }
   },
   {
-   "label": "5일선↗20일선 돌파만",
+   "label": "5일선↗20일선 돌파만 (횡보 조건 없이)",
    "stats": {
-    "n": 102734,
-    "hit10": 12.1,
-    "hit20": 3.0,
-    "avg_max": 5.17,
-    "win": 49.8,
-    "avg_hold": 0.0,
+    "n": 23740,
+    "hit10": 25.2,
+    "hit20": 8.2,
+    "avg_max": 8.19,
+    "win": 46.8,
+    "avg_hold": 0.22,
+    "rule_avg": -0.01,
+    "rule_win": 38.4
+   }
+  },
+  {
+   "label": "돌파 + 조용한 횡보",
+   "stats": {
+    "n": 6993,
+    "hit10": 22.3,
+    "hit20": 7.2,
+    "avg_max": 7.57,
+    "win": 46.7,
+    "avg_hold": 0.25,
     "rule_avg": 0.01,
-    "rule_win": 42.3
+    "rule_win": 39.1
    }
   },
   {
-   "label": "돌파 + 3개월 횡보 (폭 ≤20%)",
-   "period": "3개월",
-   "width": 20,
+   "label": "돌파 + 조용한 횡보 + 매집 점수 50 이상",
    "stats": {
-    "n": 20074,
-    "hit10": 1.7,
-    "hit20": 0.1,
-    "avg_max": 2.72,
-    "win": 51.5,
-    "avg_hold": 0.08,
-    "rule_avg": 0.07,
-    "rule_win": 47.0
+    "n": 1104,
+    "hit10": 23.0,
+    "hit20": 9.0,
+    "avg_max": 7.98,
+    "win": 44.9,
+    "avg_hold": 0.02,
+    "rule_avg": -0.03,
+    "rule_win": 42.6
    }
   },
   {
-   "label": "돌파 + 3개월 횡보 (폭 ≤30%)",
-   "period": "3개월",
-   "width": 30,
+   "label": "돌파 + 조용한 횡보 + 매집 점수 65 이상",
    "stats": {
-    "n": 43841,
-    "hit10": 3.2,
-    "hit20": 0.3,
-    "avg_max": 3.17,
-    "win": 51.4,
-    "avg_hold": 0.09,
-    "rule_avg": 0.07,
-    "rule_win": 45.6
+    "n": 221,
+    "hit10": 22.6,
+    "hit20": 11.3,
+    "avg_max": 8.29,
+    "win": 45.2,
+    "avg_hold": -0.13,
+    "rule_avg": -0.06,
+    "rule_win": 44.8
    }
   },
   {
-   "label": "돌파 + 3개월 횡보 (폭 ≤40%)",
-   "period": "3개월",
-   "width": 40,
+   "label": "돌파 + 조용한 횡보 · 주가 $1 미만",
    "stats": {
-    "n": 60732,
-    "hit10": 4.6,
-    "hit20": 0.6,
-    "avg_max": 3.51,
-    "win": 51.3,
-    "avg_hold": 0.09,
-    "rule_avg": 0.06,
-    "rule_win": 44.7
+    "n": 101,
+    "hit10": 38.6,
+    "hit20": 19.8,
+    "avg_max": 15.43,
+    "win": 47.5,
+    "avg_hold": 2.38,
+    "rule_avg": -0.01,
+    "rule_win": 37.6
    }
   },
   {
-   "label": "돌파 + 6개월 횡보 (폭 ≤20%)",
-   "period": "6개월",
-   "width": 20,
+   "label": "돌파 + 조용한 횡보 · 주가 $1~5",
    "stats": {
-    "n": 4622,
-    "hit10": 0.8,
-    "hit20": 0.1,
-    "avg_max": 2.43,
-    "win": 53.0,
-    "avg_hold": 0.18,
-    "rule_avg": 0.14,
-    "rule_win": 49.9
-   }
-  },
-  {
-   "label": "돌파 + 6개월 횡보 (폭 ≤30%)",
-   "period": "6개월",
-   "width": 30,
-   "stats": {
-    "n": 18516,
-    "hit10": 1.7,
-    "hit20": 0.1,
-    "avg_max": 2.77,
-    "win": 52.6,
-    "avg_hold": 0.19,
+    "n": 3084,
+    "hit10": 27.5,
+    "hit20": 9.6,
+    "avg_max": 8.66,
+    "win": 45.5,
+    "avg_hold": 0.29,
     "rule_avg": 0.15,
-    "rule_win": 48.1
+    "rule_win": 39.2
    }
   },
   {
-   "label": "돌파 + 6개월 횡보 (폭 ≤40%)",
-   "period": "6개월",
-   "width": 40,
+   "label": "돌파 + 조용한 횡보 · 주가 $5~10",
    "stats": {
-    "n": 33391,
-    "hit10": 2.5,
-    "hit20": 0.2,
-    "avg_max": 3.02,
-    "win": 52.2,
-    "avg_hold": 0.17,
-    "rule_avg": 0.13,
-    "rule_win": 46.8
-   }
-  },
-  {
-   "label": "돌파 + 12개월 횡보 (폭 ≤20%)",
-   "period": "12개월",
-   "width": 20,
-   "stats": {
-    "n": 406,
-    "hit10": 1.2,
-    "hit20": 1.0,
-    "avg_max": 2.97,
-    "win": 50.7,
-    "avg_hold": 0.78,
-    "rule_avg": 0.12,
-    "rule_win": 48.0
-   }
-  },
-  {
-   "label": "돌파 + 12개월 횡보 (폭 ≤30%)",
-   "period": "12개월",
-   "width": 30,
-   "stats": {
-    "n": 4103,
-    "hit10": 1.0,
-    "hit20": 0.2,
-    "avg_max": 2.4,
-    "win": 50.4,
-    "avg_hold": 0.11,
-    "rule_avg": 0.06,
-    "rule_win": 47.5
-   }
-  },
-  {
-   "label": "돌파 + 12개월 횡보 (폭 ≤40%)",
-   "period": "12개월",
-   "width": 40,
-   "stats": {
-    "n": 11771,
-    "hit10": 1.4,
-    "hit20": 0.1,
-    "avg_max": 2.56,
-    "win": 51.3,
-    "avg_hold": 0.09,
-    "rule_avg": 0.06,
-    "rule_win": 47.4
+    "n": 3808,
+    "hit10": 17.7,
+    "hit20": 5.0,
+    "avg_max": 6.49,
+    "win": 47.6,
+    "avg_hold": 0.16,
+    "rule_avg": -0.09,
+    "rule_win": 39.0
    }
   }
  ],
@@ -199,53 +142,53 @@
   {
    "label": "0~40점",
    "stats": {
-    "n": 11991,
-    "hit10": 5.2,
-    "hit20": 0.5,
-    "avg_max": 3.71,
-    "win": 50.6,
-    "avg_hold": -0.02,
-    "rule_avg": -0.02,
-    "rule_win": 41.7
+    "n": 4419,
+    "hit10": 22.7,
+    "hit20": 6.5,
+    "avg_max": 7.5,
+    "win": 47.5,
+    "avg_hold": 0.36,
+    "rule_avg": 0.07,
+    "rule_win": 37.6
    }
   },
   {
    "label": "40~55점",
    "stats": {
-    "n": 15061,
-    "hit10": 3.1,
-    "hit20": 0.3,
-    "avg_max": 3.21,
-    "win": 52.0,
-    "avg_hold": 0.16,
-    "rule_avg": 0.11,
-    "rule_win": 45.8
+    "n": 1920,
+    "hit10": 21.1,
+    "hit20": 7.8,
+    "avg_max": 7.57,
+    "win": 45.4,
+    "avg_hold": 0.07,
+    "rule_avg": -0.09,
+    "rule_win": 41.0
    }
   },
   {
    "label": "55~70점",
    "stats": {
-    "n": 13846,
-    "hit10": 1.9,
-    "hit20": 0.2,
-    "avg_max": 2.76,
-    "win": 51.8,
-    "avg_hold": 0.13,
-    "rule_avg": 0.1,
-    "rule_win": 48.1
+    "n": 549,
+    "hit10": 22.4,
+    "hit20": 9.3,
+    "avg_max": 7.71,
+    "win": 44.6,
+    "avg_hold": -0.19,
+    "rule_avg": -0.18,
+    "rule_win": 42.6
    }
   },
   {
    "label": "70~100점",
    "stats": {
-    "n": 2943,
-    "hit10": 2.1,
-    "hit20": 0.3,
-    "avg_max": 2.67,
-    "win": 50.6,
-    "avg_hold": 0.05,
-    "rule_avg": 0.1,
-    "rule_win": 48.8
+    "n": 105,
+    "hit10": 28.6,
+    "hit20": 14.3,
+    "avg_max": 9.94,
+    "win": 50.5,
+    "avg_hold": 1.2,
+    "rule_avg": 0.47,
+    "rule_win": 48.6
    }
   }
  ],

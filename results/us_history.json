@@ -1132,5 +1132,14 @@
   "close": 191.25,
   "stop": 180.15,
   "done": false
+ },
+ {
+  "date": "2026-12-02",
+  "ticker": "WKHS",
+  "name": "Workhorse Group, Inc.",
+  "score": 64.2,
+  "close": 3.35,
+  "stop": 2.6,
+  "done": false
  }
 ]
