@@ -27,6 +27,8 @@ STRATEGY_NAME = {"kr": "복합 신호 (변동성 수축·박스 돌파·매집·
 
 # ============================================================ 공통 지표
 def features(df: pd.DataFrame, index_close: pd.Series | None = None) -> pd.DataFrame:
+    # 거래정지일 등 시가·고가·저가가 0으로 기록된 날 제거
+    df = df[(df["Open"] > 0) & (df["High"] > 0) & (df["Low"] > 0) & (df["Close"] > 0)]
     c, h, l, v, o = df["Close"], df["High"], df["Low"], df["Volume"], df["Open"]
     f = pd.DataFrame({"open": o, "high": h, "low": l, "close": c, "volume": v}, index=df.index)
     for n in (5, 20, 60, 112, 224, 448):
@@ -252,7 +254,7 @@ def simulate(f: pd.DataFrame, rows: np.ndarray) -> pd.DataFrame:
         if i + HORIZON >= n:
             continue
         entry = o[i + 1]
-        if not entry or np.isnan(entry):
+        if not entry or np.isnan(entry) or entry <= 0:
             continue
         stop, target = stop_arr[i], entry * (1 + TARGET / 100)
         hi = np.nanmax(h[i + 1:i + 1 + HORIZON])
@@ -271,7 +273,7 @@ def simulate(f: pd.DataFrame, rows: np.ndarray) -> pd.DataFrame:
 
 def base_stats(f: pd.DataFrame, valid: pd.Series) -> dict:
     """아무 날이나 다음 날 시가에 샀을 때 (비교 기준). 합계로 돌려줘 여러 종목 합산 가능."""
-    entry = f["open"].shift(-1)
+    entry = f["open"].shift(-1).where(lambda x: x > 0)
     mx = (f["high"].shift(-1).rolling(HORIZON).max().shift(-(HORIZON - 1)) / entry - 1) * 100
     hold = (f["close"].shift(-HORIZON) / entry - 1) * 100
     m = valid & mx.notna() & hold.notna()
