@@ -304,7 +304,6 @@ APVO,,Aptevo Therapeutics Inc.,US,NAS
 APWC,,Asia Pacific Wire & Cable Corporation Li,US,NAS
 APXT,,Apex Treasury Corporation - Class A Ordi,US,NAS
 APYX,,Apyx Medical Corporation,US,NAS
-AQB,,"AquaBounty Technologies, Inc.",US,NAS
 AQMS,,"Aqua Metals, Inc.",US,NAS
 AQN,,Algonquin Power & Utilities Corp. Common,US,NYS
 AQST,,"Aquestive Therapeutics, Inc.",US,NAS
@@ -532,7 +531,6 @@ BDX,,"Becton, Dickinson and Company",US,NYS
 BE,,Bloom Energy Corporation Class A,US,NYS
 BEAM,,Beam Therapeutics Inc.,US,NAS
 BEBE,,TGE Value Creative Solutions Corp Class ,US,NYS
-BEEM,,Beam Global,US,NAS
 BEEP,,Mobile Infrastructure Corporation,US,NAS
 BELFA,,Bel Fuse Inc.,US,NAS
 BELFB,,Bel Fuse Inc.,US,NAS
@@ -733,6 +731,7 @@ CAAP,,Corporacion America Airports SA Common S,US,NYS
 CAAS,,"China Automotive Systems, Inc. - Ordinar",US,NAS
 CABA,,"Cabaletta Bio, Inc.",US,NAS
 CABO,,"Cable One, Inc.",US,NYS
+CABR,,"Caring Brands, Inc.",US,NAS
 CAC,,Camden National Corporation,US,NAS
 CACC,,Credit Acceptance Corporation,US,NAS
 CACI,,"CACI International, Inc. Class A",US,NYS
@@ -799,7 +798,6 @@ CCEC,,Capital Clean Energy Carriers Corp. - Co,US,NAS
 CCEL,,"Cryo-Cell International, Inc.",US,AMS
 CCEP,,Coca-Cola Europacific Partners plc -,US,NAS
 CCG,,Cheche Group Inc. - Class A,US,NAS
-CCHH,,CCH Holdings Ltd - Class A,US,NAS
 CCI,,Crown Castle Inc.,US,NYS
 CCJ,,Cameco Corporation,US,NYS
 CCK,,"Crown Holdings, Inc.",US,NYS
@@ -1039,7 +1037,6 @@ CRCL,,"Circle Internet Group, Inc. Class A",US,NYS
 CRCT,,"Cricut, Inc. - Class A common stock",US,NAS
 CRD-A,,Crawford & Company,US,NYS
 CRD-B,,Crawford & Company,US,NYS
-CRDF,,"Cardiff Oncology, Inc.",US,NAS
 CRDL,,Cardiol Therapeutics Inc. - Class A Comm,US,NAS
 CRDO,,Credo Technology Group Holding Ltd -,US,NAS
 CRE,,Cre8 Enterprise Limited - Class A,US,NAS
@@ -1199,6 +1196,7 @@ DFDV,,DeFi Development Corp.,US,NAS
 DFH,,"Dream Finders Homes, Inc. Class A",US,NYS
 DFIN,,"Donnelley Financial Solutions, Inc.",US,NYS
 DFNS,,T3 Defense Inc.,US,NAS
+DFSC,,"DEFSEC Technologies Inc. - common stock,",US,NAS
 DFTX,,"Definium Therapeutics, Inc.  - Common Sh",US,NAS
 DG,,Dollar General Corporation,US,NYS
 DGICA,,"Donegal Group, Inc.",US,NAS
@@ -1350,7 +1348,7 @@ EGP,,"EastGroup Properties, Inc.",US,NYS
 EGY,,"VAALCO Energy, Inc.",US,NYS
 EH,,EHang Holdings Limited - ADS,US,NAS
 EHC,,Encompass Health Corporation,US,NYS
-EHGO,,Eshallgo Inc. - Class A,US,NAS
+EHGO,,Eshallgo International Inc - Class A,US,NAS
 EHLD,,Euroholdings Ltd.,US,NAS
 EIG,,Employers Holdings Inc,US,NYS
 EIKN,,"Eikon Therapeutics, Inc.",US,NAS
@@ -1533,6 +1531,7 @@ FDBC,,"Fidelity D & D Bancorp, Inc.",US,NAS
 FDMT,,"4D Molecular Therapeutics, Inc.",US,NAS
 FDS,,FactSet Research Systems Inc.,US,NYS
 FDSB,,"Fifth District Bancorp, Inc.",US,NAS
+FDVS,,Foodverse Holding Limited - Class A,US,NAS
 FDX,,FedEx Corporation,US,NYS
 FDXF,,"FedEx Freight Holding Company, Inc.",US,NYS
 FE,,FirstEnergy Corp.,US,NYS
@@ -2916,6 +2915,7 @@ NTB,,Bank of N.T. Butterfield & Son Limited (,US,NYS
 NTCL,,NETCLASS TECHNOLOGY INC - Class A,US,NAS
 NTCT,,"NetScout Systems, Inc.",US,NAS
 NTGR,,"NETGEAR, Inc.",US,NAS
+NTH,,"Nth Cycle Holdings, Inc.",US,NYS
 NTHI,,"NeOnc Technologies Holdings, Inc.",US,NAS
 NTIC,,Northern Technologies International Corp,US,NAS
 NTIP,,"Network-1 Technologies, Inc.",US,AMS
@@ -2961,6 +2961,7 @@ NWN,,Northwest Natural Holding Company,US,NYS
 NWPX,,"NWPX Infrastructure, Inc.",US,NAS
 NWS,,News Corporation,US,NAS
 NWSA,,News Corporation,US,NAS
+NWTG,,"Newton Golf Company, Inc.",US,NAS
 NX,,Quanex Building Products Corporation,US,NYS
 NXB,,NextBoat Inc. Common Stcok,US,AMS
 NXDR,,"Nextdoor Holdings, Inc.",US,NAS
@@ -3698,7 +3699,6 @@ SHW,,Sherwin-Williams Company (The),US,NYS
 SI,,"Shoulder Innovations, Inc.",US,NYS
 SIBN,,"SI-BONE, Inc.",US,NAS
 SID,,Companhia Siderurgica Nacional S.A.,US,NYS
-SIDU,,"Sidus Space, Inc.",US,NAS
 SIEB,,Siebert Financial Corp.,US,NAS
 SIF,,"SIFCO Industries, Inc.",US,AMS
 SIFY,,Sify Technologies Limited - American Dep,US,NAS
@@ -3712,7 +3712,6 @@ SIND,,Sinda Ltd.,US,NYS
 SINT,,"SiNtx Technologies, Inc.",US,NAS
 SION,,"Sionna Therapeutics, Inc.",US,NAS
 SIRI,,SiriusXM Holdings Inc.,US,NAS
-SITC,,SITE Centers Corp.,US,NYS
 SITE,,"SiteOne Landscape Supply, Inc.",US,NYS
 SITM,,SiTime Corporation,US,NAS
 SJ,,Scienjoy Holding Corporation - Class A,US,NAS
@@ -4079,7 +4078,6 @@ TOYO,,"TOYO Co., Ltd -",US,NAS
 TP,,Ticketplus Ltd.,US,AMS
 TPB,,"Turning Point Brands, Inc.",US,NYS
 TPC,,Tutor Perini Corporation,US,NYS
-TPCS,,TechPrecision Corporation - Common stock,US,NAS
 TPET,,Trio Petroleum Corp.,US,AMS
 TPG,,TPG Inc.,US,NAS
 TPL,,Texas Pacific Land Corporation,US,NYS
