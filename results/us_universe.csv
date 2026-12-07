@@ -842,7 +842,6 @@ CERS,,Cerus Corporation,US,NAS
 CERT,,"Certara, Inc.",US,NAS
 CET,,Central Securities Corporation,US,AMS
 CETX,,Cemtrex Inc.,US,NAS
-CETY,,"Clean Energy Technologies, Inc.",US,NAS
 CEVA,,"CEVA, Inc.",US,NAS
 CF,,"CF Industries Holdings, Inc.",US,NYS
 CFBK,,CF Bankshares Inc.,US,NAS
@@ -1779,7 +1778,6 @@ GLSI,,"Greenwich LifeSciences, Inc. - Common st",US,NAS
 GLU,,Gabelli Global Utility Common Shares of ,US,AMS
 GLUE,,"Monte Rosa Therapeutics, Inc.",US,NAS
 GLW,,Corning Incorporated,US,NYS
-GLXG,,Galaxy Payroll Group Limited - Class A,US,NAS
 GLXY,,Galaxy Digital Inc. - Class A common sto,US,NAS
 GM,,General Motors Company,US,NAS
 GME,,GameStop Corporation,US,NYS
@@ -2881,6 +2879,7 @@ NOEM,,CO2 Energy Transition Corp.,US,NAS
 NOG,,"Northern Oil and Gas, Inc.",US,NYS
 NOMA,,NOMADAR Corp.,US,NAS
 NOMD,,Nomad Foods Limited,US,NYS
+NORD,,Nordicus Partners Corporation,US,NAS
 NOV,,NOV Inc.,US,NYS
 NOVT,,Novanta Inc. - Common Shares,US,NAS
 NOW,,"ServiceNow, Inc.",US,NYS
@@ -3060,6 +3059,7 @@ OPHC,,"OptimumBank Holdings, Inc.",US,AMS
 OPHI,,OptiPhi Computing Ltd. -,US,NAS
 OPK,,"Opko Health, Inc.",US,NAS
 OPLN,,"OPENLANE, Inc.",US,NYS
+OPRA,,Opera Limited -,US,NAS
 OPRT,,Oportun Financial Corporation - common s,US,NAS
 OPRX,,OptimizeRx Corporation,US,NAS
 OPTH,,Optimi Health Corp. - Common Shares,US,NAS
@@ -4001,7 +4001,6 @@ TG,,Tredegar Corporation,US,NYS
 TGB,,Trekor Metals Limited Common Shares,US,AMS
 TGE,,The Generation Essentials Group Class A,US,NYS
 TGEN,,Tecogen Inc.,US,AMS
-TGL,,Treasure Global Inc.,US,NAS
 TGLS,,Tecnoglass Holdings Inc.,US,NYS
 TGS,,Transportadora de Gas del Sur SA TGS,US,NYS
 TGT,,Target Corporation,US,NYS
@@ -4078,6 +4077,7 @@ TOYO,,"TOYO Co., Ltd -",US,NAS
 TP,,Ticketplus Ltd.,US,AMS
 TPB,,"Turning Point Brands, Inc.",US,NYS
 TPC,,Tutor Perini Corporation,US,NYS
+TPCS,,TechPrecision Corporation - Common stock,US,NAS
 TPET,,Trio Petroleum Corp.,US,AMS
 TPG,,TPG Inc.,US,NAS
 TPL,,Texas Pacific Land Corporation,US,NYS
@@ -4123,6 +4123,7 @@ TSAT,,Telesat Corporation - Class A Common Sha,US,NAS
 TSBK,,"Timberland Bancorp, Inc.",US,NAS
 TSCO,,Tractor Supply Company,US,NAS
 TSEM,,Tower Semiconductor Ltd. -,US,NAS
+TSGB,,Treasure Global Inc.,US,NAS
 TSHA,,"Taysha Gene Therapies, Inc.",US,NAS
 TSLA,,"Tesla, Inc.",US,NAS
 TSLX,,"Sixth Street Specialty Lending, Inc.",US,NYS
