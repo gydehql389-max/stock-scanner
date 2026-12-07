@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-12-07",
+  "ticker": "011200.KS",
+  "name": "HMM",
+  "score": 59.5,
+  "close": 24500.0,
+  "stop": 23037.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-07",
+  "ticker": "012750.KS",
+  "name": "에스원",
+  "score": 54.8,
+  "close": 109800.0,
+  "stop": 102220.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-07",
+  "ticker": "097950.KS",
+  "name": "CJ제일제당",
+  "score": 50.7,
+  "close": 192600.0,
+  "stop": 180960.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-07",
+  "ticker": "000080.KS",
+  "name": "하이트진로",
+  "score": 67.1,
+  "close": 16940.0,
+  "stop": 15912.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-07",
+  "ticker": "003240.KS",
+  "name": "태광산업",
+  "score": 57.5,
+  "close": 975000.0,
+  "stop": 888250.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-07",
+  "ticker": "236200.KQ",
+  "name": "슈프리마",
+  "score": 54.1,
+  "close": 61400.0,
+  "stop": 58140.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-07",
+  "ticker": "013990.KQ",
+  "name": "아가방컴퍼니",
+  "score": 67.6,
+  "close": 5660.0,
+  "stop": 5092.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-07",
+  "ticker": "042500.KQ",
+  "name": "링네트",
+  "score": 57.1,
+  "close": 4835.0,
+  "stop": 4526.75,
+  "done": false
+ },
+ {
   "date": "2026-12-03",
   "ticker": "042500.KQ",
   "name": "링네트",
