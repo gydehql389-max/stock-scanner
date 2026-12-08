@@ -149,7 +149,6 @@ AIOS,,AIOS Tech Inc. - Class A Common Shares,US,NAS
 AIOT,,"PowerFleet, Inc.",US,NAS
 AIP,,"Arteris, Inc.",US,NAS
 AIR,,AAR Corp.,US,NYS
-AIRE,,reAlpha Tech Corp.,US,NAS
 AIRG,,"Airgain, Inc.",US,NAS
 AIRI,,Air Industries Group,US,AMS
 AIRJ,,AirJoule Technologies Corporation,US,NAS
@@ -376,6 +375,7 @@ ASYS,,"Amtech Systems, Inc.",US,NAS
 ATCX,,Atlas Critical Minerals Corporation,US,NAS
 ATEC,,"Alphatec Holdings, Inc.",US,NAS
 ATEN,,"A10 Networks, Inc.",US,NYS
+ATER,,"Aterian, Inc.",US,NAS
 ATEX,,Anterix Inc.,US,NAS
 ATGL,,Alpha Technology Group Limited - Class A,US,NAS
 ATI,,ATI Inc.,US,NYS
@@ -682,7 +682,6 @@ BSVN,,Bank7 Corp. - Common stock,US,NAS
 BSX,,Boston Scientific Corporation,US,NYS
 BSY,,"Bentley Systems, Incorporated",US,NAS
 BTBD,,"BT Brands, Inc.",US,NAS
-BTBT,,"Bit Digital, Inc. - Ordinary Share",US,NAS
 BTCS,,BTCS Inc.,US,NAS
 BTDR,,Bitdeer Technologies Group -,US,NAS
 BTE,,Baytex Energy Corp Common Shares,US,NYS
@@ -842,6 +841,7 @@ CERS,,Cerus Corporation,US,NAS
 CERT,,"Certara, Inc.",US,NAS
 CET,,Central Securities Corporation,US,AMS
 CETX,,Cemtrex Inc.,US,NAS
+CETY,,"Clean Energy Technologies, Inc.",US,NAS
 CEVA,,"CEVA, Inc.",US,NAS
 CF,,"CF Industries Holdings, Inc.",US,NYS
 CFBK,,CF Bankshares Inc.,US,NAS
@@ -1363,6 +1363,7 @@ ELF,,"e.l.f. Beauty, Inc.",US,NYS
 ELLO,,Ellomay Capital Ltd,US,AMS
 ELMD,,"Electromed, Inc.",US,AMS
 ELMT,,The Elmet Group Co.,US,NAS
+ELOG,,Eastern International Ltd. -,US,NAS
 ELOX,,"Eloxx Pharmaceuticals, Inc.",US,NAS
 ELPW,,Elong Power Holding Limited - Class A,US,NAS
 ELRY,,"Elroy Air, Inc.",US,NAS
@@ -1543,7 +1544,6 @@ FER,,Ferrovial N.V. -,US,NAS
 FERG,,Ferguson Enterprises Inc.,US,NYS
 FET,,"Forum Energy Technologies, Inc.",US,NYS
 FF,,FutureFuel Corp.  Common shares,US,NYS
-FFAI,,Faraday Future Intelligent Electric Inc.,US,NAS
 FFBC,,First Financial Bancorp.,US,NAS
 FFIN,,"First Financial Bankshares, Inc.",US,NAS
 FFIV,,"F5, Inc.",US,NAS
@@ -2195,7 +2195,6 @@ JAKK,,"JAKKS Pacific, Inc.",US,NAS
 JAN,,"Janus Living, Inc. Class A-1",US,NYS
 JANX,,"Janux Therapeutics, Inc.",US,NAS
 JAZZ,,Jazz Pharmaceuticals plc -,US,NAS
-JBDI,,JBDI Holdings Limited - Class A,US,NAS
 JBGS,,JBG SMITH Properties Common Shares ,US,NYS
 JBHT,,"J.B. Hunt Transport Services, Inc.",US,NAS
 JBI,,"Janus International Group, Inc.",US,NYS
@@ -2319,7 +2318,7 @@ KRNY,,Kearny Financial,US,NAS
 KRO,,Kronos Worldwide Inc,US,NYS
 KROS,,"Keros Therapeutics, Inc. - common stock",US,NAS
 KRRO,,"Korro Bio, Inc.",US,NAS
-KRSA,,"Korsana Biosciences, Inc.",US,NAS
+KRSA,,"Korsana Biosciences, Inc. -",US,NAS
 KRT,,Karat Packaging Inc.,US,NAS
 KRUS,,"Kura Sushi USA, Inc.",US,NAS
 KRYS,,"Krystal Biotech, Inc.",US,NAS
@@ -2848,6 +2847,7 @@ NIKI,,"Niki BioSolutions, Inc.",US,NAS
 NINE,,"Nine Energy Service, Inc.",US,AMS
 NIQ,,NIQ Global Intelligence plc,US,NYS
 NIVF,,NewGenIvf Group Limited - Class A,US,NAS
+NIXX,,"Nixxy, Inc.",US,NAS
 NJR,,NewJersey Resources Corporation,US,NYS
 NKE,,"Nike, Inc.",US,NYS
 NKLR,,Terra Innovatum Global N.V. - Ordinary s,US,NAS
@@ -3033,8 +3033,8 @@ OMDA,,"Omada Health, Inc.",US,NAS
 OMER,,Omeros Corporation,US,NAS
 OMEX,,"Odyssey Marine Exploration, Inc.",US,NAS
 OMF,,"OneMain Holdings, Inc.",US,NYS
-OMH,,Ohmyhome Limited - Class A,US,NAS
 OMSE,,OMS Energy Technologies Inc. -,US,NAS
+OMSW,,Ohmyswift Limited - Class A,US,NAS
 ON,,ON Semiconductor Corporation,US,NAS
 ONB,,Old National Bancorp,US,NAS
 ONCO,,"Onconetix, Inc.",US,NAS
@@ -3488,6 +3488,7 @@ RILY,,"BRC Group Holdings, Inc.",US,NAS
 RIO,,Rio Tinto Plc,US,NYS
 RIOT,,"Riot Platforms, Inc.",US,NAS
 RITM,,Rithm Capital Corp.,US,NYS
+RITR,,Reitar Logtech Holdings Limited - Class ,US,NAS
 RIVN,,"Rivian Automotive, Inc.",US,NAS
 RJET,,Republic Airways Holdings Inc.,US,NAS
 RJF,,"Raymond James Financial, Inc.",US,NYS
@@ -3847,6 +3848,7 @@ SRL,,Scully Royalty Ltd.,US,NYS
 SRPT,,"Sarepta Therapeutics, Inc.",US,NAS
 SRRK,,Scholar Rock Holding Corporation,US,NAS
 SRTA,,"Strata Critical Medical, Inc.",US,NAS
+SRTM,,Stratum Holdings Corp.,US,NAS
 SRTS,,"Sensus Healthcare, Inc.",US,NAS
 SRXH,,SRX Global Inc.,US,AMS
 SRZN,,"Surrozen, Inc.",US,NAS
@@ -4218,7 +4220,6 @@ UPBD,,"Upbound Group, Inc.",US,NAS
 UPC,,Universe Pharmaceuticals Inc - Class A,US,NAS
 UPST,,"Upstart Holdings, Inc. - Common stock",US,NAS
 UPWK,,Upwork Inc.,US,NAS
-UPXI,,"Upexi, Inc.",US,NAS
 URBN,,"Urban Outfitters, Inc.",US,NAS
 URG,,Ur Energy Inc Common Shares (Canada),US,AMS
 URGN,,UroGen Pharma Ltd. -,US,NAS
@@ -4584,4 +4585,5 @@ ZVRA,,"Zevra Therapeutics, Inc.",US,NAS
 ZWS,,Zurn Elkay Water Solutions Corporation,US,NYS
 ZYBT,,Zhengye Biotechnology Holding Limited - ,US,NAS
 ZYME,,Zymeworks Inc.,US,NAS
+ZYMX,,JBDI Holdings Limited - Class A,US,NAS
 ZYN,,PTL LTD - Class A,US,NAS
