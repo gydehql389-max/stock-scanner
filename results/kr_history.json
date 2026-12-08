@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-08",
+  "ticker": "004990.KS",
+  "name": "롯데지주",
+  "score": 63.6,
+  "close": 27300.0,
+  "stop": 24415.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "001800.KS",
+  "name": "오리온홀딩스",
+  "score": 50.4,
+  "close": 26500.0,
+  "stop": 24462.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "003030.KS",
+  "name": "세아제강지주",
+  "score": 57.3,
+  "close": 128200.0,
+  "stop": 114950.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "058850.KS",
+  "name": "KTcs",
+  "score": 61.0,
+  "close": 2515.0,
+  "stop": 2265.75,
+  "done": false
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "010660.KS",
+  "name": "화천기계",
+  "score": 50.6,
+  "close": 3990.0,
+  "stop": 3728.75,
+  "done": false
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "430690.KQ",
+  "name": "한싹",
+  "score": 50.8,
+  "close": 5490.0,
+  "stop": 4940.0,
+  "done": false
+ },
+ {
   "date": "2026-12-07",
   "ticker": "011200.KS",
   "name": "HMM",
