@@ -66,6 +66,7 @@ ADBE,,Adobe Inc.,US,NAS
 ADC,,Agree Realty Corporation,US,NYS
 ADCT,,ADC Therapeutics SA Common Shares,US,NYS
 ADEA,,Adeia Inc.,US,NAS
+ADGM,,"Adagio Medical Holdings, Inc",US,NAS
 ADI,,"Analog Devices, Inc.",US,NAS
 ADIG,,ADI Global Distribution Inc.,US,NYS
 ADM,,Archer-Daniels-Midland Company,US,NYS
@@ -88,6 +89,7 @@ AEE,,Ameren Corporation,US,NYS
 AEG,,Aegon Ltd. New York Registry Shares,US,NYS
 AEHL,,Antelope Enterprise Holdings Limited - C,US,NAS
 AEHR,,Aehr Test Systems,US,NAS
+AEI,,Alset Inc.,US,NAS
 AEIS,,"Advanced Energy Industries, Inc.",US,NAS
 AEM,,Agnico Eagle Mines Limited,US,NYS
 AEMD,,"Aethlon Medical, Inc.",US,NAS
@@ -132,7 +134,6 @@ AHCO,,AdaptHealth Corp.,US,NAS
 AHMA,,Ambitions Enterprise Management Co. L.L.,US,NAS
 AHR,,"American Healthcare REIT, Inc.",US,NYS
 AI,,"C3.ai, Inc. Class A",US,NYS
-AIAI,,AIAI Holdings Corporation - Class A comm,US,NAS
 AIB,,AIB Data Centers Inc.,US,AMS
 AIBZ,,Bitzero Holdings Inc. - Common Shares,US,NAS
 AIFA,,"All In FutureTech Alliance, Inc.",US,NAS
@@ -1494,7 +1495,6 @@ EXR,,Extra Space Storage Inc,US,NYS
 EXTR,,"Extreme Networks, Inc.",US,NAS
 EXYN,,"Exyn Technologies, Inc.",US,NAS
 EYE,,"National Vision Holdings, Inc.",US,NAS
-EYPT,,"EyePoint, Inc.",US,NAS
 EZGO,,EZGO Technologies Ltd. -,US,NAS
 EZPW,,"EZCORP, Inc. - Class A Non-Voting",US,NAS
 F,,Ford Motor Company,US,NYS
@@ -1654,7 +1654,6 @@ FSTR,,L.B. Foster Company,US,NAS
 FSUN,,FirstSun Capital Bancorp,US,NAS
 FSV,,FirstService Corporation - Common Shares,US,NAS
 FTAI,,FTAI Aviation Ltd.,US,NAS
-FTCI,,"FTC Solar, Inc.",US,NAS
 FTDR,,"Frontdoor, Inc.",US,NAS
 FTEK,,"Fuel Tech, Inc.",US,NAS
 FTFT,,Future FinTech Group Inc.,US,NAS
@@ -1711,7 +1710,6 @@ GCO,,Genesco Inc.,US,NYS
 GCT,,GigaCloud Technology Inc - Class A,US,NAS
 GCTS,,"GCT Semiconductor Holding, Inc.",US,NYS
 GD,,General Dynamics Corporation,US,NYS
-GDC,,GD Culture Group Limited,US,NAS
 GDDY,,GoDaddy Inc. Class A,US,NYS
 GDEV,,GDEV Inc. -,US,NAS
 GDHG,,Golden Heaven Group Holdings Ltd.  - Cla,US,NAS
@@ -2774,7 +2772,6 @@ NAGE,,"Niagen Bioscience, Inc.",US,NAS
 NAII,,"Natural Alternatives International, Inc.",US,NAS
 NAK,,"Northern Dynasty Minerals, Ltd.",US,AMS
 NAKA,,Nakamoto Inc.,US,NAS
-NAMM,,Namib Minerals -,US,NAS
 NAMS,,NewAmsterdam Pharma Company N.V. -,US,NAS
 NANO,,Forge Nano Holdings Inc. - Common stock,US,NAS
 NARA,,"Narragansett Bancorp, Inc.",US,NAS
@@ -3031,7 +3028,6 @@ OMC,,Omnicom Group Inc.,US,NYS
 OMCL,,"Omnicell, Inc.",US,NAS
 OMDA,,"Omada Health, Inc.",US,NAS
 OMER,,Omeros Corporation,US,NAS
-OMEX,,"Odyssey Marine Exploration, Inc.",US,NAS
 OMF,,"OneMain Holdings, Inc.",US,NYS
 OMSE,,OMS Energy Technologies Inc. -,US,NAS
 OMSW,,Ohmyswift Limited - Class A,US,NAS
@@ -3586,6 +3582,7 @@ SABS,,"SAB Biotherapeutics, Inc.",US,NAS
 SACH,,Sachem Capital Corp. Common Shares,US,AMS
 SAFE,,Safehold Inc. New,US,NYS
 SAFT,,"Safety Insurance Group, Inc.",US,NAS
+SAGT,,SAGTEC GLOBAL LIMITED - Class A Ordinary,US,NAS
 SAH,,"Sonic Automotive, Inc.",US,NYS
 SAIA,,"Saia, Inc.",US,NAS
 SAIC,,Science Applications International Corpo,US,NAS
@@ -3643,7 +3640,6 @@ SECZ,,Securitize Corp.,US,NYS
 SEDG,,"SolarEdge Technologies, Inc.",US,NAS
 SEER,,"Seer, Inc.",US,NAS
 SEG,,Seaport Entertainment Group Inc.,US,NYS
-SEGG,,Sports Entertainment Gaming Global Corpo,US,NAS
 SEI,,"Solaris Energy Infrastructure, Inc. Clas",US,NYS
 SEIC,,SEI Investments Company,US,NAS
 SELF,,"Global Self Storage, Inc.",US,NAS
@@ -4042,6 +4038,7 @@ TLRY,,"Tilray Brands, Inc.",US,NAS
 TLS,,Telos Corporation,US,NAS
 TLSA,,Tiziana Life Sciences Ltd - Common Share,US,NAS
 TLSI,,"TriSalus Life Sciences, Inc.",US,NAS
+TLWR,,Talawar Tx Inc. - Common stock,US,NAS
 TLYS,,"Tilly's, Inc.",US,NYS
 TM,,Toyota Motor Corporation,US,NYS
 TMC,,TMC the metals company Inc.,US,NAS
@@ -4389,7 +4386,6 @@ WEN,,Wendy's Company (The),US,NAS
 WENC,,West Enclave Merger Corp.,US,NYS
 WERN,,"Werner Enterprises, Inc.",US,NAS
 WEST,,Westrock Coffee Company,US,NAS
-WETH,,Wetouch Technology Inc.,US,NAS
 WETO,,Wetour Robotics Limited -,US,NAS
 WEX,,WEX Inc. common stock,US,NYS
 WEYS,,"Weyco Group, Inc.",US,NAS

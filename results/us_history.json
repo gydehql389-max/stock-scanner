@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-09",
+  "ticker": "XPOF",
+  "name": "Xponential Fitness, Inc. Class A",
+  "score": 52.5,
+  "close": 4.78,
+  "stop": 4.52,
+  "done": false
+ },
+ {
   "date": "2026-12-03",
   "ticker": "ASPN",
   "name": "Aspen Aerogels, Inc.",
@@ -42,7 +51,11 @@
   "score": 39.9,
   "close": 302.46,
   "stop": 286.16,
-  "done": false
+  "done": true,
+  "entry": 301.69,
+  "max_up": 1.59,
+  "hold": -1.79,
+  "rule": -1.79
  },
  {
   "date": "2026-12-02",
@@ -51,7 +64,11 @@
   "score": 58.9,
   "close": 8.61,
   "stop": 8.02,
-  "done": false
+  "done": true,
+  "entry": 8.79,
+  "max_up": 9.67,
+  "hold": 4.1,
+  "rule": 4.1
  },
  {
   "date": "2026-12-02",
@@ -60,7 +77,11 @@
   "score": 64.0,
   "close": 242.15,
   "stop": 229.61,
-  "done": false
+  "done": true,
+  "entry": 241.9112,
+  "max_up": 1.29,
+  "hold": -2.05,
+  "rule": -2.05
  },
  {
   "date": "2026-12-02",
@@ -78,7 +99,11 @@
   "score": 38.3,
   "close": 139.59,
   "stop": 129.89,
-  "done": false
+  "done": true,
+  "entry": 138.8,
+  "max_up": 3.43,
+  "hold": -2.8,
+  "rule": -6.42
  },
  {
   "date": "2026-12-02",
@@ -105,7 +130,11 @@
   "score": 64.6,
   "close": 186.41,
   "stop": 179.62,
-  "done": false
+  "done": true,
+  "entry": 186.6,
+  "max_up": 2.4,
+  "hold": 1.0,
+  "rule": 1.0
  },
  {
   "date": "2026-12-02",
@@ -114,7 +143,11 @@
   "score": 48.1,
   "close": 132.65,
   "stop": 125.68,
-  "done": false
+  "done": true,
+  "entry": 133.9,
+  "max_up": 1.34,
+  "hold": -3.14,
+  "rule": -6.14
  },
  {
   "date": "2026-12-02",
@@ -132,7 +165,11 @@
   "score": 42.4,
   "close": 357.0,
   "stop": 348.61,
-  "done": false
+  "done": true,
+  "entry": 355.08,
+  "max_up": 2.78,
+  "hold": 2.6,
+  "rule": -1.82
  },
  {
   "date": "2026-12-02",
@@ -141,7 +178,11 @@
   "score": 51.6,
   "close": 30.1,
   "stop": 28.32,
-  "done": false
+  "done": true,
+  "entry": 29.77,
+  "max_up": 1.07,
+  "hold": -0.94,
+  "rule": -0.94
  },
  {
   "date": "2026-12-02",
@@ -150,7 +191,11 @@
   "score": 44.8,
   "close": 34.7,
   "stop": 33.73,
-  "done": false
+  "done": true,
+  "entry": 34.08,
+  "max_up": 2.0,
+  "hold": -0.73,
+  "rule": -1.02
  },
  {
   "date": "2026-12-02",
@@ -195,7 +240,11 @@
   "score": 59.8,
   "close": 63.08,
   "stop": 60.54,
-  "done": false
+  "done": true,
+  "entry": 62.97,
+  "max_up": 4.08,
+  "hold": -0.98,
+  "rule": -0.98
  },
  {
   "date": "2026-12-02",
@@ -204,7 +253,11 @@
   "score": 42.4,
   "close": 150.37,
   "stop": 146.12,
-  "done": false
+  "done": true,
+  "entry": 148.0,
+  "max_up": 0.85,
+  "hold": -3.76,
+  "rule": -1.27
  },
  {
   "date": "2026-12-02",
@@ -213,7 +266,11 @@
   "score": 62.7,
   "close": 60.6,
   "stop": 58.95,
-  "done": false
+  "done": true,
+  "entry": 59.68,
+  "max_up": 2.83,
+  "hold": 0.39,
+  "rule": 0.39
  },
  {
   "date": "2026-12-02",
@@ -222,7 +279,11 @@
   "score": 52.1,
   "close": 679.13,
   "stop": 613.07,
-  "done": false
+  "done": true,
+  "entry": 687.25,
+  "max_up": 7.9,
+  "hold": 6.7,
+  "rule": 6.7
  },
  {
   "date": "2026-12-02",
@@ -231,7 +292,11 @@
   "score": 30.5,
   "close": 105.43,
   "stop": 103.9,
-  "done": false
+  "done": true,
+  "entry": 104.23,
+  "max_up": 1.01,
+  "hold": -2.26,
+  "rule": -0.31
  },
  {
   "date": "2026-12-02",
@@ -258,7 +323,11 @@
   "score": 43.9,
   "close": 60.31,
   "stop": 57.94,
-  "done": false
+  "done": true,
+  "entry": 60.48,
+  "max_up": 3.16,
+  "hold": -1.46,
+  "rule": -4.2
  },
  {
   "date": "2026-12-02",
@@ -267,7 +336,11 @@
   "score": 26.6,
   "close": 28.66,
   "stop": 27.23,
-  "done": false
+  "done": true,
+  "entry": 28.3,
+  "max_up": 2.26,
+  "hold": -0.11,
+  "rule": -0.11
  },
  {
   "date": "2026-12-02",
@@ -276,7 +349,11 @@
   "score": 38.5,
   "close": 215.67,
   "stop": 207.27,
-  "done": false
+  "done": true,
+  "entry": 211.53,
+  "max_up": 1.74,
+  "hold": 0.4,
+  "rule": 0.4
  },
  {
   "date": "2026-12-02",
@@ -285,7 +362,11 @@
   "score": 76.8,
   "close": 90.87,
   "stop": 83.52,
-  "done": false
+  "done": true,
+  "entry": 90.85,
+  "max_up": 2.32,
+  "hold": -0.7,
+  "rule": -0.7
  },
  {
   "date": "2026-12-02",
@@ -294,7 +375,11 @@
   "score": 44.7,
   "close": 12.87,
   "stop": 12.54,
-  "done": false
+  "done": true,
+  "entry": 12.67,
+  "max_up": 1.7,
+  "hold": 1.18,
+  "rule": -1.03
  },
  {
   "date": "2026-12-02",
@@ -312,7 +397,11 @@
   "score": 33.0,
   "close": 35.44,
   "stop": 33.54,
-  "done": false
+  "done": true,
+  "entry": 35.64,
+  "max_up": 3.34,
+  "hold": 1.18,
+  "rule": 1.18
  },
  {
   "date": "2026-12-02",
@@ -321,7 +410,11 @@
   "score": 56.8,
   "close": 122.73,
   "stop": 114.42,
-  "done": false
+  "done": true,
+  "entry": 122.95,
+  "max_up": 0.91,
+  "hold": -1.5,
+  "rule": -1.5
  },
  {
   "date": "2026-12-02",
@@ -330,7 +423,11 @@
   "score": 37.8,
   "close": 44.76,
   "stop": 42.47,
-  "done": false
+  "done": true,
+  "entry": 43.93,
+  "max_up": 1.66,
+  "hold": -1.09,
+  "rule": -1.09
  },
  {
   "date": "2026-12-02",
@@ -348,7 +445,11 @@
   "score": 58.8,
   "close": 167.8,
   "stop": 159.47,
-  "done": false
+  "done": true,
+  "entry": 167.39,
+  "max_up": 2.93,
+  "hold": -3.54,
+  "rule": -4.73
  },
  {
   "date": "2026-12-02",
@@ -357,7 +458,11 @@
   "score": 69.4,
   "close": 187.24,
   "stop": 179.79,
-  "done": false
+  "done": true,
+  "entry": 185.45,
+  "max_up": 5.93,
+  "hold": 3.98,
+  "rule": 3.98
  },
  {
   "date": "2026-12-02",
@@ -366,7 +471,11 @@
   "score": 47.4,
   "close": 153.42,
   "stop": 147.56,
-  "done": false
+  "done": true,
+  "entry": 151.33,
+  "max_up": 1.25,
+  "hold": -0.81,
+  "rule": -0.81
  },
  {
   "date": "2026-12-02",
@@ -375,7 +484,11 @@
   "score": 69.8,
   "close": 37.8,
   "stop": 36.03,
-  "done": false
+  "done": true,
+  "entry": 37.5,
+  "max_up": 0.69,
+  "hold": -1.44,
+  "rule": -1.44
  },
  {
   "date": "2026-12-02",
@@ -384,7 +497,11 @@
   "score": 25.8,
   "close": 7.36,
   "stop": 6.94,
-  "done": false
+  "done": true,
+  "entry": 7.34,
+  "max_up": 1.77,
+  "hold": -1.09,
+  "rule": -1.09
  },
  {
   "date": "2026-12-02",
@@ -393,7 +510,11 @@
   "score": 29.0,
   "close": 717.03,
   "stop": 681.04,
-  "done": false
+  "done": true,
+  "entry": 723.36,
+  "max_up": 4.37,
+  "hold": 4.23,
+  "rule": 4.23
  },
  {
   "date": "2026-12-02",
@@ -402,7 +523,11 @@
   "score": 69.8,
   "close": 65.05,
   "stop": 63.57,
-  "done": false
+  "done": true,
+  "entry": 64.07,
+  "max_up": 3.31,
+  "hold": -1.19,
+  "rule": -0.79
  },
  {
   "date": "2026-12-02",
@@ -420,7 +545,11 @@
   "score": 61.8,
   "close": 29.44,
   "stop": 28.43,
-  "done": false
+  "done": true,
+  "entry": 29.13,
+  "max_up": 1.89,
+  "hold": -1.0,
+  "rule": -1.0
  },
  {
   "date": "2026-12-02",
@@ -438,7 +567,11 @@
   "score": 55.1,
   "close": 60.91,
   "stop": 58.25,
-  "done": false
+  "done": true,
+  "entry": 60.64,
+  "max_up": 6.56,
+  "hold": 5.08,
+  "rule": 5.08
  },
  {
   "date": "2026-12-02",
@@ -447,7 +580,11 @@
   "score": 54.2,
   "close": 67.99,
   "stop": 65.19,
-  "done": false
+  "done": true,
+  "entry": 66.72,
+  "max_up": 8.27,
+  "hold": 6.46,
+  "rule": 6.46
  },
  {
   "date": "2026-12-02",
@@ -456,7 +593,11 @@
   "score": 61.2,
   "close": 67.93,
   "stop": 65.28,
-  "done": false
+  "done": true,
+  "entry": 67.61,
+  "max_up": 1.88,
+  "hold": -1.02,
+  "rule": -1.02
  },
  {
   "date": "2026-12-02",
@@ -465,7 +606,11 @@
   "score": 68.6,
   "close": 192.21,
   "stop": 183.27,
-  "done": false
+  "done": true,
+  "entry": 193.6,
+  "max_up": 2.6,
+  "hold": -0.99,
+  "rule": -0.99
  },
  {
   "date": "2026-12-02",
@@ -474,7 +619,11 @@
   "score": 51.8,
   "close": 13.29,
   "stop": 12.83,
-  "done": false
+  "done": true,
+  "entry": 13.09,
+  "max_up": 4.2,
+  "hold": 1.38,
+  "rule": -2.02
  },
  {
   "date": "2026-12-02",
@@ -492,7 +641,11 @@
   "score": 58.3,
   "close": 338.16,
   "stop": 320.54,
-  "done": false
+  "done": true,
+  "entry": 339.0,
+  "max_up": 2.3,
+  "hold": 2.1,
+  "rule": 2.1
  },
  {
   "date": "2026-12-02",
@@ -501,7 +654,11 @@
   "score": 41.4,
   "close": 161.48,
   "stop": 155.2,
-  "done": false
+  "done": true,
+  "entry": 158.99,
+  "max_up": 3.1,
+  "hold": 1.89,
+  "rule": 1.89
  },
  {
   "date": "2026-12-02",
@@ -510,7 +667,11 @@
   "score": 31.2,
   "close": 71.04,
   "stop": 67.67,
-  "done": false
+  "done": true,
+  "entry": 71.35,
+  "max_up": 2.34,
+  "hold": -1.67,
+  "rule": -1.67
  },
  {
   "date": "2026-12-02",
@@ -519,7 +680,11 @@
   "score": 36.4,
   "close": 32.26,
   "stop": 31.27,
-  "done": false
+  "done": true,
+  "entry": 31.82,
+  "max_up": 1.07,
+  "hold": -1.1,
+  "rule": -1.73
  },
  {
   "date": "2026-12-02",
@@ -528,7 +693,11 @@
   "score": 73.4,
   "close": 260.13,
   "stop": 245.74,
-  "done": false
+  "done": true,
+  "entry": 261.1,
+  "max_up": 4.74,
+  "hold": -0.75,
+  "rule": -0.75
  },
  {
   "date": "2026-12-02",
@@ -555,7 +724,11 @@
   "score": 19.2,
   "close": 9.12,
   "stop": 9.04,
-  "done": false
+  "done": true,
+  "entry": 9.1,
+  "max_up": 5.49,
+  "hold": -1.1,
+  "rule": -0.66
  },
  {
   "date": "2026-12-02",
@@ -564,7 +737,11 @@
   "score": 60.9,
   "close": 237.75,
   "stop": 227.0,
-  "done": false
+  "done": true,
+  "entry": 236.7,
+  "max_up": 1.68,
+  "hold": -0.96,
+  "rule": -0.96
  },
  {
   "date": "2026-12-02",
@@ -573,7 +750,11 @@
   "score": 43.1,
   "close": 26.34,
   "stop": 25.63,
-  "done": false
+  "done": true,
+  "entry": 26.28,
+  "max_up": 2.32,
+  "hold": 0.42,
+  "rule": 0.42
  },
  {
   "date": "2026-12-02",
@@ -582,7 +763,11 @@
   "score": 39.0,
   "close": 45.85,
   "stop": 43.6,
-  "done": false
+  "done": true,
+  "entry": 45.43,
+  "max_up": 3.02,
+  "hold": 1.89,
+  "rule": 1.89
  },
  {
   "date": "2026-12-02",
@@ -591,7 +776,11 @@
   "score": 50.8,
   "close": 143.73,
   "stop": 135.7,
-  "done": false
+  "done": true,
+  "entry": 144.38,
+  "max_up": 4.13,
+  "hold": -3.54,
+  "rule": -6.01
  },
  {
   "date": "2026-12-02",
@@ -600,7 +789,11 @@
   "score": 34.2,
   "close": 7.85,
   "stop": 7.58,
-  "done": false
+  "done": true,
+  "entry": 7.7,
+  "max_up": 2.99,
+  "hold": -4.16,
+  "rule": -1.61
  },
  {
   "date": "2026-12-02",
@@ -609,7 +802,11 @@
   "score": 39.5,
   "close": 91.58,
   "stop": 87.63,
-  "done": false
+  "done": true,
+  "entry": 91.05,
+  "max_up": 0.01,
+  "hold": -1.55,
+  "rule": -1.55
  },
  {
   "date": "2026-12-02",
@@ -627,7 +824,11 @@
   "score": 23.6,
   "close": 131.98,
   "stop": 127.91,
-  "done": false
+  "done": true,
+  "entry": 134.61,
+  "max_up": 8.45,
+  "hold": 5.78,
+  "rule": 5.78
  },
  {
   "date": "2026-12-02",
@@ -636,7 +837,11 @@
   "score": 18.3,
   "close": 57.51,
   "stop": 54.7,
-  "done": false
+  "done": true,
+  "entry": 57.69,
+  "max_up": 2.36,
+  "hold": -3.38,
+  "rule": -5.19
  },
  {
   "date": "2026-12-02",
@@ -645,7 +850,11 @@
   "score": 44.6,
   "close": 41.21,
   "stop": 40.49,
-  "done": false
+  "done": true,
+  "entry": 40.35,
+  "max_up": 2.87,
+  "hold": -3.54,
+  "rule": 0.0
  },
  {
   "date": "2026-12-02",
@@ -654,7 +863,11 @@
   "score": 51.5,
   "close": 100.92,
   "stop": 98.49,
-  "done": false
+  "done": true,
+  "entry": 98.95,
+  "max_up": 2.36,
+  "hold": 0.1,
+  "rule": -0.47
  },
  {
   "date": "2026-12-02",
@@ -663,7 +876,11 @@
   "score": 41.8,
   "close": 10.21,
   "stop": 9.55,
-  "done": false
+  "done": true,
+  "entry": 10.11,
+  "max_up": 0.3,
+  "hold": -4.75,
+  "rule": -5.54
  },
  {
   "date": "2026-12-02",
@@ -672,7 +889,11 @@
   "score": 57.3,
   "close": 19.71,
   "stop": 19.17,
-  "done": false
+  "done": true,
+  "entry": 19.5,
+  "max_up": 3.62,
+  "hold": 1.44,
+  "rule": 1.44
  },
  {
   "date": "2026-12-02",
@@ -681,7 +902,11 @@
   "score": 33.9,
   "close": 53.2,
   "stop": 52.58,
-  "done": false
+  "done": true,
+  "entry": 52.6581,
+  "max_up": 2.09,
+  "hold": -0.57,
+  "rule": -0.42
  },
  {
   "date": "2026-12-02",
@@ -690,7 +915,11 @@
   "score": 68.2,
   "close": 87.47,
   "stop": 83.4,
-  "done": false
+  "done": true,
+  "entry": 86.88,
+  "max_up": 1.96,
+  "hold": -2.27,
+  "rule": -2.27
  },
  {
   "date": "2026-12-02",
@@ -699,7 +928,11 @@
   "score": 63.5,
   "close": 75.41,
   "stop": 73.43,
-  "done": false
+  "done": true,
+  "entry": 74.55,
+  "max_up": 1.11,
+  "hold": -0.94,
+  "rule": -1.5
  },
  {
   "date": "2026-12-02",
@@ -735,7 +968,11 @@
   "score": 70.1,
   "close": 119.3,
   "stop": 115.11,
-  "done": false
+  "done": true,
+  "entry": 119.34,
+  "max_up": 0.2,
+  "hold": -3.3,
+  "rule": -3.54
  },
  {
   "date": "2026-12-02",
@@ -744,7 +981,11 @@
   "score": 70.2,
   "close": 338.26,
   "stop": 319.57,
-  "done": false
+  "done": true,
+  "entry": 336.21,
+  "max_up": 2.12,
+  "hold": -1.92,
+  "rule": -1.92
  },
  {
   "date": "2026-12-02",
@@ -753,7 +994,11 @@
   "score": 42.8,
   "close": 263.51,
   "stop": 250.23,
-  "done": false
+  "done": true,
+  "entry": 262.92,
+  "max_up": 9.21,
+  "hold": -0.33,
+  "rule": -4.83
  },
  {
   "date": "2026-12-02",
@@ -762,7 +1007,11 @@
   "score": 65.2,
   "close": 91.35,
   "stop": 85.61,
-  "done": false
+  "done": true,
+  "entry": 90.66,
+  "max_up": 4.03,
+  "hold": 2.81,
+  "rule": 2.81
  },
  {
   "date": "2026-12-02",
@@ -771,7 +1020,11 @@
   "score": 16.0,
   "close": 16.65,
   "stop": 16.46,
-  "done": false
+  "done": true,
+  "entry": 16.59,
+  "max_up": 5.67,
+  "hold": -1.39,
+  "rule": -0.78
  },
  {
   "date": "2026-12-02",
@@ -780,7 +1033,11 @@
   "score": 37.9,
   "close": 34.79,
   "stop": 33.51,
-  "done": false
+  "done": true,
+  "entry": 35.9,
+  "max_up": 5.56,
+  "hold": 4.9,
+  "rule": 4.9
  },
  {
   "date": "2026-12-02",
@@ -789,7 +1046,11 @@
   "score": 29.9,
   "close": 63.9,
   "stop": 60.96,
-  "done": false
+  "done": true,
+  "entry": 62.76,
+  "max_up": 1.43,
+  "hold": -2.31,
+  "rule": -2.86
  },
  {
   "date": "2026-12-02",
@@ -798,7 +1059,11 @@
   "score": 48.4,
   "close": 15.23,
   "stop": 15.01,
-  "done": false
+  "done": true,
+  "entry": 15.05,
+  "max_up": 2.39,
+  "hold": 1.93,
+  "rule": -0.26
  },
  {
   "date": "2026-12-02",
@@ -834,7 +1099,11 @@
   "score": 43.9,
   "close": 6.54,
   "stop": 6.4,
-  "done": false
+  "done": true,
+  "entry": 6.52,
+  "max_up": 1.99,
+  "hold": -3.99,
+  "rule": -1.84
  },
  {
   "date": "2026-12-02",
@@ -843,7 +1112,11 @@
   "score": 58.5,
   "close": 955.17,
   "stop": 908.8,
-  "done": false
+  "done": true,
+  "entry": 955.4,
+  "max_up": 1.47,
+  "hold": 1.1,
+  "rule": 1.1
  },
  {
   "date": "2026-12-02",
@@ -861,7 +1134,11 @@
   "score": 60.3,
   "close": 243.09,
   "stop": 242.53,
-  "done": false
+  "done": true,
+  "entry": 242.33,
+  "max_up": 3.76,
+  "hold": 1.23,
+  "rule": 0.0
  },
  {
   "date": "2026-12-02",
@@ -870,7 +1147,11 @@
   "score": 31.5,
   "close": 22.55,
   "stop": 21.39,
-  "done": false
+  "done": true,
+  "entry": 22.21,
+  "max_up": 1.08,
+  "hold": -1.53,
+  "rule": -3.71
  },
  {
   "date": "2026-12-02",
@@ -879,7 +1160,11 @@
   "score": 31.5,
   "close": 16.06,
   "stop": 15.59,
-  "done": false
+  "done": true,
+  "entry": 15.89,
+  "max_up": 6.54,
+  "hold": -1.45,
+  "rule": -1.9
  },
  {
   "date": "2026-12-02",
@@ -888,7 +1173,11 @@
   "score": 55.9,
   "close": 37.41,
   "stop": 35.48,
-  "done": false
+  "done": true,
+  "entry": 37.1,
+  "max_up": 1.46,
+  "hold": 0.22,
+  "rule": 0.22
  },
  {
   "date": "2026-12-02",
@@ -897,7 +1186,11 @@
   "score": 60.5,
   "close": 25.51,
   "stop": 24.83,
-  "done": false
+  "done": true,
+  "entry": 25.22,
+  "max_up": 3.41,
+  "hold": 2.97,
+  "rule": 2.97
  },
  {
   "date": "2026-12-02",
@@ -906,7 +1199,11 @@
   "score": 48.0,
   "close": 73.99,
   "stop": 66.58,
-  "done": false
+  "done": true,
+  "entry": 74.689,
+  "max_up": 3.33,
+  "hold": -0.78,
+  "rule": -0.78
  },
  {
   "date": "2026-12-02",
@@ -915,7 +1212,11 @@
   "score": 39.8,
   "close": 171.54,
   "stop": 166.58,
-  "done": false
+  "done": true,
+  "entry": 172.14,
+  "max_up": 7.16,
+  "hold": 2.96,
+  "rule": 2.96
  },
  {
   "date": "2026-12-02",
@@ -924,7 +1225,11 @@
   "score": 42.4,
   "close": 400.58,
   "stop": 384.8,
-  "done": false
+  "done": true,
+  "entry": 399.88,
+  "max_up": 2.33,
+  "hold": -0.14,
+  "rule": -0.14
  },
  {
   "date": "2026-12-02",
@@ -942,7 +1247,11 @@
   "score": 47.0,
   "close": 422.63,
   "stop": 411.89,
-  "done": false
+  "done": true,
+  "entry": 422.54,
+  "max_up": 1.78,
+  "hold": -3.35,
+  "rule": -2.52
  },
  {
   "date": "2026-12-02",
@@ -969,7 +1278,11 @@
   "score": 40.4,
   "close": 150.01,
   "stop": 144.94,
-  "done": false
+  "done": true,
+  "entry": 157.51,
+  "max_up": 12.1,
+  "hold": 3.22,
+  "rule": 10.0
  },
  {
   "date": "2026-12-02",
@@ -978,7 +1291,11 @@
   "score": 37.0,
   "close": 66.46,
   "stop": 64.77,
-  "done": false
+  "done": true,
+  "entry": 66.56,
+  "max_up": 3.67,
+  "hold": 0.2,
+  "rule": 0.2
  },
  {
   "date": "2026-12-02",
@@ -987,7 +1304,11 @@
   "score": 50.9,
   "close": 16.74,
   "stop": 15.92,
-  "done": false
+  "done": true,
+  "entry": 16.59,
+  "max_up": 3.74,
+  "hold": 0.54,
+  "rule": 0.54
  },
  {
   "date": "2026-12-02",
@@ -996,7 +1317,11 @@
   "score": 45.1,
   "close": 8.56,
   "stop": 8.01,
-  "done": false
+  "done": true,
+  "entry": 8.43,
+  "max_up": 2.85,
+  "hold": -0.83,
+  "rule": -4.98
  },
  {
   "date": "2026-12-02",
@@ -1005,7 +1330,11 @@
   "score": 37.0,
   "close": 1.36,
   "stop": 1.31,
-  "done": false
+  "done": true,
+  "entry": 1.345,
+  "max_up": 1.12,
+  "hold": -0.37,
+  "rule": -2.44
  },
  {
   "date": "2026-12-02",
@@ -1014,7 +1343,11 @@
   "score": 64.0,
   "close": 468.0,
   "stop": 452.81,
-  "done": false
+  "done": true,
+  "entry": 459.6,
+  "max_up": 4.7,
+  "hold": 3.34,
+  "rule": 3.34
  },
  {
   "date": "2026-12-02",
@@ -1023,7 +1356,11 @@
   "score": 62.1,
   "close": 195.37,
   "stop": 193.64,
-  "done": false
+  "done": true,
+  "entry": 195.01,
+  "max_up": 4.23,
+  "hold": 0.1,
+  "rule": -0.7
  },
  {
   "date": "2026-12-02",
@@ -1032,7 +1369,11 @@
   "score": 23.6,
   "close": 39.37,
   "stop": 37.73,
-  "done": false
+  "done": true,
+  "entry": 39.61,
+  "max_up": 1.79,
+  "hold": -2.1,
+  "rule": -2.1
  },
  {
   "date": "2026-12-02",
@@ -1041,7 +1382,11 @@
   "score": 28.9,
   "close": 83.5,
   "stop": 79.94,
-  "done": false
+  "done": true,
+  "entry": 82.74,
+  "max_up": 0.91,
+  "hold": -0.1,
+  "rule": -3.38
  },
  {
   "date": "2026-12-02",
@@ -1050,7 +1395,11 @@
   "score": 24.8,
   "close": 108.82,
   "stop": 103.12,
-  "done": false
+  "done": true,
+  "entry": 108.97,
+  "max_up": 1.86,
+  "hold": 1.05,
+  "rule": 1.05
  },
  {
   "date": "2026-12-02",
@@ -1059,7 +1408,11 @@
   "score": 59.2,
   "close": 38.41,
   "stop": 37.05,
-  "done": false
+  "done": true,
+  "entry": 38.41,
+  "max_up": 0.78,
+  "hold": -0.89,
+  "rule": -3.54
  },
  {
   "date": "2026-12-02",
@@ -1068,7 +1421,11 @@
   "score": 62.3,
   "close": 428.31,
   "stop": 402.04,
-  "done": false
+  "done": true,
+  "entry": 425.6965,
+  "max_up": 2.51,
+  "hold": -2.92,
+  "rule": -2.92
  },
  {
   "date": "2026-12-02",
@@ -1077,7 +1434,11 @@
   "score": 63.8,
   "close": 191.7,
   "stop": 182.58,
-  "done": false
+  "done": true,
+  "entry": 190.87,
+  "max_up": 4.62,
+  "hold": -0.85,
+  "rule": -0.85
  },
  {
   "date": "2026-12-02",
@@ -1086,7 +1447,11 @@
   "score": 63.1,
   "close": 303.54,
   "stop": 292.23,
-  "done": false
+  "done": true,
+  "entry": 299.8333,
+  "max_up": 2.07,
+  "hold": -2.26,
+  "rule": -2.93
  },
  {
   "date": "2026-12-02",
@@ -1113,7 +1478,11 @@
   "score": 35.4,
   "close": 126.48,
   "stop": 117.61,
-  "done": false
+  "done": true,
+  "entry": 124.49,
+  "max_up": 4.96,
+  "hold": 0.74,
+  "rule": 0.74
  },
  {
   "date": "2026-12-02",
@@ -1122,7 +1491,11 @@
   "score": 34.6,
   "close": 9.3,
   "stop": 8.87,
-  "done": false
+  "done": true,
+  "entry": 9.25,
+  "max_up": 5.19,
+  "hold": -0.43,
+  "rule": -0.43
  },
  {
   "date": "2026-12-02",
@@ -1131,7 +1504,11 @@
   "score": 54.8,
   "close": 100.67,
   "stop": 98.19,
-  "done": false
+  "done": true,
+  "entry": 98.53,
+  "max_up": 1.58,
+  "hold": -3.16,
+  "rule": -0.34
  },
  {
   "date": "2026-12-02",
@@ -1140,7 +1517,11 @@
   "score": 44.6,
   "close": 36.43,
   "stop": 35.34,
-  "done": false
+  "done": true,
+  "entry": 36.15,
+  "max_up": 4.2,
+  "hold": 0.0,
+  "rule": 0.0
  },
  {
   "date": "2026-12-02",
@@ -1149,7 +1530,11 @@
   "score": 50.9,
   "close": 191.25,
   "stop": 180.15,
-  "done": false
+  "done": true,
+  "entry": 190.03,
+  "max_up": 7.54,
+  "hold": 6.94,
+  "rule": 6.94
  },
  {
   "date": "2026-12-02",
@@ -1158,6 +1543,10 @@
   "score": 64.2,
   "close": 3.35,
   "stop": 2.6,
-  "done": false
+  "done": true,
+  "entry": 3.5,
+  "max_up": 2.29,
+  "hold": -24.86,
+  "rule": -25.6
  }
 ]
