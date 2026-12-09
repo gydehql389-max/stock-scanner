@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-09",
+  "ticker": "011200.KS",
+  "name": "HMM",
+  "score": 53.9,
+  "close": 24850.0,
+  "stop": 23370.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-09",
+  "ticker": "086280.KS",
+  "name": "현대글로비스",
+  "score": 59.0,
+  "close": 222000.0,
+  "stop": 204250.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-09",
+  "ticker": "003090.KS",
+  "name": "대웅",
+  "score": 52.2,
+  "close": 17950.0,
+  "stop": 16644.0,
+  "done": false
+ },
+ {
   "date": "2026-12-08",
   "ticker": "004990.KS",
   "name": "롯데지주",
