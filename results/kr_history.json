@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-10",
+  "ticker": "173130.KQ",
+  "name": "오파스넷",
+  "score": 57.7,
+  "close": 8570.0,
+  "stop": 7790.0,
+  "done": false
+ },
+ {
   "date": "2026-12-09",
   "ticker": "011200.KS",
   "name": "HMM",
@@ -159,7 +168,11 @@
   "score": 60.7,
   "close": 4680.0,
   "stop": 4336.75,
-  "done": false
+  "done": true,
+  "entry": 4710.0,
+  "max_up": 12.53,
+  "hold": 8.28,
+  "rule": 10.0
  },
  {
   "date": "2026-12-03",
@@ -168,6 +181,10 @@
   "score": 50.2,
   "close": 10460.0,
   "stop": 9680.5,
-  "done": false
+  "done": true,
+  "entry": 10420.0,
+  "max_up": 8.45,
+  "hold": 7.2,
+  "rule": 7.2
  }
 ]
