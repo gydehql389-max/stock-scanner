@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-11",
+  "ticker": "IMMR",
+  "name": "Immersion Corporation",
+  "score": 59.6,
+  "close": 6.88,
+  "stop": 6.65,
+  "done": false
+ },
+ {
   "date": "2026-12-09",
   "ticker": "XPOF",
   "name": "Xponential Fitness, Inc. Class A",
