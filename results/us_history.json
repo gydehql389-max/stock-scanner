@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-15",
+  "ticker": "CV",
+  "name": "CapsoVision, Inc.",
+  "score": 66.3,
+  "close": 6.34,
+  "stop": 6.15,
+  "done": false
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "RNW",
+  "name": "ReNew Energy Global plc - Class A Shares",
+  "score": 53.9,
+  "close": 6.95,
+  "stop": 6.78,
+  "done": false
+ },
+ {
   "date": "2026-12-11",
   "ticker": "IMMR",
   "name": "Immersion Corporation",
