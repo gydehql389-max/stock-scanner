@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-15",
+  "ticker": "112040.KQ",
+  "name": "위메이드",
+  "score": 51.4,
+  "close": 16160.0,
+  "stop": 15333.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "038290.KQ",
+  "name": "마크로젠",
+  "score": 72.0,
+  "close": 12970.0,
+  "stop": 12150.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "010640.KS",
+  "name": "진양폴리",
+  "score": 62.6,
+  "close": 5150.0,
+  "stop": 4826.0,
+  "done": false
+ },
+ {
   "date": "2026-12-14",
   "ticker": "192080.KS",
   "name": "더블유게임즈",
@@ -87,7 +114,11 @@
   "score": 63.6,
   "close": 27300.0,
   "stop": 24415.0,
-  "done": false
+  "done": true,
+  "entry": 27300.0,
+  "max_up": 4.76,
+  "hold": -6.23,
+  "rule": -6.23
  },
  {
   "date": "2026-12-08",
@@ -96,7 +127,11 @@
   "score": 50.4,
   "close": 26500.0,
   "stop": 24462.5,
-  "done": false
+  "done": true,
+  "entry": 26200.0,
+  "max_up": 3.82,
+  "hold": -5.15,
+  "rule": -5.15
  },
  {
   "date": "2026-12-08",
@@ -105,7 +140,11 @@
   "score": 57.3,
   "close": 128200.0,
   "stop": 114950.0,
-  "done": false
+  "done": true,
+  "entry": 128300.0,
+  "max_up": 6.78,
+  "hold": -8.81,
+  "rule": -10.41
  },
  {
   "date": "2026-12-08",
@@ -114,7 +153,11 @@
   "score": 61.0,
   "close": 2515.0,
   "stop": 2265.75,
-  "done": false
+  "done": true,
+  "entry": 2485.0,
+  "max_up": 2.21,
+  "hold": 0.8,
+  "rule": 0.8
  },
  {
   "date": "2026-12-08",
@@ -123,7 +166,11 @@
   "score": 50.6,
   "close": 3990.0,
   "stop": 3728.75,
-  "done": false
+  "done": true,
+  "entry": 4025.0,
+  "max_up": 7.2,
+  "hold": 7.08,
+  "rule": 7.08
  },
  {
   "date": "2026-12-08",
@@ -132,7 +179,11 @@
   "score": 50.8,
   "close": 5490.0,
   "stop": 4940.0,
-  "done": false
+  "done": true,
+  "entry": 5560.0,
+  "max_up": 6.12,
+  "hold": -7.37,
+  "rule": -11.15
  },
  {
   "date": "2026-12-07",
