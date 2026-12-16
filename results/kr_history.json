@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-16",
+  "ticker": "035600.KQ",
+  "name": "KG이니시스",
+  "score": 53.2,
+  "close": 10090.0,
+  "stop": 9576.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-16",
+  "ticker": "051160.KQ",
+  "name": "지어소프트",
+  "score": 50.1,
+  "close": 18820.0,
+  "stop": 17689.0,
+  "done": false
+ },
+ {
   "date": "2026-12-15",
   "ticker": "112040.KQ",
   "name": "위메이드",
@@ -87,7 +105,11 @@
   "score": 53.9,
   "close": 24850.0,
   "stop": 23370.0,
-  "done": false
+  "done": true,
+  "entry": 24850.0,
+  "max_up": 1.01,
+  "hold": -9.05,
+  "rule": -5.96
  },
  {
   "date": "2026-12-09",
@@ -96,7 +118,11 @@
   "score": 59.0,
   "close": 222000.0,
   "stop": 204250.0,
-  "done": false
+  "done": true,
+  "entry": 221000.0,
+  "max_up": 1.13,
+  "hold": -3.39,
+  "rule": -3.39
  },
  {
   "date": "2026-12-09",
@@ -105,7 +131,11 @@
   "score": 52.2,
   "close": 17950.0,
   "stop": 16644.0,
-  "done": false
+  "done": true,
+  "entry": 17900.0,
+  "max_up": 0.56,
+  "hold": -6.98,
+  "rule": -7.02
  },
  {
   "date": "2026-12-08",
