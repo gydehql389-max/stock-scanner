@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-16",
+  "ticker": "PAYO",
+  "name": "Payoneer Global Inc.",
+  "score": 51.7,
+  "close": 7.22,
+  "stop": 7.05,
+  "done": false
+ },
+ {
   "date": "2026-12-15",
   "ticker": "CV",
   "name": "CapsoVision, Inc.",
@@ -33,7 +42,11 @@
   "score": 52.5,
   "close": 4.78,
   "stop": 4.52,
-  "done": false
+  "done": true,
+  "entry": 4.79,
+  "max_up": 8.56,
+  "hold": -2.92,
+  "rule": -5.69
  },
  {
   "date": "2026-12-03",
