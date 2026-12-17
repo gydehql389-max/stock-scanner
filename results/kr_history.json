@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-17",
+  "ticker": "003780.KS",
+  "name": "진양산업",
+  "score": 62.1,
+  "close": 9080.0,
+  "stop": 8160.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-17",
+  "ticker": "010640.KS",
+  "name": "진양폴리",
+  "score": 58.2,
+  "close": 5440.0,
+  "stop": 5092.0,
+  "done": false
+ },
+ {
   "date": "2026-12-16",
   "ticker": "035600.KQ",
   "name": "KG이니시스",
@@ -96,7 +114,11 @@
   "score": 57.7,
   "close": 8570.0,
   "stop": 7790.0,
-  "done": false
+  "done": true,
+  "entry": 8390.0,
+  "max_up": 15.49,
+  "hold": 0.0,
+  "rule": 10.0
  },
  {
   "date": "2026-12-09",
