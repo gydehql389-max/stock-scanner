@@ -1,19 +1,19 @@
 {
  "market": "us",
  "strategy": "소형주($0.1~$10) · 조용한 횡보 + 매집 흔적 + 5일선↗20일선 돌파",
- "updated": "2026-12-18 07:15",
- "data_date": "2026-12-17",
- "scanned": 4513,
+ "updated": "2026-12-19 07:12",
+ "data_date": "2026-12-18",
+ "scanned": 4506,
  "failed": 62,
- "seconds": 389,
+ "seconds": 334,
  "regime": [
   {
    "label": "돌파 + 조용한 횡보 + 매집 점수 50 이상 · 지수 상승장 (20일선 위)",
    "stats": {
-    "n": 790,
-    "hit10": 21.6,
+    "n": 789,
+    "hit10": 21.5,
     "hit20": 9.0,
-    "avg_max": 7.48,
+    "avg_max": 7.46,
     "win": 45.4,
     "avg_hold": 0.13,
     "rule_avg": 0.09,
@@ -26,11 +26,11 @@
     "n": 292,
     "hit10": 24.7,
     "hit20": 6.2,
-    "avg_max": 7.5,
+    "avg_max": 7.51,
     "win": 42.1,
-    "avg_hold": -1.19,
-    "rule_avg": -0.4,
-    "rule_win": 41.4
+    "avg_hold": -1.1,
+    "rule_avg": -0.35,
+    "rule_win": 41.8
    }
   }
  ],
@@ -38,21 +38,21 @@
   {
    "label": "아무 날이나 매수 (비교 기준)",
    "stats": {
-    "n": 822747,
+    "n": 823148,
     "hit10": 26.4,
     "hit20": 9.0,
     "avg_max": 9.24,
     "win": 47.1,
-    "avg_hold": 0.53
+    "avg_hold": 0.54
    }
   },
   {
    "label": "5일선↗20일선 돌파만 (횡보 조건 없이)",
    "stats": {
-    "n": 23597,
+    "n": 23596,
     "hit10": 25.0,
     "hit20": 8.1,
-    "avg_max": 8.08,
+    "avg_max": 8.07,
     "win": 46.4,
     "avg_hold": 0.09,
     "rule_avg": -0.03,
@@ -62,10 +62,10 @@
   {
    "label": "돌파 + 조용한 횡보",
    "stats": {
-    "n": 6911,
+    "n": 6910,
     "hit10": 22.1,
     "hit20": 7.1,
-    "avg_max": 7.43,
+    "avg_max": 7.42,
     "win": 46.4,
     "avg_hold": 0.15,
     "rule_avg": 0.01,
@@ -75,14 +75,14 @@
   {
    "label": "돌파 + 조용한 횡보 + 매집 점수 50 이상",
    "stats": {
-    "n": 1082,
-    "hit10": 22.5,
+    "n": 1081,
+    "hit10": 22.4,
     "hit20": 8.2,
     "avg_max": 7.48,
     "win": 44.5,
-    "avg_hold": -0.22,
-    "rule_avg": -0.04,
-    "rule_win": 42.4
+    "avg_hold": -0.2,
+    "rule_avg": -0.03,
+    "rule_win": 42.6
    }
   },
   {
@@ -114,27 +114,27 @@
   {
    "label": "돌파 + 조용한 횡보 · 주가 $1~5",
    "stats": {
-    "n": 3029,
+    "n": 3030,
     "hit10": 27.2,
     "hit20": 9.5,
     "avg_max": 8.46,
     "win": 45.3,
     "avg_hold": 0.19,
     "rule_avg": 0.15,
-    "rule_win": 39.1
+    "rule_win": 39.0
    }
   },
   {
    "label": "돌파 + 조용한 횡보 · 주가 $5~10",
    "stats": {
-    "n": 3793,
+    "n": 3791,
     "hit10": 17.5,
     "hit20": 4.8,
     "avg_max": 6.42,
     "win": 47.3,
     "avg_hold": 0.09,
     "rule_avg": -0.1,
-    "rule_win": 38.9
+    "rule_win": 39.0
    }
   }
  ],
@@ -158,24 +158,24 @@
     "n": 1890,
     "hit10": 20.7,
     "hit20": 7.6,
-    "avg_max": 7.46,
+    "avg_max": 7.47,
     "win": 45.2,
-    "avg_hold": 0.01,
-    "rule_avg": -0.13,
-    "rule_win": 40.8
+    "avg_hold": 0.02,
+    "rule_avg": -0.12,
+    "rule_win": 40.9
    }
   },
   {
    "label": "55~70점",
    "stats": {
-    "n": 546,
-    "hit10": 22.3,
+    "n": 545,
+    "hit10": 22.2,
     "hit20": 8.6,
-    "avg_max": 7.38,
-    "win": 44.1,
-    "avg_hold": -0.29,
-    "rule_avg": -0.17,
-    "rule_win": 42.3
+    "avg_max": 7.36,
+    "win": 44.0,
+    "avg_hold": -0.3,
+    "rule_avg": -0.16,
+    "rule_win": 42.4
    }
   },
   {

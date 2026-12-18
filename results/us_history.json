@@ -1,5 +1,41 @@
 [
  {
+  "date": "2026-12-18",
+  "ticker": "CTKB",
+  "name": "Cytek Biosciences, Inc.",
+  "score": 50.3,
+  "close": 6.74,
+  "stop": 6.41,
+  "done": false
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "PAYO",
+  "name": "Payoneer Global Inc.",
+  "score": 68.6,
+  "close": 7.22,
+  "stop": 7.06,
+  "done": false
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "PRLD",
+  "name": "Prelude Therapeutics Incorporated",
+  "score": 86.9,
+  "close": 4.8,
+  "stop": 4.08,
+  "done": false
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "XTIA",
+  "name": "XTI Aerospace, Inc.",
+  "score": 51.4,
+  "close": 1.0,
+  "stop": 0.74,
+  "done": false
+ },
+ {
   "date": "2026-12-17",
   "ticker": "PROF",
   "name": "Profound Medical Corp. - common stock",
@@ -60,7 +96,11 @@
   "score": 59.6,
   "close": 6.88,
   "stop": 6.65,
-  "done": false
+  "done": true,
+  "entry": 7.1,
+  "max_up": 32.96,
+  "hold": 32.82,
+  "rule": 10.0
  },
  {
   "date": "2026-12-09",

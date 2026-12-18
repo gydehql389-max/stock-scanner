@@ -457,7 +457,6 @@ AXTA,,Axalta Coating Systems Ltd. Common Share,US,NYS
 AXTI,,AXT Inc,US,NAS
 AYA,,Aya Gold & Silver Inc. - Common Shares,US,NAS
 AYI,,Acuity Inc.,US,NYS
-AYTU,,"Aytu BioPharma, Inc.",US,NAS
 AZ,,A2Z Cust2Mate Solutions Corp. - Common S,US,NAS
 AZI,,Autozi Internet Technology (Global) Ltd.,US,NAS
 AZN,,AstraZeneca PLC,US,NYS
@@ -524,7 +523,6 @@ BCX,,BlackRock Resources Common Shares of Ben,US,NYS
 BDAI,,"Biddance AI Systems, Inc. - Class A Ordi",US,NAS
 BDC,,Belden Inc,US,NYS
 BDCI,,BTC Development Corp. - Class A,US,NAS
-BDCZ,,ETRACS MarketVector Business Development,US,AMS
 BDL,,"Flanigan's Enterprises, Inc.",US,AMS
 BDSX,,"Biodesix, Inc.",US,NAS
 BDTX,,"Black Diamond Therapeutics, Inc.",US,NAS
@@ -953,7 +951,6 @@ CNA,,CNA Financial Corporation,US,NYS
 CNC,,Centene Corporation,US,NYS
 CNCK,,Coincheck Group N.V. -,US,NAS
 CNDT,,Conduent Incorporated,US,NAS
-CNET,,ZW Data Action Technologies Inc.,US,NAS
 CNH,,CNH Industrial N.V. Common Shares,US,NYS
 CNI,,Canadian National Railway Company,US,NYS
 CNK,,"Cinemark Holdings Inc Cinemark Holdings,",US,NYS
@@ -1092,6 +1089,7 @@ CTRM,,Castor Maritime Inc. - Common Shares,US,NAS
 CTRN,,"Citi Trends, Inc.",US,NAS
 CTS,,CTS Corporation,US,NYS
 CTSH,,Cognizant Technology Solutions Corporati,US,NAS
+CTSO,,Cytosorbents Corporation,US,NAS
 CTVA,,"Corteva, Inc.",US,NYS
 CTW,,CTW - Class A,US,NAS
 CTY,,"City Therapeutics, Inc.",US,NAS
@@ -1370,7 +1368,6 @@ ELV,,"Elevance Health, Inc.",US,NYS
 ELVA,,Electrovaya Inc. - Common Shares,US,NAS
 ELVN,,"Enliven Therapeutics, Inc.",US,NAS
 ELVR,,Elevra Lithium Limited - American Deposi,US,NAS
-ELWT,,"Elauwit Connection, Inc.",US,NAS
 EMA,,Emera Incorporated Common Shares,US,NYS
 EMAT,,Evolution Metals & Technologies Corp.,US,NAS
 EMBC,,Embecta Corp.,US,NAS
@@ -1998,7 +1995,6 @@ HUBB,,Hubbell Inc,US,NYS
 HUBS,,"HubSpot, Inc.",US,NYS
 HUCK,,"Huckleberry.ai, Inc.",US,NAS
 HUDI,,"Huadi International Group Co., Ltd. -",US,NAS
-HUHU,,HUHUTECH International Group Inc. -,US,NAS
 HUM,,Humana Inc.,US,NYS
 HUN,,Huntsman Corporation,US,NYS
 HURA,,"TuHURA Biosciences, Inc.",US,NAS
@@ -2085,7 +2081,6 @@ IMTX,,Immatics N.V. -,US,NAS
 IMUX,,"Immunic, Inc.",US,NAS
 IMVT,,"Immunovant, Inc.",US,NAS
 IMXI,,"International Money Express, Inc.",US,NAS
-INAB,,"IN8bio, Inc.",US,NAS
 INBK,,First Internet Bancorp,US,NAS
 INBS,,Intelligent Bio Solutions Inc.,US,NAS
 INBX,,"Inhibrx Biosciences, Inc.",US,NAS
@@ -2153,7 +2148,6 @@ IPX,,IperionX Limited - American Depositary S,US,NAS
 IQV,,"IQVIA Holdings, Inc.",US,NYS
 IR,,Ingersoll Rand Inc.,US,NYS
 IRD,,"Opus Genetics, Inc.",US,NAS
-IRDM,,Iridium Communications Inc,US,NAS
 IREN,,IREN Limited -,US,NAS
 IRLA,,IRulya Therapeutics Inc.,US,NAS
 IRM,,Iron Mountain Incorporated (Delaware)Com,US,NYS
@@ -2207,7 +2201,7 @@ JCTC,,Jewett-Cameron Trading Company - Common ,US,NAS
 JDZG,,JIADE LIMITED - Class A,US,NAS
 JEF,,Jefferies Financial Group Inc.,US,NYS
 JELD,,"JELD-WEN Holding, Inc.",US,NYS
-JEM,,707 Cayman Holdings Limited -,US,NAS
+JEM,,707 Cayman Holdings Limited - Class A,US,NAS
 JHX,,James Hardie Industries plc.,US,NYS
 JILL,,"J. Jill, Inc.",US,NYS
 JJSF,,J & J Snack Foods Corp.,US,NAS
@@ -4174,7 +4168,6 @@ UAVS,,"AgEagle Aerial Systems, Inc.",US,AMS
 UBER,,"Uber Technologies, Inc.",US,NYS
 UBS,,UBS Group AG Registered,US,NYS
 UCAR,,U Power Limited - Class A,US,NAS
-UCIB,,ETRACS UBS Bloomberg Constant Maturity C,US,AMS
 UCTT,,"Ultra Clean Holdings, Inc.",US,NAS
 UDR,,"UDR, Inc.",US,NYS
 UE,,Urban Edge Properties Common Shares of B,US,NYS
