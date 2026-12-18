@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-18",
+  "ticker": "192080.KS",
+  "name": "더블유게임즈",
+  "score": 57.4,
+  "close": 63000.0,
+  "stop": 58805.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "052460.KQ",
+  "name": "아이크래프트",
+  "score": 57.7,
+  "close": 10040.0,
+  "stop": 8664.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "021040.KQ",
+  "name": "대호특수강",
+  "score": 60.2,
+  "close": 2380.0,
+  "stop": 2185.0,
+  "done": false
+ },
+ {
   "date": "2026-12-17",
   "ticker": "003780.KS",
   "name": "진양산업",
