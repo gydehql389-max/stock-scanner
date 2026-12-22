@@ -11,6 +11,7 @@ AAPG,,Ascentage Pharma Group International - A,US,NAS
 AAPL,,Apple Inc.,US,NAS
 AARD,,"Aardvark Therapeutics, Inc.",US,NAS
 AASE,,Agassi Sports Entertainment Corp. - Comm,US,NAS
+AATD,,"Serapha Bio, Inc.",US,NAS
 AAUC,,Allied Gold Corporation Common Shares,US,NYS
 ABAT,,American Battery Technology Company,US,NAS
 ABBV,,AbbVie Inc.,US,NYS
@@ -21,7 +22,6 @@ ABG,,Asbury Automotive Group Inc,US,NYS
 ABLV,,Able View Global Inc. - Class B,US,NAS
 ABM,,ABM Industries Incorporated,US,NYS
 ABNB,,"Airbnb, Inc.",US,NAS
-ABOS,,"Acumen Pharmaceuticals, Inc.",US,NAS
 ABSI,,Absci Corporation,US,NAS
 ABT,,Abbott Laboratories,US,NYS
 ABTC,,American Bitcoin Corp.,US,NAS
@@ -630,7 +630,6 @@ BODI,,"The Beachbody Company, Inc.",US,NAS
 BOF,,BranchOut Food Inc.,US,NAS
 BOH,,Bank of Hawaii Corporation,US,NYS
 BOKF,,BOK Financial Corporation,US,NAS
-BOLD,,"Serapha Bio, Inc.",US,NAS
 BOLT,,"Bolt Biotherapeutics, Inc.",US,NAS
 BON,,Bon Natural Life Limited - Class A,US,NAS
 BOOM,,DMC Global Inc.,US,NAS
@@ -645,7 +644,6 @@ BPOP,,"Popular, Inc.",US,NAS
 BPRN,,"Princeton Bancorp, Inc.",US,NAS
 BQ,,Boqii Holding Limited Class A,US,AMS
 BR,,"Broadridge Financial Solutions, Inc.",US,NYS
-BRAG,,Bragg Gaming Group Inc. - Common Shares,US,NAS
 BRAI,,Braiin Limited,US,NAS
 BRBI,,BRBI BR Partners S.A. - ADSs,US,NAS
 BRBR,,"BellRing Brands, Inc.",US,NYS
@@ -885,6 +883,7 @@ CIEN,,Ciena Corporation,US,NYS
 CIFR,,Cipher Digital Inc.,US,NAS
 CIG-C,,Comp En De Mn Cemig ADS American Deposit,US,NYS
 CIGI,,Colliers International Group Inc.  - Sub,US,NAS
+CIGL,,Concorde International Group Ltd - Class,US,NAS
 CIIT,,"Tianci International, Inc.",US,NAS
 CIM,,Chimera Investment Corporation,US,NYS
 CINF,,Cincinnati Financial Corporation,US,NAS
@@ -1378,6 +1377,7 @@ EMR,,Emerson Electric Company,US,NYS
 ENB,,Enbridge Inc,US,NYS
 ENGN,,enGene Therapeutics Inc.,US,NAS
 ENGS,,Energys Group Limited -,US,NAS
+ENGY,,"Expion Energy, Inc.",US,NAS
 ENHA,,Enhanced Group Inc. Class A,US,NYS
 ENJ,,"Entergy New Orleans, LLC First Mortgage ",US,NYS
 ENLT,,Enlight Renewable Energy Ltd. -,US,NAS
@@ -1482,7 +1482,6 @@ EXPE,,"Expedia Group, Inc.",US,NAS
 EXPO,,"Exponent, Inc.",US,NAS
 EXR,,Extra Space Storage Inc,US,NYS
 EXTR,,"Extreme Networks, Inc.",US,NAS
-EXYN,,"Exyn Technologies, Inc.",US,NAS
 EYE,,"National Vision Holdings, Inc.",US,NAS
 EZGO,,EZGO Technologies Ltd. -,US,NAS
 EZPW,,"EZCORP, Inc. - Class A Non-Voting",US,NAS
@@ -2124,6 +2123,7 @@ INVA,,"Innoviva, Inc.",US,NAS
 INVE,,"INVE Technologies, Inc.",US,NAS
 INVH,,Invitation Homes Inc.,US,NYS
 INVX,,"Innovex International, Inc.",US,NYS
+INVZ,,Innoviz Technologies Ltd. - Ordinary sha,US,NAS
 IOND,,Ionic Digital Inc.,US,NAS
 IONQ,,"IonQ, Inc.",US,NYS
 IONS,,"Ionis Pharmaceuticals, Inc.",US,NAS
@@ -2388,7 +2388,6 @@ LGND,,Ligand Pharmaceuticals Incorporated,US,NAS
 LGPS,,LogProstyle Inc. Common Shares,US,AMS
 LGVN,,Longeveron Inc. - Class A Common stock,US,NAS
 LH,,Labcorp Holdings Inc.,US,NYS
-LHAI,,Linkhome Holdings Inc. - Common stock,US,NAS
 LHSW,,Lianhe Sowell International Group Ltd - ,US,NAS
 LHX,,"L3Harris Technologies, Inc.",US,NYS
 LICN,,Lichen International Limited - Class A,US,NAS
@@ -3516,7 +3515,6 @@ RPC,,"Ridgepost Capital, Inc. Class A",US,NYS
 RPD,,"Rapid7, Inc.",US,NAS
 RPM,,RPM International Inc.,US,NYS
 RPRX,,Royalty Pharma plc - Class A,US,NAS
-RR,,Richtech Robotics Inc.,US,NAS
 RRBI,,"Red River Bancshares, Inc.",US,NAS
 RRC,,Range Resources Corporation,US,NYS
 RRGB,,"Red Robin Gourmet Burgers, Inc.",US,NAS
@@ -3962,7 +3960,6 @@ TEAM,,Atlassian Corporation,US,NAS
 TECK,,Teck Resources Ltd,US,NYS
 TECX,,"Tectonic Therapeutic, Inc.",US,NAS
 TEL,,TE Connectivity plc,US,NYS
-TELO,,"Telomir Pharmaceuticals, Inc.",US,NAS
 TEM,,"Tempus AI, Inc.",US,NAS
 TEN,,Tsakos Energy Navigation Ltd Common Shar,US,NYS
 TENB,,"Tenable Holdings, Inc.",US,NAS
@@ -4273,6 +4270,7 @@ VISN,,"Vistance Networks, Inc.",US,NAS
 VITL,,"Vital Farms, Inc.",US,NAS
 VIVK,,"Vivakor, Inc.",US,NAS
 VIVO,,VivoPower PLC - Class A,US,NAS
+VIVS,,"VivoSim Labs, Inc.",US,NAS
 VJET,,"Flyte Aviation, Inc.",US,AMS
 VKTX,,"Viking Therapeutics, Inc.",US,NAS
 VLGEA,,"Village Super Market, Inc.",US,NAS
@@ -4485,7 +4483,6 @@ XPER,,Xperi Inc.,US,NYS
 XPL,,Solitario Resources Corp.,US,AMS
 XPO,,"XPO, Inc.",US,NYS
 XPOF,,"Xponential Fitness, Inc. Class A",US,NYS
-XPON,,"Expion Energy, Inc.",US,NAS
 XPRO,,Expro Ltd,US,NYS
 XRAY,,DENTSPLY SIRONA Inc.,US,NAS
 XRN,,Chiron Real Estate Inc.,US,NYS

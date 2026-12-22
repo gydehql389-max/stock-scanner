@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-22",
+  "ticker": "PTON",
+  "name": "Peloton Interactive, Inc.",
+  "score": 52.2,
+  "close": 5.71,
+  "stop": 5.5,
+  "done": false
+ },
+ {
   "date": "2026-12-21",
   "ticker": "CURI",
   "name": "CuriosityStream Inc.",
@@ -87,7 +96,11 @@
   "score": 66.3,
   "close": 6.34,
   "stop": 6.15,
-  "done": false
+  "done": true,
+  "entry": 6.32,
+  "max_up": 8.54,
+  "hold": 5.7,
+  "rule": 5.7
  },
  {
   "date": "2026-12-15",
@@ -96,7 +109,11 @@
   "score": 53.9,
   "close": 6.95,
   "stop": 6.78,
-  "done": false
+  "done": true,
+  "entry": 6.94,
+  "max_up": 0.29,
+  "hold": 0.0,
+  "rule": 0.0
  },
  {
   "date": "2026-12-11",
