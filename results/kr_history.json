@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-22",
+  "ticker": "0126Z0.KS",
+  "name": "삼성에피스홀딩스",
+  "score": 58.2,
+  "close": 403000.0,
+  "stop": 380000.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-22",
+  "ticker": "072710.KS",
+  "name": "농심홀딩스",
+  "score": 53.4,
+  "close": 100000.0,
+  "stop": 91390.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-22",
+  "ticker": "002870.KS",
+  "name": "신풍",
+  "score": 60.2,
+  "close": 1287.0,
+  "stop": 1199.85,
+  "done": false
+ },
+ {
   "date": "2026-12-21",
   "ticker": "003780.KS",
   "name": "진양산업",
@@ -78,7 +105,11 @@
   "score": 51.4,
   "close": 16160.0,
   "stop": 15333.0,
-  "done": false
+  "done": true,
+  "entry": 18380.0,
+  "max_up": 0.11,
+  "hold": -9.36,
+  "rule": -16.58
  },
  {
   "date": "2026-12-15",
@@ -87,7 +118,11 @@
   "score": 72.0,
   "close": 12970.0,
   "stop": 12150.5,
-  "done": false
+  "done": true,
+  "entry": 12860.0,
+  "max_up": 81.96,
+  "hold": 68.35,
+  "rule": 10.0
  },
  {
   "date": "2026-12-15",
@@ -96,7 +131,11 @@
   "score": 62.6,
   "close": 5150.0,
   "stop": 4826.0,
-  "done": false
+  "done": true,
+  "entry": 5040.0,
+  "max_up": 32.34,
+  "hold": 24.8,
+  "rule": -4.25
  },
  {
   "date": "2026-12-14",
