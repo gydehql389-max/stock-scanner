@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-23",
+  "ticker": "PTON",
+  "name": "Peloton Interactive, Inc.",
+  "score": 57.0,
+  "close": 5.76,
+  "stop": 5.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-23",
+  "ticker": "SCZM",
+  "name": "Santacruz Silver Mining Ltd. - Common Sh",
+  "score": 51.5,
+  "close": 8.56,
+  "stop": 7.88,
+  "done": false
+ },
+ {
   "date": "2026-12-22",
   "ticker": "PTON",
   "name": "Peloton Interactive, Inc.",
