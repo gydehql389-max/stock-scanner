@@ -1,5 +1,41 @@
 [
  {
+  "date": "2026-12-24",
+  "ticker": "011210.KS",
+  "name": "현대위아",
+  "score": 57.1,
+  "close": 55000.0,
+  "stop": 52060.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-24",
+  "ticker": "002020.KS",
+  "name": "코오롱",
+  "score": 52.9,
+  "close": 24550.0,
+  "stop": 23227.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-24",
+  "ticker": "003200.KS",
+  "name": "일신방직",
+  "score": 57.4,
+  "close": 13330.0,
+  "stop": 11770.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-24",
+  "ticker": "474610.KQ",
+  "name": "RF시스템즈",
+  "score": 60.1,
+  "close": 9080.0,
+  "stop": 8369.5,
+  "done": false
+ },
+ {
   "date": "2026-12-23",
   "ticker": "415640.KS",
   "name": "KB발해인프라",
@@ -114,7 +150,11 @@
   "score": 62.1,
   "close": 9080.0,
   "stop": 8160.5,
-  "done": false
+  "done": true,
+  "entry": 9150.0,
+  "max_up": 11.8,
+  "hold": -7.43,
+  "rule": 10.0
  },
  {
   "date": "2026-12-17",
@@ -123,7 +163,11 @@
   "score": 58.2,
   "close": 5440.0,
   "stop": 5092.0,
-  "done": false
+  "done": true,
+  "entry": 5580.0,
+  "max_up": 19.53,
+  "hold": -4.48,
+  "rule": 10.0
  },
  {
   "date": "2026-12-16",
