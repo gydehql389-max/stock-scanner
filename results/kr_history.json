@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-28",
+  "ticker": "0126Z0.KS",
+  "name": "삼성에피스홀딩스",
+  "score": 58.4,
+  "close": 449000.0,
+  "stop": 403750.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-28",
+  "ticker": "039860.KQ",
+  "name": "나노엔텍",
+  "score": 53.3,
+  "close": 5310.0,
+  "stop": 4949.5,
+  "done": false
+ },
+ {
   "date": "2026-12-24",
   "ticker": "011210.KS",
   "name": "현대위아",
@@ -123,7 +141,11 @@
   "score": 57.4,
   "close": 63000.0,
   "stop": 58805.0,
-  "done": false
+  "done": true,
+  "entry": 63300.0,
+  "max_up": 1.9,
+  "hold": -2.05,
+  "rule": -2.05
  },
  {
   "date": "2026-12-18",
@@ -132,7 +154,11 @@
   "score": 57.7,
   "close": 10040.0,
   "stop": 8664.0,
-  "done": false
+  "done": true,
+  "entry": 10300.0,
+  "max_up": 4.56,
+  "hold": -15.63,
+  "rule": -15.88
  },
  {
   "date": "2026-12-18",
@@ -141,7 +167,11 @@
   "score": 60.2,
   "close": 2380.0,
   "stop": 2185.0,
-  "done": false
+  "done": true,
+  "entry": 2355.0,
+  "max_up": 0.0,
+  "hold": -30.23,
+  "rule": -7.22
  },
  {
   "date": "2026-12-17",
