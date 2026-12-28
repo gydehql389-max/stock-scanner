@@ -51,7 +51,11 @@
   "score": 50.3,
   "close": 6.74,
   "stop": 6.41,
-  "done": false
+  "done": true,
+  "entry": 6.83,
+  "max_up": 1.32,
+  "hold": -0.73,
+  "rule": -0.73
  },
  {
   "date": "2026-12-18",
@@ -60,7 +64,11 @@
   "score": 68.6,
   "close": 7.22,
   "stop": 7.06,
-  "done": false
+  "done": true,
+  "entry": 7.2,
+  "max_up": 0.42,
+  "hold": 0.28,
+  "rule": 0.28
  },
  {
   "date": "2026-12-18",
@@ -69,7 +77,11 @@
   "score": 86.9,
   "close": 4.8,
   "stop": 4.08,
-  "done": false
+  "done": true,
+  "entry": 4.8,
+  "max_up": 5.21,
+  "hold": -7.29,
+  "rule": -14.97
  },
  {
   "date": "2026-12-18",
@@ -78,7 +90,11 @@
   "score": 51.4,
   "close": 1.0,
   "stop": 0.74,
-  "done": false
+  "done": true,
+  "entry": 0.96,
+  "max_up": 13.54,
+  "hold": 6.25,
+  "rule": 10.0
  },
  {
   "date": "2026-12-17",
