@@ -135,6 +135,7 @@ AHCO,,AdaptHealth Corp.,US,NAS
 AHMA,,Ambitions Enterprise Management Co. L.L.,US,NAS
 AHR,,"American Healthcare REIT, Inc.",US,NYS
 AI,,"C3.ai, Inc. Class A",US,NYS
+AIAI,,AIAI Holdings Corporation - Class A comm,US,NAS
 AIB,,AIB Data Centers Inc.,US,AMS
 AIBZ,,Bitzero Holdings Inc. - Common Shares,US,NAS
 AIFA,,"All In FutureTech Alliance, Inc.",US,NAS
@@ -320,6 +321,7 @@ ARCT,,Arcturus Therapeutics Holdings Inc.,US,NAS
 ARDT,,"Ardent Health, Inc.",US,NYS
 ARDX,,"Ardelyx, Inc.",US,NAS
 ARE,,"Alexandria Real Estate Equities, Inc.",US,NYS
+AREC,,American Resources Corporation,US,NAS
 ARES,,Ares Management Corporation Class A,US,NYS
 ARHS,,"Arhaus, Inc.",US,NAS
 ARIS,,Aris Mining Corporation Common Shares,US,NYS
@@ -600,6 +602,7 @@ BLKB,,"Blackbaud, Inc.",US,NAS
 BLLN,,"BillionToOne, Inc. - Class A common stoc",US,NAS
 BLMN,,"Bloomin' Brands, Inc.",US,NAS
 BLND,,"Blend Labs, Inc. Class A",US,NYS
+BLNK,,Blink Energy Co.,US,NAS
 BLSH,,Bullish,US,NYS
 BLSM,,"BlossomHill Therapeutics, Inc.",US,NAS
 BLX,,"Bladex, Inc. Class E",US,NYS
@@ -1316,7 +1319,6 @@ EDRY,,EuroDry Ltd. - Common Shares,US,NAS
 EDSA,,"Edesa Biotech, Inc. - Common Shares",US,NAS
 EDTK,,Skillful Craftsman Education Technology ,US,NAS
 EDU,,New Oriental Education & Technology Grou,US,NYS
-EDUC,,Educational Development Corporation,US,NAS
 EDVA,,"Endovia Health Sciences, Inc.",US,AMS
 EE,,"Excelerate Energy, Inc. Class A",US,NYS
 EEFT,,"Euronet Worldwide, Inc.",US,NAS
@@ -1341,6 +1343,7 @@ EHC,,Encompass Health Corporation,US,NYS
 EHGO,,Eshallgo International Inc - Class A,US,NAS
 EHLD,,Euroholdings Ltd.,US,NAS
 EIG,,Employers Holdings Inc,US,NYS
+EIGQ,,"EigenQ Holdings, Inc.",US,NAS
 EIKN,,"Eikon Therapeutics, Inc.",US,NAS
 EIX,,Edison International,US,NYS
 EJH,,E-Home Household Service Holdings Limite,US,NAS
@@ -1761,6 +1764,7 @@ GLOO,,"Gloo Holdings, Inc.",US,NAS
 GLPI,,"Gaming and Leisure Properties, Inc.",US,NAS
 GLRE,,"Greenlight Reinsurance, Ltd. - Class A",US,NAS
 GLSI,,"Greenwich LifeSciences, Inc. - Common st",US,NAS
+GLTK,,GlobalTech Corporation,US,NAS
 GLU,,Gabelli Global Utility Common Shares of ,US,AMS
 GLUE,,"Monte Rosa Therapeutics, Inc.",US,NAS
 GLW,,Corning Incorporated,US,NYS
@@ -1950,6 +1954,7 @@ HOUR,,"Hour Loop, Inc. - common stock",US,NAS
 HOV,,"Hovnanian Enterprises, Inc. Class A",US,NYS
 HOVR,,New Horizon Aircraft Ltd. - Class A,US,NAS
 HP,,"Helmerich & Payne, Inc.",US,NYS
+HPAI,,Helport AI Limited -,US,NAS
 HPE,,Hewlett Packard Enterprise Company,US,NYS
 HPK,,"HighPeak Energy, Inc.",US,NAS
 HPP,,"Hudson Pacific Properties, Inc.",US,NYS
@@ -1975,11 +1980,11 @@ HSLV,,Highlander Silver Corp. Common Shares,US,AMS
 HST,,"Host Hotels & Resorts, Inc.",US,NAS
 HSTM,,"HealthStream, Inc.",US,NAS
 HSY,,The Hershey Company,US,NYS
-HTCO,,High-Trend International Group - Class A,US,NAS
 HTCR,,"Heartcore Enterprises, Inc.",US,NAS
 HTFL,,"Heartflow, Inc.",US,NAS
 HTGC,,"Hercules Capital, Inc.",US,NYS
 HTH,,Hilltop Holdings Inc.,US,NYS
+HTI,,High-Trend International Group - Class A,US,NAS
 HTLD,,"Heartland Express, Inc.",US,NAS
 HTLM,,HomesToLife Ltd -,US,NAS
 HTO,,H2O America,US,NAS
@@ -2217,7 +2222,6 @@ JPM,,JP Morgan Chase & Co.,US,NYS
 JRSH,,"Jerash Holdings (US), Inc.",US,NAS
 JRVR,,"James River Group Holdings, Inc.",US,NAS
 JSPR,,"Jasper Therapeutics, Inc.",US,NAS
-JTAI,,Jet.AI Inc.,US,NAS
 JVA,,"Coffee Holding Co., Inc.",US,NAS
 JWEL,,Jowell Global Ltd. -,US,NAS
 JXG,,JX Luxventure Group Inc.,US,NAS
@@ -2236,6 +2240,7 @@ KBDC,,"Kayne Anderson BDC, Inc.",US,NYS
 KBH,,KB Home,US,NYS
 KBON,,Karbon Capital Partners Corp. - Class A,US,NAS
 KBR,,"KBR, Inc.",US,NYS
+KBR-V,,"KBR, Inc.",US,NYS
 KBSX,,FST Corp. -,US,NAS
 KD,,"Kyndryl Holdings, Inc.",US,NYS
 KDK,,"Kodiak AI, Inc.",US,NAS
@@ -2262,7 +2267,6 @@ KIDS,,OrthoPediatrics Corp.,US,NAS
 KIDZ,,KIDZ AI Inc.,US,NAS
 KIM,,Kimco Realty Corporation (HC),US,NYS
 KINS,,"Kingstone Companies, Inc",US,NAS
-KITT,,"Nauticus Robotics, Inc. - Common stock",US,NAS
 KKR,,KKR & Co. Inc.,US,NYS
 KLAC,,KLA Corporation,US,NAS
 KLAR,,Klarna Group plc,US,NYS
@@ -3653,6 +3657,7 @@ SGHC,,Super Group (SGHC) Limited,US,NYS
 SGHT,,"Sight Sciences, Inc.",US,NAS
 SGI,,Somnigroup International Inc.,US,NYS
 SGLD,,Scorpio Gold Corporation,US,NAS
+SGLY,,Compower Ltd.,US,NAS
 SGML,,Sigma Lithium Corporation - common share,US,NAS
 SGMT,,Sagimet Biosciences Inc. - Series A,US,NAS
 SGP,,"SpyGlass Pharma, Inc.",US,NAS
@@ -3708,7 +3713,6 @@ SKYQ,,Sky Quarry Inc.,US,NAS
 SKYW,,"SkyWest, Inc.",US,NAS
 SLAB,,"Silicon Laboratories, Inc.",US,NAS
 SLB,,SLB Limited Common Shares,US,NYS
-SLBT,,SL Science Holding Limited -,US,NAS
 SLDB,,Solid Biosciences Inc.,US,NAS
 SLDE,,"Slide Insurance Holdings, Inc.",US,NAS
 SLDP,,"Solid Power, Inc.",US,NAS
@@ -3745,7 +3749,6 @@ SMR,,NuScale Power Corporation Class A,US,NYS
 SMRT,,"SmartRent, Inc. Class A",US,NYS
 SMSI,,"Smith Micro Software, Inc.",US,NAS
 SMTC,,Semtech Corporation,US,NAS
-SMTI,,Sanara MedTech Inc.,US,NAS
 SMTK,,"SmartKem, Inc.",US,NAS
 SMWB,,Similarweb Ltd.,US,NYS
 SMX,,SMX (Security Matters) Public Limited Co,US,NAS
@@ -4153,6 +4156,7 @@ TY,,Tri Continental Corporation,US,NYS
 TYG,,Tortoise Energy Infrastructure Corporati,US,NYS
 TYL,,"Tyler Technologies, Inc.",US,NYS
 TYRA,,"Tyra Biosciences, Inc.",US,NAS
+TZIC-V,,"Trinzic, Inc.",US,NYS
 TZOO,,Travelzoo,US,NAS
 UA,,"Under Armour, Inc. Class C",US,NYS
 UAA,,"Under Armour, Inc. Class A",US,NYS
@@ -4301,7 +4305,6 @@ VRCA,,Verrica Pharmaceuticals Inc.,US,NAS
 VRDN,,"Viridian Therapeutics, Inc.",US,NAS
 VREX,,Varex Imaging Corporation,US,NAS
 VRM,,"Vroom, Inc.",US,NAS
-VRNS,,"Varonis Systems, Inc.",US,NAS
 VRRM,,Verra Mobility Corporation,US,NAS
 VRSA,,Versa Bancorp,US,NAS
 VRSK,,"Verisk Analytics, Inc.",US,NAS

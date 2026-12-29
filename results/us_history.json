@@ -42,7 +42,11 @@
   "score": 51.7,
   "close": 2.67,
   "stop": 2.52,
-  "done": false
+  "done": true,
+  "entry": 2.7,
+  "max_up": 8.15,
+  "hold": 1.11,
+  "rule": 1.11
  },
  {
   "date": "2026-12-18",
