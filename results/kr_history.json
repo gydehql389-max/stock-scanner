@@ -1,5 +1,86 @@
 [
  {
+  "date": "2026-12-29",
+  "ticker": "140410.KQ",
+  "name": "메지온",
+  "score": 53.4,
+  "close": 81900.0,
+  "stop": 71820.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-29",
+  "ticker": "466100.KQ",
+  "name": "클로봇",
+  "score": 57.9,
+  "close": 28700.0,
+  "stop": 26980.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-29",
+  "ticker": "060720.KQ",
+  "name": "KH바텍",
+  "score": 59.7,
+  "close": 20750.0,
+  "stop": 18867.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-29",
+  "ticker": "170920.KQ",
+  "name": "엘티씨",
+  "score": 51.6,
+  "close": 45000.0,
+  "stop": 42370.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-29",
+  "ticker": "054950.KQ",
+  "name": "제이브이엠",
+  "score": 58.5,
+  "close": 28500.0,
+  "stop": 26932.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-29",
+  "ticker": "051160.KQ",
+  "name": "지어소프트",
+  "score": 54.3,
+  "close": 19700.0,
+  "stop": 18477.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-29",
+  "ticker": "064550.KQ",
+  "name": "바이오니아",
+  "score": 59.7,
+  "close": 9530.0,
+  "stop": 8597.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-29",
+  "ticker": "240550.KQ",
+  "name": "동방메디컬",
+  "score": 54.2,
+  "close": 7340.0,
+  "stop": 6830.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-29",
+  "ticker": "092300.KQ",
+  "name": "현우산업",
+  "score": 60.0,
+  "close": 3715.0,
+  "stop": 3353.5,
+  "done": false
+ },
+ {
   "date": "2026-12-28",
   "ticker": "0126Z0.KS",
   "name": "삼성에피스홀딩스",
@@ -132,7 +213,11 @@
   "score": 56.9,
   "close": 9480.0,
   "stop": 8930.0,
-  "done": false
+  "done": true,
+  "entry": 9700.0,
+  "max_up": 5.46,
+  "hold": -9.9,
+  "rule": -7.94
  },
  {
   "date": "2026-12-18",
