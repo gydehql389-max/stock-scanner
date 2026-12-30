@@ -1,5 +1,86 @@
 [
  {
+  "date": "2026-12-30",
+  "ticker": "068270.KS",
+  "name": "셀트리온",
+  "score": 58.0,
+  "close": 232500.0,
+  "stop": 216125.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "0126Z0.KS",
+  "name": "삼성에피스홀딩스",
+  "score": 58.0,
+  "close": 490000.0,
+  "stop": 435100.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "000250.KQ",
+  "name": "삼천당제약",
+  "score": 60.8,
+  "close": 261000.0,
+  "stop": 244150.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "068760.KQ",
+  "name": "셀트리온제약",
+  "score": 58.4,
+  "close": 44850.0,
+  "stop": 41507.01,
+  "done": false
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "078600.KQ",
+  "name": "대주전자재료",
+  "score": 50.4,
+  "close": 121200.0,
+  "stop": 114760.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "035900.KQ",
+  "name": "JYP Ent.",
+  "score": 62.8,
+  "close": 53300.0,
+  "stop": 50540.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "223250.KQ",
+  "name": "드림씨아이에스",
+  "score": 51.3,
+  "close": 5990.0,
+  "stop": 5320.0,
+  "done": false
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "380550.KQ",
+  "name": "뉴로핏",
+  "score": 59.1,
+  "close": 8500.0,
+  "stop": 8008.5,
+  "done": false
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "476040.KQ",
+  "name": "오가노이드사이언스",
+  "score": 54.4,
+  "close": 12860.0,
+  "stop": 12074.5,
+  "done": false
+ },
+ {
   "date": "2026-12-29",
   "ticker": "140410.KQ",
   "name": "메지온",
@@ -186,7 +267,11 @@
   "score": 58.2,
   "close": 403000.0,
   "stop": 380000.0,
-  "done": false
+  "done": true,
+  "entry": 415000.0,
+  "max_up": 19.76,
+  "hold": 18.07,
+  "rule": 10.0
  },
  {
   "date": "2026-12-22",
@@ -195,7 +280,11 @@
   "score": 53.4,
   "close": 100000.0,
   "stop": 91390.0,
-  "done": false
+  "done": true,
+  "entry": 99100.0,
+  "max_up": 5.75,
+  "hold": -0.71,
+  "rule": -0.71
  },
  {
   "date": "2026-12-22",
@@ -204,7 +293,11 @@
   "score": 60.2,
   "close": 1287.0,
   "stop": 1199.85,
-  "done": false
+  "done": true,
+  "entry": 1250.0,
+  "max_up": 16.0,
+  "hold": 16.0,
+  "rule": -4.01
  },
  {
   "date": "2026-12-21",
