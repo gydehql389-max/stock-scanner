@@ -188,7 +188,6 @@ ALKT,,"Alkami Technology, Inc.",US,NAS
 ALL,,Allstate Corporation (The),US,NYS
 ALLE,,Allegion plc,US,NYS
 ALLO,,"Allogene Therapeutics, Inc.",US,NAS
-ALLR,,"Allarity Therapeutics, Inc. - Common sto",US,NAS
 ALLT,,Allot Ltd. -,US,NAS
 ALLY,,Ally Financial Inc.,US,NYS
 ALM,,Almonty Industries Inc. - Common Shares,US,NAS
@@ -684,7 +683,6 @@ BSVN,,Bank7 Corp. - Common stock,US,NAS
 BSX,,Boston Scientific Corporation,US,NYS
 BSY,,"Bentley Systems, Incorporated",US,NAS
 BTBD,,"BT Brands, Inc.",US,NAS
-BTCS,,BTCS Inc.,US,NAS
 BTDR,,Bitdeer Technologies Group -,US,NAS
 BTE,,Baytex Energy Corp Common Shares,US,NYS
 BTG,,B2Gold Corp Common shares (Canada),US,AMS
@@ -1148,6 +1146,7 @@ CZR,,"Caesars Entertainment, Inc.",US,NAS
 CZZL,,Cizzle Brands Corporation,US,NAS
 D,,"Dominion Energy, Inc.",US,NYS
 DAC,,Danaos Corporation,US,NYS
+DAIC,,"CID HoldCo, Inc.",US,NAS
 DAIO,,Data I/O Corporation,US,NAS
 DAKT,,"Daktronics, Inc.",US,NAS
 DAL,,"Delta Air Lines, Inc.",US,NYS
@@ -1310,7 +1309,6 @@ ECO,,Okeanis Eco Tankers Corp.,US,NYS
 ECOR,,"electroCore, Inc.",US,NAS
 ECPG,,Encore Capital Group Inc,US,NAS
 ECVT,,Ecovyst Inc.,US,NYS
-ECX,,ECARX Holdings Inc. - Class A Ordinary s,US,NAS
 ED,,"Consolidated Edison, Inc.",US,NYS
 EDBL,,Edible Garden AG Incorporated,US,NAS
 EDIT,,"Editas Medicine, Inc.",US,NAS
@@ -1590,6 +1588,7 @@ FMBH,,"First Mid Bancshares, Inc.",US,NAS
 FMBM,,F&M Bank Corp.,US,AMS
 FMC,,FMC Corporation,US,NYS
 FMNB,,Farmers National Banc Corp.,US,NAS
+FMND,,Formind Group Inc. - Class A,US,NAS
 FMX,,Fomento Economico Mexicano S.A.B. de C.V,US,NYS
 FN,,Fabrinet,US,NYS
 FNB,,F.N.B. Corporation,US,NYS
@@ -1773,6 +1772,7 @@ GM,,General Motors Company,US,NAS
 GME,,GameStop Corporation,US,NYS
 GMED,,"Globus Medical, Inc. Class A",US,NYS
 GMEX,,GMEX ROBOTICS CORPORATION - Class A,US,NAS
+GMHS,,Gamehaus Holdings Inc. - Class A,US,NAS
 GMM,,Global Mofy AI Limited  - Class A,US,NAS
 GMRS,,GMR Solutions Inc. Class A,US,NYS
 GMTL,,Guardian Metal Resources PLC ADS,US,AMS
@@ -2266,6 +2266,7 @@ KIDS,,OrthoPediatrics Corp.,US,NAS
 KIDZ,,KIDZ AI Inc.,US,NAS
 KIM,,Kimco Realty Corporation (HC),US,NYS
 KINS,,"Kingstone Companies, Inc",US,NAS
+KITT,,"Nauticus Robotics, Inc. - Common stock",US,NAS
 KKR,,KKR & Co. Inc.,US,NYS
 KLAC,,KLA Corporation,US,NAS
 KLAR,,Klarna Group plc,US,NYS
@@ -2352,7 +2353,6 @@ LBRX,,LB Pharmaceuticals Inc,US,NAS
 LBTYA,,Liberty Global Ltd. - Class A Common Sha,US,NAS
 LBTYB,,Liberty Global Ltd. - Class B Common Sha,US,NAS
 LBTYK,,Liberty Global Ltd. - Class C Common Sha,US,NAS
-LCFY,,Locafy Limited - Ordinary Share,US,NAS
 LCID,,"Lucid Group, Inc.",US,NAS
 LCII,,LCI Industries,US,NYS
 LCLN,,"Lincoln International, Inc. Class A",US,NYS
@@ -2383,7 +2383,7 @@ LFUS,,"Littelfuse, Inc.",US,NAS
 LFVN,,Lifevantage Corporation,US,NAS
 LFWD,,Lifeward Ltd. -,US,NAS
 LGCL,,Lucas GC Limited - Class A,US,NAS
-LGCY,,Legacy Education Inc.,US,AMS
+LGCY,,Legacy Education Inc.,US,NAS
 LGHL,,Lion Group Holding Ltd. - American Depos,US,NAS
 LGIH,,"LGI Homes, Inc.",US,NAS
 LGL,,"LGL Group, Inc. (The)",US,AMS
@@ -2413,7 +2413,6 @@ LINK,,"Interlink Electronics, Inc.",US,NAS
 LION,,Lionsgate Studios Corp Common Shares,US,NYS
 LIS,,LIS Technologies Inc.,US,NAS
 LITE,,Lumentum Holdings Inc.,US,NAS
-LITS,,"Lite Strategy, Inc.",US,NAS
 LIVE,,Live Ventures Incorporated,US,NAS
 LIVN,,LivaNova PLC -,US,NAS
 LKFN,,Lakeland Financial Corporation,US,NAS
@@ -3717,7 +3716,7 @@ SLDE,,"Slide Insurance Holdings, Inc.",US,NAS
 SLDP,,"Solid Power, Inc.",US,NAS
 SLF,,Sun Life Financial Inc.,US,NYS
 SLG,,SL Green Realty Corp,US,NYS
-SLGL,,Sol-Gel Technologies Ltd. -,US,NAS
+SLGL,,Sol-Gel Therapeutics Ltd. -,US,NAS
 SLGN,,Silgan Holdings Inc.,US,NYS
 SLI,,Standard Lithium Ltd. Common Shares,US,AMS
 SLM,,SLM Corporation,US,NAS
@@ -3882,7 +3881,6 @@ STXS,,"Stereotaxis, Inc.",US,AMS
 STZ,,"Constellation Brands, Inc.",US,NYS
 SU,,Suncor Energy  Inc.,US,NYS
 SUGP,,SU Group Holdings Limited - Class A,US,NAS
-SUIG,,Sui Group Holdings Limited,US,NAS
 SUJA,,"Suja Life, Inc.",US,NAS
 SUNB,,"Sunbelt Rentals Holdings, Inc.",US,NYS
 SUNE,,"SUNation Energy, Inc.",US,NAS

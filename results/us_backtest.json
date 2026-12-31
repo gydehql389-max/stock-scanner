@@ -1,36 +1,36 @@
 {
  "market": "us",
  "strategy": "소형주($0.1~$10) · 조용한 횡보 + 매집 흔적 + 5일선↗20일선 돌파",
- "updated": "2026-12-31 07:22",
- "data_date": "2026-12-30",
- "scanned": 4492,
+ "updated": "2027-01-01 07:15",
+ "data_date": "2026-12-31",
+ "scanned": 4490,
  "failed": 68,
- "seconds": 414,
+ "seconds": 250,
  "regime": [
   {
    "label": "돌파 + 조용한 횡보 + 매집 점수 50 이상 · 지수 상승장 (20일선 위)",
    "stats": {
-    "n": 776,
-    "hit10": 21.6,
-    "hit20": 9.1,
-    "avg_max": 7.52,
-    "win": 46.0,
-    "avg_hold": 0.24,
-    "rule_avg": 0.12,
-    "rule_win": 43.6
+    "n": 772,
+    "hit10": 21.9,
+    "hit20": 9.2,
+    "avg_max": 7.56,
+    "win": 46.2,
+    "avg_hold": 0.26,
+    "rule_avg": 0.16,
+    "rule_win": 43.9
    }
   },
   {
    "label": "돌파 + 조용한 횡보 + 매집 점수 50 이상 · 지수 하락장 (20일선 아래)",
    "stats": {
-    "n": 292,
-    "hit10": 24.7,
-    "hit20": 6.5,
-    "avg_max": 7.57,
-    "win": 42.5,
-    "avg_hold": -0.9,
-    "rule_avg": -0.28,
-    "rule_win": 42.1
+    "n": 289,
+    "hit10": 24.2,
+    "hit20": 6.6,
+    "avg_max": 7.54,
+    "win": 42.2,
+    "avg_hold": -0.89,
+    "rule_avg": -0.31,
+    "rule_win": 42.2
    }
   }
  ],
@@ -38,10 +38,10 @@
   {
    "label": "아무 날이나 매수 (비교 기준)",
    "stats": {
-    "n": 817778,
-    "hit10": 26.5,
+    "n": 815937,
+    "hit10": 26.4,
     "hit20": 9.0,
-    "avg_max": 9.14,
+    "avg_max": 9.13,
     "win": 47.3,
     "avg_hold": 0.52
    }
@@ -49,40 +49,40 @@
   {
    "label": "5일선↗20일선 돌파만 (횡보 조건 없이)",
    "stats": {
-    "n": 23435,
-    "hit10": 25.1,
-    "hit20": 8.2,
-    "avg_max": 8.08,
-    "win": 46.6,
-    "avg_hold": 0.11,
-    "rule_avg": -0.02,
+    "n": 23432,
+    "hit10": 25.0,
+    "hit20": 8.1,
+    "avg_max": 8.07,
+    "win": 46.5,
+    "avg_hold": 0.1,
+    "rule_avg": -0.03,
     "rule_win": 38.2
    }
   },
   {
    "label": "돌파 + 조용한 횡보",
    "stats": {
-    "n": 6799,
+    "n": 6795,
     "hit10": 21.8,
-    "hit20": 7.1,
+    "hit20": 7.0,
     "avg_max": 7.41,
-    "win": 46.0,
-    "avg_hold": 0.13,
-    "rule_avg": -0.04,
+    "win": 46.1,
+    "avg_hold": 0.15,
+    "rule_avg": -0.03,
     "rule_win": 38.5
    }
   },
   {
    "label": "돌파 + 조용한 횡보 + 매집 점수 50 이상",
    "stats": {
-    "n": 1068,
+    "n": 1061,
     "hit10": 22.5,
-    "hit20": 8.4,
-    "avg_max": 7.53,
-    "win": 45.0,
-    "avg_hold": -0.07,
-    "rule_avg": 0.01,
-    "rule_win": 43.2
+    "hit20": 8.5,
+    "avg_max": 7.55,
+    "win": 45.1,
+    "avg_hold": -0.05,
+    "rule_avg": 0.03,
+    "rule_win": 43.4
    }
   },
   {
@@ -101,33 +101,33 @@
   {
    "label": "돌파 + 조용한 횡보 · 주가 $1 미만",
    "stats": {
-    "n": 84,
-    "hit10": 44.0,
-    "hit20": 21.4,
-    "avg_max": 15.04,
-    "win": 42.9,
-    "avg_hold": 1.98,
-    "rule_avg": 0.56,
-    "rule_win": 38.1
+    "n": 82,
+    "hit10": 42.7,
+    "hit20": 19.5,
+    "avg_max": 14.76,
+    "win": 41.5,
+    "avg_hold": 1.68,
+    "rule_avg": 0.48,
+    "rule_win": 37.8
    }
   },
   {
    "label": "돌파 + 조용한 횡보 · 주가 $1~5",
    "stats": {
-    "n": 2974,
+    "n": 2963,
     "hit10": 27.0,
     "hit20": 9.5,
-    "avg_max": 8.48,
-    "win": 45.1,
-    "avg_hold": 0.19,
-    "rule_avg": 0.09,
-    "rule_win": 38.6
+    "avg_max": 8.49,
+    "win": 45.3,
+    "avg_hold": 0.23,
+    "rule_avg": 0.12,
+    "rule_win": 38.8
    }
   },
   {
    "label": "돌파 + 조용한 횡보 · 주가 $5~10",
    "stats": {
-    "n": 3741,
+    "n": 3750,
     "hit10": 17.2,
     "hit20": 4.8,
     "avg_max": 6.39,
@@ -142,40 +142,40 @@
   {
    "label": "0~40점",
    "stats": {
-    "n": 4291,
+    "n": 4296,
     "hit10": 22.3,
     "hit20": 6.5,
     "avg_max": 7.37,
     "win": 46.7,
-    "avg_hold": 0.21,
-    "rule_avg": 0.02,
+    "avg_hold": 0.22,
+    "rule_avg": 0.03,
     "rule_win": 36.8
    }
   },
   {
    "label": "40~55점",
    "stats": {
-    "n": 1869,
+    "n": 1864,
     "hit10": 20.4,
-    "hit20": 7.5,
+    "hit20": 7.4,
     "avg_max": 7.44,
-    "win": 44.9,
-    "avg_hold": 0.06,
-    "rule_avg": -0.15,
-    "rule_win": 40.6
+    "win": 44.8,
+    "avg_hold": 0.07,
+    "rule_avg": -0.13,
+    "rule_win": 40.7
    }
   },
   {
    "label": "55~70점",
    "stats": {
-    "n": 541,
-    "hit10": 22.2,
+    "n": 537,
+    "hit10": 22.0,
     "hit20": 8.9,
-    "avg_max": 7.43,
-    "win": 44.2,
-    "avg_hold": -0.24,
-    "rule_avg": -0.15,
-    "rule_win": 42.5
+    "avg_max": 7.41,
+    "win": 44.3,
+    "avg_hold": -0.22,
+    "rule_avg": -0.16,
+    "rule_win": 42.6
    }
   },
   {

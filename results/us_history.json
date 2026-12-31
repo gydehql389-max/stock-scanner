@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-31",
+  "ticker": "INBS",
+  "name": "Intelligent Bio Solutions Inc.",
+  "score": 62.0,
+  "close": 1.77,
+  "stop": 1.53,
+  "done": false
+ },
+ {
   "date": "2026-12-24",
   "ticker": "AMBP",
   "name": "Ardagh Metal Packaging S.A.",
@@ -15,7 +24,11 @@
   "score": 57.0,
   "close": 5.76,
   "stop": 5.5,
-  "done": false
+  "done": true,
+  "entry": 5.77,
+  "max_up": 2.25,
+  "hold": -5.03,
+  "rule": -4.62
  },
  {
   "date": "2026-12-23",
@@ -24,7 +37,11 @@
   "score": 51.5,
   "close": 8.56,
   "stop": 7.88,
-  "done": false
+  "done": true,
+  "entry": 8.7,
+  "max_up": 2.18,
+  "hold": -1.61,
+  "rule": -1.61
  },
  {
   "date": "2026-12-22",
